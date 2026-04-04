@@ -1,0 +1,438 @@
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: cloudcore
+  labels:
+    k8s-app: kubeedge
+    kubeedge: cloudcore
+aggregationRule:
+  clusterRoleSelectors:
+  - matchLabels:
+      rbac/aggregate-to-cloudcore: "true"
+rules: []
+
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  labels:
+    k8s-app: kubeedge
+    kubeedge: cloudcore
+  name: cloudcore
+
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: cloudcore
+  labels:
+    k8s-app: kubeedge
+    kubeedge: cloudcore
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: cloudcore
+subjects:
+  - kind: ServiceAccount
+    name: cloudcore
+    namespace: kubeedge
+
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: cloudcore
+  labels:
+    k8s-app: kubeedge
+    kubeedge: cloudcore
+data:
+  cloudcore.yaml: |
+    apiVersion: cloudcore.config.kubeedge.io/v1alpha2
+    kind: CloudCore
+    featureGates:
+      requireAuthorization: false
+    kubeAPIConfig:
+      kubeConfig: ""
+      master: ""
+    modules:
+      cloudHub:
+        advertiseAddress:
+        - 10.0.0.20
+        dnsNames:
+        - 
+        nodeLimit: 1000
+        tlsCAFile: /etc/kubeedge/ca/rootCA.crt
+        tlsCertFile: /etc/kubeedge/certs/edge.crt
+        tlsPrivateKeyFile: /etc/kubeedge/certs/edge.key
+        unixsocket:
+          address: unix:///var/lib/kubeedge/kubeedge.sock
+          enable: true
+        websocket:
+          address: 0.0.0.0
+          enable: true
+          port: 10000
+        quic:
+          address: 0.0.0.0
+          enable: false
+          maxIncomingStreams: 10000
+          port: 10001
+        https:
+          address: 0.0.0.0
+          enable: true
+          port: 10002
+      cloudStream:
+        enable: true
+        streamPort: 10003
+        tunnelPort: 10004
+      dynamicController:
+        enable: false
+      router:
+        enable: false
+      iptablesManager:
+        enable: true
+        mode: external
+      taskManager:
+        enable: false
+
+---
+kind: DaemonSet
+apiVersion: apps/v1
+metadata:
+  name: cloud-iptables-manager
+  labels:
+    k8s-app: iptables-manager
+    kubeedge: iptables-manager
+spec:
+  selector:
+    matchLabels:
+      k8s-app: iptables-manager
+      kubeedge: iptables-manager
+  template:
+    metadata:
+      labels:
+        k8s-app: iptables-manager
+        kubeedge: iptables-manager
+    spec:
+      serviceAccount: iptables-manager-sa
+      hostNetwork: true
+      affinity: 
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+            - matchExpressions:
+              - key: node-role.kubernetes.io/edge
+                operator: DoesNotExist
+      restartPolicy: Always  
+      containers:
+      - name: iptables-manager
+        command: ['iptables-manager']
+        image: kubeedge/iptables-manager:v1.22.0
+        imagePullPolicy: IfNotPresent
+        securityContext: 
+          capabilities:
+            add:
+            - NET_ADMIN
+            - NET_RAW
+        resources: 
+          limits:
+            cpu: 200m
+            memory: 50Mi
+          requests:
+            cpu: 100m
+            memory: 25Mi
+
+---
+kind: DaemonSet
+apiVersion: apps/v1
+metadata:
+  name: edge-eclipse-mosquitto
+  labels:
+    k8s-app: eclipse-mosquitto
+    kubeedge: eclipse-mosquitto
+spec:
+  selector:
+    matchLabels:
+      k8s-app: eclipse-mosquitto
+      kubeedge: eclipse-mosquitto
+  template:
+    metadata:
+      labels:
+        k8s-app: eclipse-mosquitto
+        kubeedge: eclipse-mosquitto
+    spec:
+      hostNetwork: true
+      restartPolicy: Always
+      volumes:
+        - name: mqtt-data-path
+          hostPath:
+            path: /var/lib/kubeedge/mqtt/data
+      containers:
+      - name: edge-eclipse-mosquitto
+        image: eclipse-mosquitto:1.6.15
+        imagePullPolicy: IfNotPresent
+        resources: 
+          limits:
+            cpu: 200m
+            memory: 100Mi
+          requests:
+            cpu: 100m
+            memory: 50Mi
+        volumeMounts:
+          - name: mqtt-data-path
+            mountPath: /mosquitto/data
+      affinity: 
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+            - matchExpressions:
+              - key: node-role.kubernetes.io/edge
+                operator: Exists
+
+---
+
+
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    k8s-app: kubeedge
+    kubeedge: cloudcore
+  name: cloudcore
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      k8s-app: kubeedge
+      kubeedge: cloudcore
+  template:
+    metadata:
+      labels:
+        k8s-app: kubeedge
+        kubeedge: cloudcore
+    spec:
+      hostNetwork: true
+      dnsPolicy: ClusterFirstWithHostNet
+      restartPolicy: Always
+      affinity: 
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+            nodeSelectorTerms:
+            - matchExpressions:
+              - key: node-role.kubernetes.io/edge
+                operator: DoesNotExist
+      serviceAccount: cloudcore  
+      containers:
+      - name: cloudcore
+        image: kubeedge/cloudcore:v1.22.0
+        imagePullPolicy: IfNotPresent
+        ports:
+        - containerPort: 10000
+          name: cloudhub
+          protocol: TCP
+        - containerPort: 10001
+          name: cloudhub-quic
+          protocol: TCP
+        - containerPort: 10002
+          name: cloudhub-https
+          protocol: TCP
+        - containerPort: 10003
+          name: cloudstream
+          protocol: TCP
+        - containerPort: 10004
+          name: tunnelport
+          protocol: TCP
+        volumeMounts:
+        - name: conf
+          mountPath: /etc/kubeedge/config
+        - name: certs
+          mountPath: /etc/kubeedge
+        - name: sock
+          mountPath: /var/lib/kubeedge
+        - mountPath: /etc/localtime
+          name: host-time
+          readOnly: true
+        securityContext: 
+          privileged: true
+        resources: 
+          limits:
+            cpu: 200m
+            memory: 1Gi
+          requests:
+            cpu: 100m
+            memory: 512Mi 
+      volumes:
+      - name: conf
+        configMap:
+          name: cloudcore
+      - name: certs
+        secret:
+          secretName: cloudcore
+          items:
+          - key: stream.crt
+            path: certs/stream.crt
+          - key: stream.key
+            path: certs/stream.key
+          - key: streamCA.crt
+            path: ca/streamCA.crt
+      - name: sock
+        hostPath:
+          path: /var/lib/kubeedge
+          type: DirectoryOrCreate
+      - hostPath:
+          path: /etc/localtime
+          type: ""
+        name: host-time
+
+---
+
+
+---
+
+
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: cloudcore-common
+  labels:
+    rbac/aggregate-to-cloudcore: "true"
+rules:
+  - apiGroups: [""]
+    resources: ["nodes", "nodes/status", "serviceaccounts/token", "configmaps", "pods", "pods/status", "secrets", "endpoints", "services", "persistentvolumes", "persistentvolumeclaims"]
+    verbs: ["get", "list", "watch", "create", "update"]
+  - apiGroups: [""]
+    resources: ["namespaces"]
+    verbs: ["get", "create", "list", "watch"]
+  - apiGroups: [""]
+    resources: ["events"]
+    verbs: ["create", "update", "patch"]
+  - apiGroups: [""]
+    resources: ["nodes", "nodes/status", "pods/status"]
+    verbs: ["patch"]
+  - apiGroups: [""]
+    resources: ["pods", "configmaps"]
+    verbs: ["delete"]
+  - apiGroups: ["coordination.k8s.io"]
+    resources: ["leases"]
+    verbs: ["get", "list", "watch", "create", "update"]
+  - apiGroups: ["devices.kubeedge.io"]
+    resources: ["devices", "devicemodels", "devices/status", "devicemodels/status"]
+    verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+  - apiGroups: ["reliablesyncs.kubeedge.io"]
+    resources: ["objectsyncs", "clusterobjectsyncs", "objectsyncs/status", "clusterobjectsyncs/status"]
+    verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+  - apiGroups: ["rules.kubeedge.io"]
+    resources: ["rules", "ruleendpoints", "rules/status", "ruleendpoints/status"]
+    verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+  - apiGroups: ["apiextensions.k8s.io"]
+    resources: ["customresourcedefinitions"]
+    verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]
+  - apiGroups: ["networking.istio.io"]
+    resources: ["*"]
+    verbs: ["get", "list", "watch"]
+  - apiGroups: ["operations.kubeedge.io"]
+    resources: ["nodeupgradejobs", "nodeupgradejobs/status", "imageprepulljobs", "imageprepulljobs/status", "configupdatejobs", "configupdatejobs/status"]
+    verbs: ["get", "list", "watch", "update", "patch"]
+
+---
+
+
+---
+
+
+---
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  labels:
+    k8s-app: iptables-manager
+    kubeedge: iptables-manager
+  name: iptables-manager-sa
+  namespace: kubeedge
+
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: iptables-manager
+  labels:
+    k8s-app: iptables-manager
+    kubeedge: iptables-manager
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: ClusterRole
+  name: iptables-manager
+subjects:
+- kind: ServiceAccount
+  name: iptables-manager-sa
+  namespace: kubeedge
+
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: iptables-manager
+  labels:
+    k8s-app: iptables-manager
+    kubeedge: iptables-manager
+rules:
+  - apiGroups: [""]
+    resources: ["configmaps"]
+    verbs: ["get", "list", "watch", "update"]
+  - apiGroups: [""]
+    resources: ["pods"]
+    verbs: ["get", "list", "watch"]
+
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: cloudcore
+  labels:
+    k8s-app: kubeedge
+    kubeedge: cloudcore
+  annotations:
+    "helm.sh/hook": "pre-install"
+    "helm.sh/hook-delete-policy": "before-hook-creation"
+data:
+  streamCA.crt: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURHakNDQWdLZ0F3SUJBZ0lSQVBlbzlaNWM0dUZMRS9XdWRKSkVYbFV3RFFZSktvWklodmNOQVFFTEJRQXcKRnpFVk1CTUdBMVVFQXhNTVkyeHZkV1JqYjNKbExXTmhNQjRYRFRJMk1EY3dNekV6TlRRek0xb1hEVEkzTURjdwpNekV6TlRRek0xb3dGekVWTUJNR0ExVUVBeE1NWTJ4dmRXUmpiM0psTFdOaE1JSUJJakFOQmdrcWhraUc5dzBCCkFRRUZBQU9DQVE4QU1JSUJDZ0tDQVFFQWt0SVNkOHpJeFAvanNzcUdvVDNmeVhrWkFOaExnc2ZIWjExeW9PZnYKUS8wcXJMYkx6bE9KVTRMbEF4Zzd6MlBSeVFmOFI2YjNCVDFRMi9TazNKUXNncWZ0VGtoQ1hFdWJGQnpoWkMvUgo2RFdpKy9LUW44K1BSMVp1Nk94d0IwSDZmNnp3U016L25IbzdVZEFoN0lza2U2OHZNdHZRQ01HRjZGN3RLZFBzCjhhT25hNU5yUkJhbTNlR3cxS3I0R3FlandhYndJZzJqZlBQYVRZTWZhdTRNMW9yNTFnaUdHeU9EeUdLTEV4dGoKbWt6OWxvMUJWYU82WG1QMm5Cc3dwYzRITlptYUR6VW4vTGhsUzZVMW5mellpOW83bmZ6eFM4OTAyMkhCcERucgplQ0FZSkFVdnJkVHBwR2s3YTBzYURxSGl1elB5dEVYTk8vNVBjaXhaVGJkc0ZRSURBUUFCbzJFd1h6QU9CZ05WCkhROEJBZjhFQkFNQ0FxUXdIUVlEVlIwbEJCWXdGQVlJS3dZQkJRVUhBd0VHQ0NzR0FRVUZCd01DTUE4R0ExVWQKRXdFQi93UUZNQU1CQWY4d0hRWURWUjBPQkJZRUZLY1BXTFc4Sy9scmRkTnE1UHZ0Sk5lZWxxUjNNQTBHQ1NxRwpTSWIzRFFFQkN3VUFBNElCQVFBdGdqenA3YTNEeS9BVWVTSUNyWVlUNVhFMWVjYVBwUW04Z25xbkpPaVdtajM5CjFCNmtMbGw5REJObFluTGp1MTU1clVuTzh5NCtDUndiRkl4Nk8wdTM5ZUo3T2NRSnprNGUrZE5YRXh5dHhveXAKMllEYnBpd0VKNHdYYVhqaEt4ZjVDYWNNd2ZNM0QzZjd3aXhia05adTJGdnJjRFZ0dVZVakR0YldvVVNxTEdXbApoNFMrQ1YwU2dlbXhadUptMnNhTHZpUzNwSFRhdVJCMjB4RkZpTGptTmlzK0ZZbzZsdTZGOXlBK0lJeDZJUXpvCi9mY1J2aDFPNGI5Z3ptNks2dlBSVWthQUlGTEdzb1IxY0ErTmJZSTRuaE1ETlpRemJ2aWFiTGNoaDJORmRmWE8KeUtDL09vM2x6eUJra0NuT2l3eXdBNG9PS3VWV0hDS0tGZWFZKzF2VgotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg==
+  stream.crt: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSURUekNDQWplZ0F3SUJBZ0lSQUlkOFkxanRmSEFxVStaNHFVMGRwL2t3RFFZSktvWklodmNOQVFFTEJRQXcKRnpFVk1CTUdBMVVFQXhNTVkyeHZkV1JqYjNKbExXTmhNQjRYRFRJMk1EY3dNekV6TlRRek0xb1hEVEkzTURjdwpNekV6TlRRek0xb3dGREVTTUJBR0ExVUVBeE1KWTJ4dmRXUmpiM0psTUlJQklqQU5CZ2txaGtpRzl3MEJBUUVGCkFBT0NBUThBTUlJQkNnS0NBUUVBcDFteVF0WEhhK3FaR0xBN3FPVm83OVFxbU1nSXVjZFMvdHZ0NHhOcDFMZHUKUFNUM2c5VVlycXJ6L1hRanRydjlMTDB2Mjlid2RiQUFOUUNNU0JWU3k0TE5URmp1UzdjU3R0SzQrQ0NwNUxFTQovS3VQOEViUHM0QnBnYzluWDJCaldWTUE5eEhQOHJkT25mRmlZMVlMSHN4ZG5jYkIwUUtjNVc4WVpMb01Pa3F3Cll1Q0ppcWtmNUlkRVRHZmREMDVGcVJxc0drcExEcmtjMW01bDNLVlYwWGJ5TiszUzM5b2hZRlVUMVlGZzJzR0UKbDNlZHlhZEloNDc2eTFldFYxVnN1dk43SW0zVW9GM09PM2RueWdCaDBRanBHQWtyd1hvV1NzZHk3T2VCU0lJbwpWK0VyODVQMnZOSmZTck1PazdLS01URm9aRnVWUHNONTY3cWNwYWJBN1FJREFRQUJvNEdZTUlHVk1BNEdBMVVkCkR3RUIvd1FFQXdJRm9EQWRCZ05WSFNVRUZqQVVCZ2dyQmdFRkJRY0RBUVlJS3dZQkJRVUhBd0l3REFZRFZSMFQKQVFIL0JBSXdBREFmQmdOVkhTTUVHREFXZ0JTbkQxaTF2Q3Y1YTNYVGF1VDc3U1RYbnBha2R6QTFCZ05WSFJFRQpMakFzZ2hKamJHOTFaR052Y21VdWEzVmlaV1ZrWjJXQ0ZtTnNiM1ZrWTI5eVpTNXJkV0psWldSblpTNXpkbU13CkRRWUpLb1pJaHZjTkFRRUxCUUFEZ2dFQkFBYU1kbVRBQlMvRkFjTmF2Q3BFOXpMMmpLMFEwT3RCNkxuTStzZTAKLzVpYzVwZk14bzhadHpGcmdKSkFNSTd1dGY1YlVVUjBGeWx2S0JZdXRrM3dDTGlheStQUUdNWk92c1l3eFREdQp1QktzTEk0SzlZY3EzWlRiN1hHNFpuKzEwb1dzOG41dzJCZzBWSm96cHE0Tit4TFFSWGh1QzUxa3JIR1ZleUhTCktiMWxyc2I3Vm1XMHpMRTh0TTJsYVhZTEh5KzhnUWpkVEVEU1F1bnBHcU82WVg0cTNIVDBsRXRET25sRHZWcTAKWG5zTEN4dkt2bXBQNG9zKzVsUTZQS1ZRT1dBYlZzMWV6eERHTVZlSnNEZUp5L1R5VFIwVm51R0VrQzQ1NzNiTwp4eCtIakxhMGF4TWEvaVlVendSYlczVTZoYlBoRHZUakZMZ3F2TWwwaGpJN0pvST0KLS0tLS1FTkQgQ0VSVElGSUNBVEUtLS0tLQo=
+  stream.key: LS0tLS1CRUdJTiBSU0EgUFJJVkFURSBLRVktLS0tLQpNSUlFcEFJQkFBS0NBUUVBcDFteVF0WEhhK3FaR0xBN3FPVm83OVFxbU1nSXVjZFMvdHZ0NHhOcDFMZHVQU1QzCmc5VVlycXJ6L1hRanRydjlMTDB2Mjlid2RiQUFOUUNNU0JWU3k0TE5URmp1UzdjU3R0SzQrQ0NwNUxFTS9LdVAKOEViUHM0QnBnYzluWDJCaldWTUE5eEhQOHJkT25mRmlZMVlMSHN4ZG5jYkIwUUtjNVc4WVpMb01Pa3F3WXVDSgppcWtmNUlkRVRHZmREMDVGcVJxc0drcExEcmtjMW01bDNLVlYwWGJ5TiszUzM5b2hZRlVUMVlGZzJzR0VsM2VkCnlhZEloNDc2eTFldFYxVnN1dk43SW0zVW9GM09PM2RueWdCaDBRanBHQWtyd1hvV1NzZHk3T2VCU0lJb1YrRXIKODVQMnZOSmZTck1PazdLS01URm9aRnVWUHNONTY3cWNwYWJBN1FJREFRQUJBb0lCQVFDT05Bam5CQk51SHk0eQpyV1kwc2FRR3p5blhJM3RPcWhKYllIVDNWUUxENzQ2c1JHSlMwdHdqYUQ3bUt5OUIwdUppaHV4SkNZN1E0bHA2CnIxbUUweUhFcndSV2tPY0V6YThJVFcxQjR6ZWFqZHcwUkhDT1F3MnhRVGZtUjJCV3ltZ0JlaWZDeW84Q2QwTkYKc056aS9qVjYyVHZmbXdvTTJnU0tiV20wQmVmb0N6bW5LNkREbjc4dVhUcXN4VDhqVXhPdTVYTWpOY25rV0ZpaQpJU3FUbk9UUWM1cnUxVjBpaTYxSCszMGxaeE5DQjFOU1NTMlVRWEExcGZGYk90d0J6d3Y0cFJhWFIwK215UHNRCmpmRldvYVZ2TmlMeUlHZm5UdWx4QnJNZm5GbXZaWjlhMWNBL3FqV2U2NStOQVpHUVdiNHZBb0VaQ2JMM3BvWnoKK21Ud0x1aTlBb0dCQU5GZlFBM3o3aENYWENnbDN4VjgxZXpCY0pubGNmcGs5bzBsQVp2UGhGQnEvbUVGU2FXdgp3dFVMQ3l0UGh4ckI2N2RXc3FySHZoZHM4UUVGdjh3MDdBSFZSazI2aDd0RE1iSWdtN2k3WG9MSnpNaGpuU2xLClltOGlhMlV1eERsWGw2YXlFSWtyaFArR2IyVkgveDkvY3BCTUg2MUZxS1ZONHRGbzhGVDFtVlovQW9HQkFNeWUKc3dwK1J2SXp3bFgrZWcway9PcytuOWU5UVdXQUlpb1NEYzdxZHp3dVBsOWRZZWxZcTFJdW16cFhLNTUrL0hBRwpIVXgrbEpCMEpHUUZRcG1rNExnRmtlU3hyMTlqazlySXhscTdoaU13SWFKL3FUZk9GZ2syQjhFRW9CblNLbU1NCldxL05nUFd3dExvTHE4V004UTdHZTRlSTh3dmlYTnFSeUJMcGR1cVRBb0dCQUlxdmtFdHR2OHpucGRqR05UNFQKZ2RTZzBjaHZEbyt3M3d2aGJtNWFDQ2dJcDFWMjNqRE0rcjZKNFMwZ01ic01wdW03bVArODdYS3c2L2NrYXNhRwphNnBQTHBHQU5EWmJyUWh6eHhLWHNtUHA3aWJ5clFEVHo5NFRxNVhMWTVra0owVDVBREVNVGIzQXUvc1h0S3VWCmpUcDk0aUd4V2FPZHN0ZkpyaUJveXRoYkFvR0FBczliSGhYRjI2V2lVWlFCRVJVazlBWVVJOTVSZTVkYTRNRUcKdDRTNHhuYk1ISHNuMFJDS3FjSkNGM2NDL2xZNEdVRzhQVVN2dlp3YXM5VHVxVFYrY0lpRERHVDBSNWNTZkxxdApIcW5jbWJjYmZ5UEpxeDZGWnZMN0FFZVQrMGJMbGppaE5qRFlTSWQ0cytWZElvVmcraGIzczFES0phdWlJczVGCnRSekhxVWtDZ1lBTU9YQW5qNThXQ0JLTjNlbEZkYkU2VWNVVnZCMExPUmFOQlAwd2kzZ2tNenovR3RXQmlTeTYKYUsvYnM2U3NoczUrb2ZXY1N2WHJuTUNHMlBFY04zdW5qTWhSWFduai9VWWV2TGtjTzUrbnBjOHM5U0xTR2srdwpjRjdxOWhyY2wrRXMzNTZOdTJkcHN4WFVVRE45ZTEwTmdMSDB4YkovbVQrcTcwdVFkeXlPTGc9PQotLS0tLUVORCBSU0EgUFJJVkFURSBLRVktLS0tLQo=
+
+---
+
+
+---
+apiVersion: v1
+kind: Service
+metadata:
+  labels:
+    k8s-app: kubeedge
+    kubeedge: cloudcore
+  name: cloudcore
+spec:
+  type: ClusterIP
+  ports:
+  - port: 10000
+    targetPort: 10000
+    name: cloudhub
+  - port: 10001
+    targetPort: 10001
+    protocol: UDP
+    name: cloudhub-quic
+  - port: 10002
+    targetPort: 10002
+    name: cloudhub-https
+  - port: 10003
+    targetPort: 10003
+    name: cloudstream
+  - port: 10004
+    targetPort: 10004
+    name: tunnelport
+  selector:
+    k8s-app: kubeedge
+    kubeedge: cloudcore
+
+---

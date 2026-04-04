@@ -1,0 +1,247 @@
+version: v1alpha1
+debug: false
+persist: true
+machine:
+    type: controlplane
+    token: 36vyqo.0p84c0s3ugyomyv1
+    ca:
+        crt: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUJQekNCOHFBREFnRUNBaEVBbU9DTDNlMklVYi9nMnVZaks0NU1ZVEFGQmdNclpYQXdFREVPTUF3R0ExVUUKQ2hNRmRHRnNiM013SGhjTk1qWXdOakkwTURjek1qSTFXaGNOTXpZd05qSXhNRGN6TWpJMVdqQVFNUTR3REFZRApWUVFLRXdWMFlXeHZjekFxTUFVR0F5dGxjQU1oQU9iWnlUMTE0NVFySU14WW1zWEhUcXBFY3Z0M2FHbjBzWC9WCjN2dlZsOEZ0bzJFd1h6QU9CZ05WSFE4QkFmOEVCQU1DQW9Rd0hRWURWUjBsQkJZd0ZBWUlLd1lCQlFVSEF3RUcKQ0NzR0FRVUZCd01DTUE4R0ExVWRFd0VCL3dRRk1BTUJBZjh3SFFZRFZSME9CQllFRkNnQUF6bFFEam5NeEN6awp2ME9LSGNKMnE2aW9NQVVHQXl0bGNBTkJBUGkyR1gvdWszbHRUdzBOSGFobFc0VUk3TWV1ZVUwcTRGaHoza3h0CnJLNTA5NkNwNWlDU0ZJaEFoaERJVVdKS0ViV29QaTVTVUVpTDh3eFE4bGhpTXc4PQotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg==
+        key: LS0tLS1CRUdJTiBFRDI1NTE5IFBSSVZBVEUgS0VZLS0tLS0KTUM0Q0FRQXdCUVlESzJWd0JDSUVJR3B3WC8zMlhxUW5HekM1RmNKek1zZkdjUlZxVW1MYTN0dmoxcWNjdVhHOQotLS0tLUVORCBFRDI1NTE5IFBSSVZBVEUgS0VZLS0tLS0K
+    certSANs:
+        - 100.121.195.26
+        - 141.76.40.212
+        - 10.0.0.20
+    kubelet:
+        image: ghcr.io/siderolabs/kubelet:v1.31.12
+        defaultRuntimeSeccompProfileEnabled: true
+        nodeIP:
+            validSubnets:
+                - 10.0.0.0/24
+        disableManifestsDirectory: true
+    pods:
+        - apiVersion: v1
+          kind: Pod
+          metadata:
+            name: node-monitor
+            namespace: kube-system
+          spec:
+            containers:
+                - args:
+                    - --path.procfs=/host/proc
+                    - --path.sysfs=/host/sys
+                    - --path.rootfs=/host/root
+                    - --collector.disable-defaults
+                    - --collector.meminfo
+                    - --collector.netdev
+                    - --collector.cpu
+                  image: prom/node-exporter:v1.7.0
+                  name: monitor
+                  ports:
+                    - containerPort: 9100
+                      hostPort: 9100
+                  volumeMounts:
+                    - mountPath: /host/proc
+                      name: proc
+                      readOnly: true
+                    - mountPath: /host/sys
+                      name: sys
+                      readOnly: true
+                    - mountPath: /host/root
+                      name: root
+                      readOnly: true
+            hostNetwork: true
+            volumes:
+                - hostPath:
+                    path: /proc
+                  name: proc
+                - hostPath:
+                    path: /sys
+                  name: sys
+                - hostPath:
+                    path: /
+                  name: root
+        - apiVersion: v1
+          kind: Pod
+          metadata:
+            name: cadvisor-monitor
+            namespace: kube-system
+          spec:
+            containers:
+                - args:
+                    - --housekeeping_interval=1s
+                    - --max_housekeeping_interval=1s
+                    - --storage_duration=1m0s
+                    - --disable_metrics=advtcp,cpu_topology,cpuset,disk,diskIO,hugetlb,memory_numa,oom_event,percpu,perf_event,process,referenced_memory,resctrl,sched,tcp,udp
+                  image: gcr.io/cadvisor/cadvisor:v0.49.1
+                  limits:
+                    cpu: 300m
+                    memory: 400Mi
+                  name: cadvisor-monitor
+                  ports:
+                    - containerPort: 8080
+                      hostPort: 8080
+                  resources:
+                    requests:
+                        cpu: 100m
+                        memory: 200Mi
+                  volumeMounts:
+                    - mountPath: /rootfs
+                      name: rootfs
+                      readOnly: true
+                    - mountPath: /sys
+                      name: sys
+                      readOnly: true
+                    - mountPath: /var/run
+                      name: var-run
+                      readOnly: true
+                    - mountPath: /sys/fs/cgroup
+                      name: cgroup
+                      readOnly: true
+            hostNetwork: true
+            volumes:
+                - hostPath:
+                    path: /
+                  name: rootfs
+                - hostPath:
+                    path: /sys
+                  name: sys
+                - hostPath:
+                    path: /var/run
+                  name: var-run
+                - hostPath:
+                    path: /sys/fs/cgroup
+                  name: cgroup
+    network:
+        hostname: cloud01tal
+        interfaces:
+            - interface: eth1
+              routes:
+                - network: 0.0.0.0/0
+                  gateway: 10.0.0.1
+              dhcp: true
+            - interface: eth0
+              dhcp: true
+        nameservers:
+            - 10.0.0.1
+    install:
+        disk: /dev/sda
+        image: ghcr.io/siderolabs/installer:v1.13.1
+        wipe: false
+    time:
+        servers:
+            - /dev/ptp0
+    features:
+        rbac: true
+        stableHostname: true
+        apidCheckExtKeyUsage: true
+        diskQuotaSupport: true
+        kubePrism:
+            enabled: true
+            port: 7445
+        hostDNS:
+            enabled: true
+            forwardKubeDNSToHost: true
+    nodeLabels:
+        node.kubernetes.io/exclude-from-external-load-balancers: ""
+cluster:
+    id: jpYIMDx_wp3V8lkZhDXkGxIuxThh0qXm5Re_xqedUK4=
+    secret: xOT1XCTgZ0BZNkC3ib8XS9alphqWQAPZnrvpnlpp/lY=
+    controlPlane:
+        endpoint: https://10.0.0.20:6443
+    clusterName: mars-cluster
+    network:
+        dnsDomain: cluster.local
+        podSubnets:
+            - 10.244.0.0/16
+        serviceSubnets:
+            - 10.96.0.0/12
+    token: g1aew8.ahi62oggvz5ru6mm
+    secretboxEncryptionSecret: rfV6O/RoiaaT3kj2UEHS5eJBWOELNpkZ3ooi+0RTJkA=
+    ca:
+        crt: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUJpekNDQVRDZ0F3SUJBZ0lSQUxQYzZYVzhoN2NwZ2F5Ri9ZaHRzTk13Q2dZSUtvWkl6ajBFQXdJd0ZURVQKTUJFR0ExVUVDaE1LYTNWaVpYSnVaWFJsY3pBZUZ3MHlOakEyTWpRd056TXlNalZhRncwek5qQTJNakV3TnpNeQpNalZhTUJVeEV6QVJCZ05WQkFvVENtdDFZbVZ5Ym1WMFpYTXdXVEFUQmdjcWhrak9QUUlCQmdncWhrak9QUU1CCkJ3TkNBQVRCQXRySWwrWXpXMEVGTnNPeGdwMjBlb3E1L1pIOE5ZeFh3cms1VVAxU21PdElNZHhIUGphWnFYN00KQmdGdXpSSktDL0U5Z0VFR1ZMNDlXS2ovRWFJK28yRXdYekFPQmdOVkhROEJBZjhFQkFNQ0FvUXdIUVlEVlIwbApCQll3RkFZSUt3WUJCUVVIQXdFR0NDc0dBUVVGQndNQ01BOEdBMVVkRXdFQi93UUZNQU1CQWY4d0hRWURWUjBPCkJCWUVGRnpmb0lrOWFiOEZabzhkK3dvcHZqK0NEcFh5TUFvR0NDcUdTTTQ5QkFNQ0Ewa0FNRVlDSVFDN3RXOXcKZnVOSFUvc0JNenVtcXVscTNnNWlHZHBsMllFU3Jxb0ZyYlhTMmdJaEFNSW5zZ3Y3cE1GR2VIQnhNRmpRbFg4aApHNjRSK2FMUDBGWTNvN2VtUjhwUwotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg==
+        key: LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUVrdzNoM1UycXdQa0tzdHpOUjF6VmNHVnlwKzVzc0Z4RXc0SXRBSjNIQVJvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFd1FMYXlKZm1NMXRCQlRiRHNZS2R0SHFLdWYyUi9EV01WOEs1T1ZEOVVwanJTREhjUno0MgptYWwrekFZQmJzMFNTZ3Z4UFlCQkJsUytQVmlvL3hHaVBnPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQo=
+    aggregatorCA:
+        crt: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUJZRENDQVFhZ0F3SUJBZ0lSQVBBVlc1eWlHeHpCcmlBaEc4VUg3eEl3Q2dZSUtvWkl6ajBFQXdJd0FEQWUKRncweU5qQTJNalF3TnpNeU1qVmFGdzB6TmpBMk1qRXdOek15TWpWYU1BQXdXVEFUQmdjcWhrak9QUUlCQmdncQpoa2pPUFFNQkJ3TkNBQVFjekRYenc0eG5Ba2IzaVE1S1NyVVpEUWN2ZlVpUjhHeEhXNC9DZk1vNGZOYTVmQ3VGCjcvS3U2RGozY3I0YmRYSUxXYTU4aUt6bVE4ZkJyMW93bkphbW8yRXdYekFPQmdOVkhROEJBZjhFQkFNQ0FvUXcKSFFZRFZSMGxCQll3RkFZSUt3WUJCUVVIQXdFR0NDc0dBUVVGQndNQ01BOEdBMVVkRXdFQi93UUZNQU1CQWY4dwpIUVlEVlIwT0JCWUVGRnRwb1U0d1haa1EwTVU2dXdTMU9OUytsSEMvTUFvR0NDcUdTTTQ5QkFNQ0EwZ0FNRVVDCklRQ3Y1bTI2ZTlpRjJzYWpNWGtEeWo4WlhINmhHM1VSbE5oSzBhbXNWZXdTYmdJZ0ZicGJiaTljVzZsREtCMmwKN0FCbHh2cmJiTEtGU0tRZm9PSkJhZFh6dXNnPQotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg==
+        key: LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSU4zZ1hTd09hL0ZXN0hBODdsSHloQXJvUm90cGFaQWJGV3h5R2E4OGlIYWZvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFSE13MTg4T01ad0pHOTRrT1NrcTFHUTBITDMxSWtmQnNSMXVQd256S09Ield1WHdyaGUveQpydWc0OTNLK0czVnlDMW11ZklpczVrUEh3YTlhTUp5V3BnPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQo=
+    serviceAccount:
+        key: LS0tLS1CRUdJTiBSU0EgUFJJVkFURSBLRVktLS0tLQpNSUlKSndJQkFBS0NBZ0VBcWtsQ1VyRXA4d3RtOUN5ekc2RzBwUTA3UmlqVDYyV0h0UXhDdHB4N1Fqb0VCYUNhClJKTlhDZyt1Qlp3a0RDSnorZURvdnBETlh6akxEVVdod1lOc21qbzFYNGdXN3FReDdPOHpwam5FcXNEdzF3cHAKd1N4YVVvb285VVdMb2ZkNlMzaGFCeXFvakVFYWlwcE9zOHNSRmFNd0IrNG8zcGE5OFlCc2lPa1ZUL1RUbzRzMgorc1JreUptS2l5TFhyeTEyOHVXUVp5ZEFxYUNHeGp6RHE5dllmN3dQMHo1N25helpxU09URlZac1huWHlXa2RUCkVGMXFzTFlKTjZGb29sOTR1MElCOWZaQzhuRmpocmU1VHo0MjNWTWZackdBR21UMWx5RUh4ZTAvOEF3NE9xNkcKY3dGdmVZUzl5Z0hDZnZuNDNNZ1RCbzRyUDQrWWdEbEphd3pabWd2UFVxd283eHA5RndxbEl5aVRJYmZXRkxvcwpDcExNS0hHM1BUbjJiU21DdFhpREJSZmtIVVFOUmpCdjFXWGVOVlBUQVRYeU1pMWtwOXJGZjBJV1dtY1Z0UjdqCklFK21acVE1NTlUemtnWjhxRUhldmIwY3hreFNST2Y1Y2Z0dEsvVWIrOGplWjZGWkY0QUlkdXJPVGpQM2dUTzgKWnpsbDBCWTJCeFdxbFlGQVVMV0hzUHd4QTJ4ZHJJQWJXd0tscU1lTzNpSEQzQjJRK1Nsc3d1ZU93S1BMNGdCSgpPYTI1UVdxdlVtMEo5dXpJMjcybkQyN0tpV0c1S3Zza1ZwR0VuQ1luY3hWUVJkY01mVXZiS21jWHJwZlQwamJwCno1ZUloQnBzRU1EM2hQNmR0U2RobVhNeEFSR3pxLzJkYjh0RkJTdzQwSnloWmlyVHRCbWliTm5mRWhzQ0F3RUEKQVFLQ0FnQWI1dTRkbzVibWtxYzNlajJNMlFYREI3Ui9MZ0J2Y1U3M3ZQOFBjZnVHWWdBM3RkV2hSKzA2b2xBVwo3anMvMjhOYUhkNjFIdi92eXR3R25ETEJoUm5kK1l5MlR4UEczWk9xcVpVeWR3UEJJT1UxcnlpZDlQa0Z6a3FnCnlkanozSnVtMHgwWlVJV1dtYkpTSksraHFUUHU4akxVRWRPVGlXcXRNQ2hZbEt5ZjBkTjkyRGxWaEttbzd2T3oKRWEzNnI3M3VWZXcvNHNBbkt6ejZMWW00VnNrV1FRZnN5cSt4cWRsdWEveFZRamgyaitmNm4vWTkxN2k4Sk0vRQoxRWRUVjhadUZJWkN1YXZGa3d2R1RzTm45eDlCUzdYNCt6dXMxMzhnV05LdnZVeTlOaHRlaml0TW05OGFyOFB6ClhpOXk0OTNCdTJ6V3BhUHpnY0Z3dlRKSS9xMkcyaCt2L1V5Z2FmQmpMbXpRc1R2VE1UOE1SZ3NxWkllcFVJWk4KR1NIRmc3VkpRcnJTaVQ0dFV1MkhDTFNTSzI0NUNjQ254dDZKTUw3dnFqK2hjbDM5R3paSGZCUG1zcWhxUjVVYgpvVCtyT0ZkZkdubUdZMzFKZ21xcXN0bDloQzFoem5hYzAzVlg4bXR4Rm9TdFpRV28wSDdSTzc1QThOMHE0MFJwCnh4Um9wTitIbTdZU3F5V2x5MHd4QkZETHB4cFNCREN5Vkk0UFdwTG9ocU9wZEJQd09aSGJWUjJqZndZYnp6b3oKUXREM3F2cXl1dWVyZ3Z3aGtBNWZuRVp3TTZHRGpKcVZaa29wNEFHVjVhc2RxdU9veTNQRDlZNHUyc3JnbG0rdwpveW5OTjRLVXY2QUNtVElZQ0NCR2lMOU95MmRIc3QrMm5xV2o1dmpxM0tRbHJTTlBHUUtDQVFFQTR3bGJtVVJrCnhOZWFsUWx0b1JISzA3SWRiWEVIVHFmVnZ0SldmWHc4Ly9UeWg1Q2Jva1J2NXdiaXYwQ1VRUk5JUnpqUExJb1AKaUZZQzRYNE55NzVjbGxaSnZkMk0ybllWMzJCS0VtZm8yMXd1WUpMNi9lQ05aUHMyZGZSTmNvV0hkVDBWMGZYbApKOXhVT2NPeEhQUzhIa1J6QjJzbm12WDZLZGh0R1RmRVpVcUdpa243TjhpelhndXVyc1Z0L2NoNkplbWhIMWpLCldJSnl4ajIzZUg3d1p0SVJSTlFjWkVnU0NaNVdkdWpLaXZNcmthZTV4WVI3cEp4d29TZ3pMbkJqK1hQN204bTcKQTB5NXpkUjdRS0t3TkwxVWlySStzQjNEaXpmSGw5bzVRU3ZoaXNGQlFlc0dFRTJuS2U3b0MxdEMxLzZJNlBYdApwSzFBM29YZUZ6dlArUUtDQVFFQXdBS0d6Vnk0enRuWXZ4VGV6bUVvYlNicjhDTzNtRmR3UkdoTkxRemhlQUNTCnM2RStndGw4ZlhBd1dUOU5LS1V6Wm1teGdYZDhqRzJUUkw5c0s0TmhRY1g0ZWVtemZCTmRMV3l0UWs1VnBZMWQKTjM4UkJnVzJvTXQvWEU5TWJSWXRkZnF3TGxTNEhuV0Q4aWdlcGlUY0N3RVpySmtKWVo2c2xsVnloU08yVWFGcApFS2ZldDlrMHM1TmpOTzN3VytQOFNFRWNzM1BoV1QrYnBxNUMvM1crWk9ldEJYck1KVG85TmIvMFJkZmhIRUFqClpiMHJrYWhDV1JKTFVORkdnMGZzUkZpNzBFT1B1TnZ1cU5SYzdZVkZpNURaV2dQbGFsbUU1TWdCVmZoR3FxMEcKbG13QzlpV2M3Z0o4UFBqMHdDTklBVTNnVTByb2JIcTUvemIyMWltZnN3S0NBUUFIeW9Wck1BNnBOcURtWm1sdApzcGVjUml0K1d2ZWVPbUk2Wnl0eXFQWEs3dFAzMVAyU1J2ajBHNmRpV3N2N283YkNRdS9SSG5mRC9QZWlWMW9QCjJOdUNpVG1FbTNxKzhIaDFydTg3ekhjUU9BeWJZYy9kTUh5SnI1bEIyUDFqWmJPdFVVaFRhVFhROVYycWtjMmQKS2NUZTRRaDFnN2JiT1grNU9lVWNqVzVlNzN6SWVCdDM0WnBPS3VaMnR1MjhYTW5jVFRVclJ6ZkNhOCtXZi8ydwowK0phRlBGa3hFYXBKbFFBSW4vakdzQUFuckdyRU85dUdNckpibGpySHQ4S3crNmFXK0dSaWcyeDRrc3FCaFdvCnRTeUkwc3A0Ni83OHVqakFxVXhmS0t6NFVKSXYyY3ZzZ0MwNEdBSVpqVXBIUVgxOHZnNWl1RFhNaGVtSStWMFMKdlFtNUFvSUJBRy8weVM4VEluc1NFTXlSMmJ4U2NHVDhyZE91cjgxM0puSHNzeHRTaUdFVlRIVEt6dzB5ek9ERApPcDIvU0RrcjRrV1QyVGxaTjFrV1J5bHR5Qit6RWxGc29vNUxVeWxFalM4QVVDSDZWUHdiNmorQ3FxVnRUV2lDClgzZXVrU3lHSXVuSXkxT29lRmJpUkpZOUNHbnQwaFBraDFqWlB0d1p6aDQySW5rNU1vUjBiak9VL2tzS3JpMEwKQW15SlZIM3YrRmtWQml3b3BEd0sxN0lmcDljV2kzYUFrNlUvVGF0alF1K0ZSbVEzRlA0STg5ck5xNHJacGg0VAppYkRNNWFXRW1XSGNyMTRuRnJVK0gvRjNLZHdndWtVL3AweFNPMEdBZ3ZsM0dUaE1kTC90OVlwZDNuZ3h4RWdQClVPdW9hZVZpYlFpOXBOQk1QQ3VNZjhrcy9rNHZwUHNDZ2dFQU1JSStOZXBxaGRaekpnWURJZ2hoamZxbVZmTysKZVUvaWhSc1FibE93V2NqOUxDY3F1MytaTDJ5V1Y4eDJtSVVxQmN2dHRFajBCTTVrdzlFZ0haRkdwMnluSGxyZwpBNGdWaWhJYUhINmZ5SzdBZW4xVVo1UDk5YTBza0NUS0JGbWpGbDJ1cFg2a3FOVDUrT0ZNQ2V4WjhrNUZjaHZMCkN6TjJkM2EzQmlmSXR2ZWt0VVlWUUtrQzNRcndjaTg5bmhuS0VHNXhsNjQvbFBmWmZBcjFsRkFYb1RhYXg3L3QKbWt6L1FLbDJzaUxZYmloVEkxWHlwaCtwc2lQVDAzSlpsdHA3T0NIK3F5YWNwb21KaDdleWJSTWxsTzdLTTlNbApLUWJrNU13bWcwampBUCtVRFIzNmJ5UTl4NzB1ZGM2b1dYTW1oMDVZRGRuT096V0dITkpUeXoxLzFnPT0KLS0tLS1FTkQgUlNBIFBSSVZBVEUgS0VZLS0tLS0K
+    apiServer:
+        image: registry.k8s.io/kube-apiserver:v1.31.12
+        certSANs:
+            - 10.0.0.20
+            - 100.121.195.26
+            - 141.76.40.212
+            - 10.0.0.20
+        disablePodSecurityPolicy: true
+        admissionControl:
+            - name: PodSecurity
+              configuration:
+                apiVersion: pod-security.admission.config.k8s.io/v1alpha1
+                defaults:
+                    audit: restricted
+                    audit-version: latest
+                    enforce: baseline
+                    enforce-version: latest
+                    warn: restricted
+                    warn-version: latest
+                exemptions:
+                    namespaces:
+                        - kube-system
+                        - kubeedge
+                    runtimeClasses: []
+                    usernames: []
+                kind: PodSecurityConfiguration
+        auditPolicy:
+            apiVersion: audit.k8s.io/v1
+            kind: Policy
+            rules:
+                - level: Metadata
+    controllerManager:
+        image: registry.k8s.io/kube-controller-manager:v1.31.12
+    proxy:
+        image: registry.k8s.io/kube-proxy:v1.31.12
+    scheduler:
+        image: registry.k8s.io/kube-scheduler:v1.31.12
+    discovery:
+        enabled: true
+        registries:
+            kubernetes:
+                disabled: true
+            service: {}
+    etcd:
+        ca:
+            crt: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUJmVENDQVNPZ0F3SUJBZ0lRSmwvL24weWVUUjdnOWVSSVROTERnREFLQmdncWhrak9QUVFEQWpBUE1RMHcKQ3dZRFZRUUtFd1JsZEdOa01CNFhEVEkyTURZeU5EQTNNekl5TlZvWERUTTJNRFl5TVRBM016SXlOVm93RHpFTgpNQXNHQTFVRUNoTUVaWFJqWkRCWk1CTUdCeXFHU000OUFnRUdDQ3FHU000OUF3RUhBMElBQlA1dXZleDNYcGVpCmU4MmVxZDBnQmpwc1JkQWlET0tEb0lXMjdaK1B3OXA5YWNlTkphZS9CbzFDYUhiaWxVZW5ENGRoSDZZMWVHeloKWFg5M3gyRVVrMldqWVRCZk1BNEdBMVVkRHdFQi93UUVBd0lDaERBZEJnTlZIU1VFRmpBVUJnZ3JCZ0VGQlFjRApBUVlJS3dZQkJRVUhBd0l3RHdZRFZSMFRBUUgvQkFVd0F3RUIvekFkQmdOVkhRNEVGZ1FVdnY4SE43bURsMUY4Cnl2UnZFaWtLcGRxeVNLNHdDZ1lJS29aSXpqMEVBd0lEU0FBd1JRSWhBUFQ0SXVHUzc4ejBPMnVSY2JGQWw5bkYKdTB6akozc0habW5YSkU5S1dnc05BaUJmeHN0K2RoOFdKUXc0QnA0azZVQ1hTNWo4Ykxua002MGY0RVdGQlJCQQpjUT09Ci0tLS0tRU5EIENFUlRJRklDQVRFLS0tLS0K
+            key: LS0tLS1CRUdJTiBFQyBQUklWQVRFIEtFWS0tLS0tCk1IY0NBUUVFSUpnVWQ2aG52a2JDaFBWMHROSVg5TCs1Y0k3MEswd2hub2pKbDJRRGcybFBvQW9HQ0NxR1NNNDkKQXdFSG9VUURRZ0FFL202OTdIZGVsNko3elo2cDNTQUdPbXhGMENJTTRvT2doYmJ0bjQvRDJuMXB4NDBscDc4RwpqVUpvZHVLVlI2Y1BoMkVmcGpWNGJObGRmM2ZIWVJTVFpRPT0KLS0tLS1FTkQgRUMgUFJJVkFURSBLRVktLS0tLQo=
+---
+apiVersion: v1alpha1
+kind: RegistryMirrorConfig
+name: docker.io
+endpoints:
+    - url: http://10.0.0.22:80/v2/mars-cluster-proxy-docker-hub
+      overridePath: true
+---
+apiVersion: v1alpha1
+kind: RegistryMirrorConfig
+name: registry.k8s.io
+endpoints:
+    - url: http://10.0.0.22:80/v2mars-cluster-proxy-k8s
+      overridePath: true
+---
+apiVersion: v1alpha1
+kind: RegistryMirrorConfig
+name: ghcr.io
+endpoints:
+    - url: http://10.0.0.22:80/v2/mars-cluster-proxy-ghcr
+      overridePath: true
+---
+apiVersion: v1alpha1
+kind: RegistryAuthConfig
+name: 10.0.0.22:80
+username: admin
+password: Harbor12345
+---
+apiVersion: v1alpha1
+kind: ExtensionServiceConfig
+name: tailscale
+environment:
+    - TS_AUTHKEY=tskey-auth-kYfG5sv3mH11CNTRL-nVTrLoxD83KCh9gBNWv93KYjB47oXJ1pH

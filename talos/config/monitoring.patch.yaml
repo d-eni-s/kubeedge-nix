@@ -1,0 +1,99 @@
+# https://oneuptime.com/blog/post/2026-03-03-configure-static-pods-on-talos-linux/view
+# https://oneuptime.com/blog/post/2026-03-03-monitor-cgroup-metrics-on-talos-linux/view
+machine:
+  pods:
+    - apiVersion: v1
+      kind: Pod
+      metadata:
+        name: node-monitor
+        namespace: kube-system
+      spec:
+        hostNetwork: true
+        containers:
+          - name: monitor
+            image: prom/node-exporter:v1.7.0
+            args:
+              - "--path.procfs=/host/proc"
+              - "--path.sysfs=/host/sys"
+              - "--path.rootfs=/host/root"
+              # Only export important metrics
+              - "--collector.disable-defaults"
+              - "--collector.meminfo"
+              - "--collector.netdev"
+              - "--collector.cpu"
+            ports:
+              - containerPort: 9100
+                hostPort: 9100
+            volumeMounts:
+              - name: proc
+                mountPath: /host/proc
+                readOnly: true
+              - name: sys
+                mountPath: /host/sys
+                readOnly: true
+              - name: root
+                mountPath: /host/root
+                readOnly: true
+        volumes:
+          - name: proc
+            hostPath:
+              path: /proc
+          - name: sys
+            hostPath:
+              path: /sys
+          - name: root
+            hostPath:
+              path: /
+    - apiVersion: v1
+      kind: Pod
+      metadata:
+        name: cadvisor-monitor
+        namespace: kube-system
+      spec:
+        hostNetwork: true
+        containers:
+          - name: cadvisor-monitor
+            image: gcr.io/cadvisor/cadvisor:v0.49.1
+            args:
+              - --housekeeping_interval=1s
+              - --max_housekeeping_interval=1s
+              - --storage_duration=1m0s
+              # - --allow_dynamic_housekeeping=true
+              # See nix configuration for more details
+              - --disable_metrics=advtcp,cpu_topology,cpuset,disk,diskIO,hugetlb,memory_numa,oom_event,percpu,perf_event,process,referenced_memory,resctrl,sched,tcp,udp
+            ports:
+              - containerPort: 8080
+                hostPort: 8080
+            resources:
+              requests:
+                cpu: 100m
+                memory: 200Mi
+            limits:
+              cpu: 300m
+              memory: 400Mi
+            volumeMounts:
+              - name: rootfs
+                mountPath: /rootfs
+                readOnly: true
+              - name: sys
+                mountPath: /sys
+                readOnly: true
+              - name: var-run
+                mountPath: /var/run
+                readOnly: true
+              - name: cgroup
+                mountPath: /sys/fs/cgroup
+                readOnly: true
+        volumes:
+          - name: rootfs
+            hostPath:
+              path: /
+          - name: sys
+            hostPath:
+              path: /sys
+          - name: var-run
+            hostPath:
+              path: /var/run
+          - name: cgroup
+            hostPath:
+              path: /sys/fs/cgroup

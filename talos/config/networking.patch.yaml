@@ -1,0 +1,12 @@
+machine:
+  network:
+    nameservers:
+      - 10.0.0.1
+    interfaces:
+      - interface: eth1
+        dhcp: true
+        routes:
+          - network: 0.0.0.0/0
+            gateway: 10.0.0.1
+      - interface: eth0
+        dhcp: true

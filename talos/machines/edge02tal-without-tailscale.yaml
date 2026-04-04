@@ -1,0 +1,186 @@
+version: v1alpha1
+debug: false
+persist: true
+machine:
+    type: worker
+    token: 36vyqo.0p84c0s3ugyomyv1
+    ca:
+        crt: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUJQekNCOHFBREFnRUNBaEVBbU9DTDNlMklVYi9nMnVZaks0NU1ZVEFGQmdNclpYQXdFREVPTUF3R0ExVUUKQ2hNRmRHRnNiM013SGhjTk1qWXdOakkwTURjek1qSTFXaGNOTXpZd05qSXhNRGN6TWpJMVdqQVFNUTR3REFZRApWUVFLRXdWMFlXeHZjekFxTUFVR0F5dGxjQU1oQU9iWnlUMTE0NVFySU14WW1zWEhUcXBFY3Z0M2FHbjBzWC9WCjN2dlZsOEZ0bzJFd1h6QU9CZ05WSFE4QkFmOEVCQU1DQW9Rd0hRWURWUjBsQkJZd0ZBWUlLd1lCQlFVSEF3RUcKQ0NzR0FRVUZCd01DTUE4R0ExVWRFd0VCL3dRRk1BTUJBZjh3SFFZRFZSME9CQllFRkNnQUF6bFFEam5NeEN6awp2ME9LSGNKMnE2aW9NQVVHQXl0bGNBTkJBUGkyR1gvdWszbHRUdzBOSGFobFc0VUk3TWV1ZVUwcTRGaHoza3h0CnJLNTA5NkNwNWlDU0ZJaEFoaERJVVdKS0ViV29QaTVTVUVpTDh3eFE4bGhpTXc4PQotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg==
+        key: ""
+    certSANs: []
+    kubelet:
+        image: ghcr.io/siderolabs/kubelet:v1.31.12
+        defaultRuntimeSeccompProfileEnabled: true
+        disableManifestsDirectory: true
+    pods:
+        - apiVersion: v1
+          kind: Pod
+          metadata:
+            name: node-monitor
+            namespace: kube-system
+          spec:
+            containers:
+                - args:
+                    - --path.procfs=/host/proc
+                    - --path.sysfs=/host/sys
+                    - --path.rootfs=/host/root
+                    - --collector.disable-defaults
+                    - --collector.meminfo
+                    - --collector.netdev
+                    - --collector.cpu
+                  image: prom/node-exporter:v1.7.0
+                  name: monitor
+                  ports:
+                    - containerPort: 9100
+                      hostPort: 9100
+                  volumeMounts:
+                    - mountPath: /host/proc
+                      name: proc
+                      readOnly: true
+                    - mountPath: /host/sys
+                      name: sys
+                      readOnly: true
+                    - mountPath: /host/root
+                      name: root
+                      readOnly: true
+            hostNetwork: true
+            volumes:
+                - hostPath:
+                    path: /proc
+                  name: proc
+                - hostPath:
+                    path: /sys
+                  name: sys
+                - hostPath:
+                    path: /
+                  name: root
+        - apiVersion: v1
+          kind: Pod
+          metadata:
+            name: cadvisor-monitor
+            namespace: kube-system
+          spec:
+            containers:
+                - args:
+                    - --housekeeping_interval=1s
+                    - --max_housekeeping_interval=1s
+                    - --storage_duration=1m0s
+                    - --disable_metrics=advtcp,cpu_topology,cpuset,disk,diskIO,hugetlb,memory_numa,oom_event,percpu,perf_event,process,referenced_memory,resctrl,sched,tcp,udp
+                  image: gcr.io/cadvisor/cadvisor:v0.49.1
+                  limits:
+                    cpu: 300m
+                    memory: 400Mi
+                  name: cadvisor-monitor
+                  ports:
+                    - containerPort: 8080
+                      hostPort: 8080
+                  resources:
+                    requests:
+                        cpu: 100m
+                        memory: 200Mi
+                  volumeMounts:
+                    - mountPath: /rootfs
+                      name: rootfs
+                      readOnly: true
+                    - mountPath: /sys
+                      name: sys
+                      readOnly: true
+                    - mountPath: /var/run
+                      name: var-run
+                      readOnly: true
+                    - mountPath: /sys/fs/cgroup
+                      name: cgroup
+                      readOnly: true
+            hostNetwork: true
+            volumes:
+                - hostPath:
+                    path: /
+                  name: rootfs
+                - hostPath:
+                    path: /sys
+                  name: sys
+                - hostPath:
+                    path: /var/run
+                  name: var-run
+                - hostPath:
+                    path: /sys/fs/cgroup
+                  name: cgroup
+    network:
+        hostname: edge02tal
+        interfaces:
+            - interface: eth1
+              routes:
+                - network: 0.0.0.0/0
+                  gateway: 10.0.0.1
+              dhcp: true
+            - interface: eth0
+              dhcp: true
+        nameservers:
+            - 10.0.0.1
+    install:
+        disk: /dev/sda
+        image: ghcr.io/siderolabs/installer:v1.13.1
+        wipe: false
+    time:
+        servers:
+            - /dev/ptp0
+    features:
+        rbac: true
+        stableHostname: true
+        apidCheckExtKeyUsage: true
+        diskQuotaSupport: true
+        kubePrism:
+            enabled: true
+            port: 7445
+        hostDNS:
+            enabled: true
+            forwardKubeDNSToHost: true
+cluster:
+    id: jpYIMDx_wp3V8lkZhDXkGxIuxThh0qXm5Re_xqedUK4=
+    secret: xOT1XCTgZ0BZNkC3ib8XS9alphqWQAPZnrvpnlpp/lY=
+    controlPlane:
+        endpoint: https://10.0.0.20:6443
+    clusterName: mars-cluster
+    network:
+        dnsDomain: cluster.local
+        podSubnets:
+            - 10.244.0.0/16
+        serviceSubnets:
+            - 10.96.0.0/12
+    token: g1aew8.ahi62oggvz5ru6mm
+    ca:
+        crt: LS0tLS1CRUdJTiBDRVJUSUZJQ0FURS0tLS0tCk1JSUJpekNDQVRDZ0F3SUJBZ0lSQUxQYzZYVzhoN2NwZ2F5Ri9ZaHRzTk13Q2dZSUtvWkl6ajBFQXdJd0ZURVQKTUJFR0ExVUVDaE1LYTNWaVpYSnVaWFJsY3pBZUZ3MHlOakEyTWpRd056TXlNalZhRncwek5qQTJNakV3TnpNeQpNalZhTUJVeEV6QVJCZ05WQkFvVENtdDFZbVZ5Ym1WMFpYTXdXVEFUQmdjcWhrak9QUUlCQmdncWhrak9QUU1CCkJ3TkNBQVRCQXRySWwrWXpXMEVGTnNPeGdwMjBlb3E1L1pIOE5ZeFh3cms1VVAxU21PdElNZHhIUGphWnFYN00KQmdGdXpSSktDL0U5Z0VFR1ZMNDlXS2ovRWFJK28yRXdYekFPQmdOVkhROEJBZjhFQkFNQ0FvUXdIUVlEVlIwbApCQll3RkFZSUt3WUJCUVVIQXdFR0NDc0dBUVVGQndNQ01BOEdBMVVkRXdFQi93UUZNQU1CQWY4d0hRWURWUjBPCkJCWUVGRnpmb0lrOWFiOEZabzhkK3dvcHZqK0NEcFh5TUFvR0NDcUdTTTQ5QkFNQ0Ewa0FNRVlDSVFDN3RXOXcKZnVOSFUvc0JNenVtcXVscTNnNWlHZHBsMllFU3Jxb0ZyYlhTMmdJaEFNSW5zZ3Y3cE1GR2VIQnhNRmpRbFg4aApHNjRSK2FMUDBGWTNvN2VtUjhwUwotLS0tLUVORCBDRVJUSUZJQ0FURS0tLS0tCg==
+        key: ""
+    discovery:
+        enabled: true
+        registries:
+            kubernetes:
+                disabled: true
+            service: {}
+---
+apiVersion: v1alpha1
+kind: RegistryMirrorConfig
+name: docker.io
+endpoints:
+    - url: http://10.0.0.22:80/v2/mars-cluster-proxy-docker-hub
+      overridePath: true
+---
+apiVersion: v1alpha1
+kind: RegistryMirrorConfig
+name: registry.k8s.io
+endpoints:
+    - url: http://10.0.0.22:80/v2mars-cluster-proxy-k8s
+      overridePath: true
+---
+apiVersion: v1alpha1
+kind: RegistryMirrorConfig
+name: ghcr.io
+endpoints:
+    - url: http://10.0.0.22:80/v2/mars-cluster-proxy-ghcr
+      overridePath: true
+---
+apiVersion: v1alpha1
+kind: RegistryAuthConfig
+name: 10.0.0.22:80
+username: admin
+password: Harbor12345
