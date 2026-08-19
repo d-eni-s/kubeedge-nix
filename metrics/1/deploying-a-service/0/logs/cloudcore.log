@@ -1,0 +1,9 @@
+E0812 11:29:01.144383       1 objectsync.go:93] The ObjectResourceVersion is empty in status of objectsync: kubeedgeworker.172f46d8-010b-4a83-b453-5dd22a9d86a3
+I0812 11:29:10.298272       1 upstream.go:92] Dispatch message: a4de913b-b0a4-4646-b3a3-9caccd3e105d
+I0812 11:29:10.298291       1 upstream.go:99] Message: a4de913b-b0a4-4646-b3a3-9caccd3e105d, resource type is: membership/detail
+I0812 11:30:10.298888       1 upstream.go:92] Dispatch message: a4de913b-b0a4-4646-b3a3-9caccd3e105d
+I0812 11:30:10.298913       1 upstream.go:99] Message: a4de913b-b0a4-4646-b3a3-9caccd3e105d, resource type is: membership/detail
+I0812 11:31:10.299260       1 upstream.go:92] Dispatch message: a4de913b-b0a4-4646-b3a3-9caccd3e105d
+I0812 11:31:10.299281       1 upstream.go:99] Message: a4de913b-b0a4-4646-b3a3-9caccd3e105d, resource type is: membership/detail
+I0812 11:32:10.850893       1 upstream.go:92] Dispatch message: a4de913b-b0a4-4646-b3a3-9caccd3e105d
+I0812 11:32:10.850920       1 upstream.go:99] Message: a4de913b-b0a4-4646-b3a3-9caccd3e105d, resource type is: membership/detail

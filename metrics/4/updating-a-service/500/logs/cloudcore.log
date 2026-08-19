@@ -1,0 +1,8 @@
+I0813 23:58:45.733406       1 upstream.go:92] Dispatch message: c349bc59-cd05-4f90-b947-4438acc71f24
+I0813 23:58:45.733434       1 upstream.go:99] Message: c349bc59-cd05-4f90-b947-4438acc71f24, resource type is: membership/detail
+I0813 23:59:45.734985       1 upstream.go:92] Dispatch message: c349bc59-cd05-4f90-b947-4438acc71f24
+I0813 23:59:45.735009       1 upstream.go:99] Message: c349bc59-cd05-4f90-b947-4438acc71f24, resource type is: membership/detail
+I0814 00:00:45.735802       1 upstream.go:92] Dispatch message: c349bc59-cd05-4f90-b947-4438acc71f24
+I0814 00:00:45.735823       1 upstream.go:99] Message: c349bc59-cd05-4f90-b947-4438acc71f24, resource type is: membership/detail
+I0814 00:01:45.737699       1 upstream.go:92] Dispatch message: c349bc59-cd05-4f90-b947-4438acc71f24
+I0814 00:01:45.737715       1 upstream.go:99] Message: c349bc59-cd05-4f90-b947-4438acc71f24, resource type is: membership/detail

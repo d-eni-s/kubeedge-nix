@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-mg9wd",
+  "phase": "running",
+  "node": "edge02tal"
+}

@@ -1,0 +1,8 @@
+I0812 23:22:40.600544       1 upstream.go:92] Dispatch message: bd66b98c-ea81-448a-a5ac-0941591858f8
+I0812 23:22:40.600568       1 upstream.go:99] Message: bd66b98c-ea81-448a-a5ac-0941591858f8, resource type is: membership/detail
+I0812 23:23:40.604692       1 upstream.go:92] Dispatch message: bd66b98c-ea81-448a-a5ac-0941591858f8
+I0812 23:23:40.604719       1 upstream.go:99] Message: bd66b98c-ea81-448a-a5ac-0941591858f8, resource type is: membership/detail
+I0812 23:24:40.602158       1 upstream.go:92] Dispatch message: bd66b98c-ea81-448a-a5ac-0941591858f8
+I0812 23:24:40.602183       1 upstream.go:99] Message: bd66b98c-ea81-448a-a5ac-0941591858f8, resource type is: membership/detail
+I0812 23:25:40.603320       1 upstream.go:92] Dispatch message: bd66b98c-ea81-448a-a5ac-0941591858f8
+I0812 23:25:40.603342       1 upstream.go:99] Message: bd66b98c-ea81-448a-a5ac-0941591858f8, resource type is: membership/detail

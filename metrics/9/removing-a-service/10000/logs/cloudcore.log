@@ -1,0 +1,9 @@
+E0816 11:43:38.087202       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: 3ae08381-f685-477f-a10d-58f4f577ed3c ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/default/pod/nginx-daemonset-p9zzt Operation: update
+E0816 11:44:03.090879       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: c05fd0ff-8b36-4341-b3e6-2241a4591e4c ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/default/pod/nginx-daemonset-p9zzt Operation: update
+I0816 11:44:03.817910       1 upstream.go:92] Dispatch message: 1a9f86ea-d117-4b92-bbfa-3da78018b44c
+I0816 11:44:03.817932       1 upstream.go:99] Message: 1a9f86ea-d117-4b92-bbfa-3da78018b44c, resource type is: membership/detail
+E0816 11:44:28.110873       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: 29d4691a-8d87-486c-b790-8322985673fd ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/default/pod/nginx-daemonset-p9zzt Operation: update
+I0816 11:45:03.818272       1 upstream.go:92] Dispatch message: 1a9f86ea-d117-4b92-bbfa-3da78018b44c
+I0816 11:45:03.818293       1 upstream.go:99] Message: 1a9f86ea-d117-4b92-bbfa-3da78018b44c, resource type is: membership/detail
+I0816 11:46:03.819412       1 upstream.go:92] Dispatch message: 1a9f86ea-d117-4b92-bbfa-3da78018b44c
+I0816 11:46:03.819428       1 upstream.go:99] Message: 1a9f86ea-d117-4b92-bbfa-3da78018b44c, resource type is: membership/detail

@@ -1,0 +1,9 @@
+E0812 13:38:02.555327       1 node_session.go:195] syncAckMessage err: message c17540b3-b38a-4842-a92a-19c1aae42f4c not found
+I0812 13:38:23.725878       1 upstream.go:92] Dispatch message: a955c8e2-12ce-4dce-a1c0-fc0f6c1a87b4
+I0812 13:38:23.725898       1 upstream.go:99] Message: a955c8e2-12ce-4dce-a1c0-fc0f6c1a87b4, resource type is: membership/detail
+I0812 13:39:23.727373       1 upstream.go:92] Dispatch message: a955c8e2-12ce-4dce-a1c0-fc0f6c1a87b4
+I0812 13:39:23.727398       1 upstream.go:99] Message: a955c8e2-12ce-4dce-a1c0-fc0f6c1a87b4, resource type is: membership/detail
+I0812 13:40:23.729107       1 upstream.go:92] Dispatch message: a955c8e2-12ce-4dce-a1c0-fc0f6c1a87b4
+I0812 13:40:23.729159       1 upstream.go:99] Message: a955c8e2-12ce-4dce-a1c0-fc0f6c1a87b4, resource type is: membership/detail
+I0812 13:41:23.735249       1 upstream.go:92] Dispatch message: a955c8e2-12ce-4dce-a1c0-fc0f6c1a87b4
+I0812 13:41:23.735271       1 upstream.go:99] Message: a955c8e2-12ce-4dce-a1c0-fc0f6c1a87b4, resource type is: membership/detail

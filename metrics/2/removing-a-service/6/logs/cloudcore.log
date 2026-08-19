@@ -1,0 +1,8 @@
+I0813 02:22:04.919302       1 upstream.go:92] Dispatch message: c0732197-ecea-4f31-aced-cff0e478894a
+I0813 02:22:04.919323       1 upstream.go:99] Message: c0732197-ecea-4f31-aced-cff0e478894a, resource type is: membership/detail
+I0813 02:23:04.920160       1 upstream.go:92] Dispatch message: c0732197-ecea-4f31-aced-cff0e478894a
+I0813 02:23:04.920182       1 upstream.go:99] Message: c0732197-ecea-4f31-aced-cff0e478894a, resource type is: membership/detail
+I0813 02:24:04.921432       1 upstream.go:92] Dispatch message: c0732197-ecea-4f31-aced-cff0e478894a
+I0813 02:24:04.921452       1 upstream.go:99] Message: c0732197-ecea-4f31-aced-cff0e478894a, resource type is: membership/detail
+I0813 02:25:04.970961       1 upstream.go:92] Dispatch message: c0732197-ecea-4f31-aced-cff0e478894a
+I0813 02:25:04.971047       1 upstream.go:99] Message: c0732197-ecea-4f31-aced-cff0e478894a, resource type is: membership/detail

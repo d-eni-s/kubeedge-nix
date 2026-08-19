@@ -1,0 +1,6 @@
+I0814 10:16:05.825322       1 upstream.go:92] Dispatch message: ad13010d-9166-4636-bf02-e16ccafa7dbf
+I0814 10:16:05.825344       1 upstream.go:99] Message: ad13010d-9166-4636-bf02-e16ccafa7dbf, resource type is: membership/detail
+I0814 10:17:05.825656       1 upstream.go:92] Dispatch message: ad13010d-9166-4636-bf02-e16ccafa7dbf
+I0814 10:17:05.825675       1 upstream.go:99] Message: ad13010d-9166-4636-bf02-e16ccafa7dbf, resource type is: membership/detail
+I0814 10:18:05.826273       1 upstream.go:92] Dispatch message: ad13010d-9166-4636-bf02-e16ccafa7dbf
+I0814 10:18:05.826292       1 upstream.go:99] Message: ad13010d-9166-4636-bf02-e16ccafa7dbf, resource type is: membership/detail

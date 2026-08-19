@@ -1,0 +1,10 @@
+{
+  "name": "nginx-daemonset-m4psb",
+  "phase": "Completed",
+  "node": "kubeedgeworker"
+}
+{
+  "name": "nginx-daemonset-qls6f",
+  "phase": "running",
+  "node": "cloud01tal"
+}

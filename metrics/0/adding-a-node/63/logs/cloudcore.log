@@ -1,0 +1,20 @@
+I0817 00:53:25.357945       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+W0817 00:53:25.357943       1 upstream.go:225] parse message: f50bf1ff-5cb4-45c3-900a-43e879b714d4 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0817 00:53:25.358159       1 node_session.go:137] Start session for edge node kubeedgeworker
+I0817 00:53:25.488643       1 upstream.go:92] Dispatch message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c
+I0817 00:53:25.488668       1 upstream.go:99] Message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c, resource type is: membership/detail
+W0817 00:53:25.582714       1 upstream.go:813] message: 32655220-9c33-46c9-8a24-4aff2ca58493 process failure, resource not found, namespace: default, name: kubeedgeworker
+I0817 00:53:27.358857       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker, internalIP 10.0.0.32
+E0817 00:53:34.647596       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+I0817 00:55:24.323657       1 upstream.go:92] Dispatch message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c
+I0817 00:55:24.323679       1 upstream.go:99] Message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c, resource type is: membership/detail
+I0817 00:56:24.325074       1 upstream.go:92] Dispatch message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c
+I0817 00:56:24.325100       1 upstream.go:99] Message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c, resource type is: membership/detail
+I0817 00:57:24.326208       1 upstream.go:92] Dispatch message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c
+I0817 00:57:24.326235       1 upstream.go:99] Message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c, resource type is: membership/detail
+I0817 00:58:24.327018       1 upstream.go:92] Dispatch message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c
+I0817 00:58:24.327040       1 upstream.go:99] Message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c, resource type is: membership/detail
+I0817 00:59:24.327969       1 upstream.go:92] Dispatch message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c
+I0817 00:59:24.327990       1 upstream.go:99] Message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c, resource type is: membership/detail
+I0817 01:00:24.329860       1 upstream.go:92] Dispatch message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c
+I0817 01:00:24.329889       1 upstream.go:99] Message: cc84a379-18f3-4481-8d52-d9d6ad9ab33c, resource type is: membership/detail

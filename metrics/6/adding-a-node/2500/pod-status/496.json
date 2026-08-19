@@ -1,0 +1,10 @@
+{
+  "name": "nginx-daemonset-brskf",
+  "phase": "running",
+  "node": "edge02tal"
+}
+{
+  "name": "nginx-daemonset-sd95x",
+  "phase": "running",
+  "node": "cloud01tal"
+}

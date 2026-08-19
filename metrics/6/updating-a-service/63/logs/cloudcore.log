@@ -1,0 +1,8 @@
+I0814 22:38:54.909519       1 upstream.go:92] Dispatch message: baf4ab39-b071-42b5-a7ba-01af57bcea4f
+I0814 22:38:54.909547       1 upstream.go:99] Message: baf4ab39-b071-42b5-a7ba-01af57bcea4f, resource type is: membership/detail
+I0814 22:39:54.910119       1 upstream.go:92] Dispatch message: baf4ab39-b071-42b5-a7ba-01af57bcea4f
+I0814 22:39:54.910147       1 upstream.go:99] Message: baf4ab39-b071-42b5-a7ba-01af57bcea4f, resource type is: membership/detail
+I0814 22:40:54.911066       1 upstream.go:92] Dispatch message: baf4ab39-b071-42b5-a7ba-01af57bcea4f
+I0814 22:40:54.911090       1 upstream.go:99] Message: baf4ab39-b071-42b5-a7ba-01af57bcea4f, resource type is: membership/detail
+I0814 22:41:54.911798       1 upstream.go:92] Dispatch message: baf4ab39-b071-42b5-a7ba-01af57bcea4f
+I0814 22:41:54.911821       1 upstream.go:99] Message: baf4ab39-b071-42b5-a7ba-01af57bcea4f, resource type is: membership/detail

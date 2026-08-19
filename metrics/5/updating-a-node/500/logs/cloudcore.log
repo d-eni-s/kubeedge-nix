@@ -1,0 +1,32 @@
+I0814 18:13:58.890748       1 upstream.go:92] Dispatch message: ee203d43-fe0e-48d2-954b-5aa950e8f5ad
+I0814 18:13:58.890773       1 upstream.go:99] Message: ee203d43-fe0e-48d2-954b-5aa950e8f5ad, resource type is: membership/detail
+W0814 18:14:00.144884       1 upstream.go:225] parse message:  resource type with error, message resource: node/kubeedgeworker/, err: resource type not found
+E0814 18:14:00.265811       1 session.go:68] get Tunnel session [kubeedgeworker] reader error websocket: close 1006 (abnormal closure): unexpected EOF
+E0814 18:14:00.449150       1 ws.go:108] failed to read message, error: websocket: close 1006 (abnormal closure): unexpected EOF
+E0814 18:14:00.449279       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+I0814 18:14:00.449314       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0814 18:14:00.449365       1 upstream.go:225] parse message: 3c27ff72-b64a-4da2-afda-d5e178b0daa7 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+E0814 18:14:00.449380       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+E0814 18:14:00.449390       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown
+I0814 18:14:10.772959       1 message_handler.go:143] edge node kubeedgeworker2 for project e632aba927ea4ac2b575ec1603d56f10 connected
+W0814 18:14:10.773038       1 upstream.go:225] parse message: b445f0d0-d409-4ccc-a03a-ee0fdb6a7498 resource type with error, message resource: node/kubeedgeworker2, err: resource type not found
+I0814 18:14:10.773065       1 node_session.go:137] Start session for edge node kubeedgeworker2
+I0814 18:14:11.775373       1 upstream.go:92] Dispatch message: 768565f9-4bda-4255-92bf-23f553807b96
+I0814 18:14:11.775404       1 upstream.go:99] Message: 768565f9-4bda-4255-92bf-23f553807b96, resource type is: membership/detail
+W0814 18:14:11.796196       1 upstream.go:813] message: b293e53c-24aa-4f1f-b812-14bc6995ebbf process failure, resource not found, namespace: default, name: kubeedgeworker2
+I0814 18:14:12.776128       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker2, internalIP 10.0.0.32
+E0814 18:14:12.783992       1 tunnelserver.go:224] Failed while getting a Node to retry updating node KubeletEndpoint Port, node: kubeedgeworker2, error: nodes "kubeedgeworker2" not found
+E0814 18:14:12.789746       1 message_handler.go:165] All attempts fail:
+#1: failed to get node:kubeedgeworker2,err:nodes "kubeedgeworker2" not found
+#2: failed to get node:kubeedgeworker2,err:nodes "kubeedgeworker2" not found
+#3: failed to get node:kubeedgeworker2,err:nodes "kubeedgeworker2" not found
+W0814 18:14:13.086578       1 upstream.go:813] message: eefa0dd4-c2df-4666-ac5b-c85ec367d1bc process failure, resource not found, namespace: default, name: kubeedgeworker2
+E0814 18:14:13.131905       1 upstream.go:1396] Query lease kubeedgeworker2 failed, error: lease.coordination.k8s.io "kubeedgeworker2" not found
+W0814 18:14:14.144718       1 upstream.go:813] message: de3e2a07-a618-4a11-a5ab-99c8ad2d78bf process failure, resource not found, namespace: default, name: kubeedgeworker2
+E0814 18:14:15.168656       1 upstream.go:1339] create lease kubeedgeworker2 failed, error: Lease.coordination.k8s.io "kubeedgeworker2" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+E0814 18:14:16.385272       1 upstream.go:1396] Query lease kubeedgeworker2 failed, error: lease.coordination.k8s.io "kubeedgeworker2" not found
+W0814 18:14:34.527266       1 message_dispatcher.go:508] message pool for edge node kubeedgeworker not found and created now
+I0814 18:16:02.713572       1 upstream.go:92] Dispatch message: 768565f9-4bda-4255-92bf-23f553807b96
+I0814 18:16:02.713593       1 upstream.go:99] Message: 768565f9-4bda-4255-92bf-23f553807b96, resource type is: membership/detail
+I0814 18:17:02.780163       1 upstream.go:92] Dispatch message: 768565f9-4bda-4255-92bf-23f553807b96
+I0814 18:17:02.780184       1 upstream.go:99] Message: 768565f9-4bda-4255-92bf-23f553807b96, resource type is: membership/detail

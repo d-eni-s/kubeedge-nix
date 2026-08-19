@@ -1,0 +1,6 @@
+I0813 13:45:57.152339       1 upstream.go:92] Dispatch message: cc95cdb8-3173-4d35-8f4f-7070b09a232c
+I0813 13:45:57.152451       1 upstream.go:99] Message: cc95cdb8-3173-4d35-8f4f-7070b09a232c, resource type is: membership/detail
+I0813 13:46:57.153544       1 upstream.go:92] Dispatch message: cc95cdb8-3173-4d35-8f4f-7070b09a232c
+I0813 13:46:57.153567       1 upstream.go:99] Message: cc95cdb8-3173-4d35-8f4f-7070b09a232c, resource type is: membership/detail
+I0813 13:47:57.154374       1 upstream.go:92] Dispatch message: cc95cdb8-3173-4d35-8f4f-7070b09a232c
+I0813 13:47:57.154446       1 upstream.go:99] Message: cc95cdb8-3173-4d35-8f4f-7070b09a232c, resource type is: membership/detail

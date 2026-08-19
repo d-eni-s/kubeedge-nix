@@ -1,0 +1,8 @@
+I0816 10:29:23.953277       1 upstream.go:92] Dispatch message: 0f7622da-d524-4733-9270-55ebbadbd1cf
+I0816 10:29:23.953569       1 upstream.go:99] Message: 0f7622da-d524-4733-9270-55ebbadbd1cf, resource type is: membership/detail
+I0816 10:30:23.954394       1 upstream.go:92] Dispatch message: 0f7622da-d524-4733-9270-55ebbadbd1cf
+I0816 10:30:23.954447       1 upstream.go:99] Message: 0f7622da-d524-4733-9270-55ebbadbd1cf, resource type is: membership/detail
+I0816 10:31:23.955341       1 upstream.go:92] Dispatch message: 0f7622da-d524-4733-9270-55ebbadbd1cf
+I0816 10:31:23.955367       1 upstream.go:99] Message: 0f7622da-d524-4733-9270-55ebbadbd1cf, resource type is: membership/detail
+I0816 10:32:23.955543       1 upstream.go:92] Dispatch message: 0f7622da-d524-4733-9270-55ebbadbd1cf
+I0816 10:32:23.955958       1 upstream.go:99] Message: 0f7622da-d524-4733-9270-55ebbadbd1cf, resource type is: membership/detail

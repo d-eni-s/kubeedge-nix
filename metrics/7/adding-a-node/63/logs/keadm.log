@@ -1,0 +1,16 @@
+Aug 15 15:22:46 kubeedgeworker systemd[1]: Starting keadm.service...
+Aug 15 15:22:46 kubeedgeworker keadm-start[1749]: I0815 15:22:46.837260    1749 join.go:73] 1. Check KubeEdge edgecore process status
+Aug 15 15:22:46 kubeedgeworker keadm-start[1749]: I0815 15:22:46.852945    1749 join.go:82] 2. Check if the management directory is clean
+Aug 15 15:22:46 kubeedgeworker keadm-start[1749]: I0815 15:22:46.853053    1749 join.go:97] 3. Check if the node name is valid
+Aug 15 15:22:47 kubeedgeworker keadm-start[1749]: I0815 15:22:47.374324    1749 join_others.go:191] 4. Create the necessary directories
+Aug 15 15:22:47 kubeedgeworker keadm-start[1749]: I0815 15:22:47.410060    1749 join_others.go:258] 5. Pull Images
+Aug 15 15:22:55 kubeedgeworker keadm-start[1749]: I0815 15:22:55.574411    1749 join_others.go:263] 6. Copy resources from the image to the management directory
+Aug 15 15:22:59 kubeedgeworker keadm-start[1749]: I0815 15:22:59.205725    1749 join_others.go:202] 7. Generate systemd service file
+Aug 15 15:22:59 kubeedgeworker keadm-start[1749]: I0815 15:22:59.207466    1749 join_others.go:219] 8. Generate EdgeCore default configuration
+Aug 15 15:22:59 kubeedgeworker keadm-start[1749]: I0815 15:22:59.208634    1749 join_others.go:118] The configuration does not exist or the parsing fails, and the default configuration is generated
+Aug 15 15:22:59 kubeedgeworker keadm-start[1749]: W0815 15:22:59.244755    1749 validation.go:71] NodeIP is empty , use default ip which can connect to cloud.
+Aug 15 15:22:59 kubeedgeworker keadm-start[1749]: I0815 15:22:59.247887    1749 join_others.go:224] 9. Run EdgeCore daemon
+Aug 15 15:22:59 kubeedgeworker keadm-start[1749]: Error: edge node join failed: start edgecore failed: failed to exec [bash -c sudo systemctl daemon-reload && sudo systemctl enable edgecore && sudo systemctl start edgecore], err: bash: line 1: sudo: command not found
+Aug 15 15:22:59 kubeedgeworker systemd[1]: keadm.service: Deactivated successfully.
+Aug 15 15:22:59 kubeedgeworker systemd[1]: Finished keadm.service.
+Aug 15 15:22:59 kubeedgeworker systemd[1]: keadm.service: Consumed 201ms CPU time over 12.570s wall clock time, 59.2M memory peak, 40.7M read from disk, 4K written to disk, 1.2K incoming IP traffic, 982B outgoing IP traffic.

@@ -1,0 +1,8 @@
+I0815 20:13:30.136385       1 upstream.go:92] Dispatch message: 2c450242-1b36-4046-b907-a683ecba986e
+I0815 20:13:30.136409       1 upstream.go:99] Message: 2c450242-1b36-4046-b907-a683ecba986e, resource type is: membership/detail
+I0815 20:14:30.137140       1 upstream.go:92] Dispatch message: 2c450242-1b36-4046-b907-a683ecba986e
+I0815 20:14:30.137158       1 upstream.go:99] Message: 2c450242-1b36-4046-b907-a683ecba986e, resource type is: membership/detail
+I0815 20:15:30.138347       1 upstream.go:92] Dispatch message: 2c450242-1b36-4046-b907-a683ecba986e
+I0815 20:15:30.138370       1 upstream.go:99] Message: 2c450242-1b36-4046-b907-a683ecba986e, resource type is: membership/detail
+I0815 20:16:30.143481       1 upstream.go:92] Dispatch message: 2c450242-1b36-4046-b907-a683ecba986e
+I0815 20:16:30.143560       1 upstream.go:99] Message: 2c450242-1b36-4046-b907-a683ecba986e, resource type is: membership/detail

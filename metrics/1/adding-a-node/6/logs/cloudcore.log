@@ -1,0 +1,21 @@
+I0812 16:36:36.715050       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+I0812 16:36:36.715131       1 node_session.go:137] Start session for edge node kubeedgeworker
+W0812 16:36:36.715050       1 upstream.go:225] parse message: 41719e92-f639-4be6-9e83-972e101ded18 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0812 16:36:36.729650       1 upstream.go:92] Dispatch message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6
+I0812 16:36:36.729680       1 upstream.go:99] Message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6, resource type is: membership/detail
+I0812 16:36:38.720068       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker, internalIP 10.0.0.32
+E0812 16:36:46.608127       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+I0812 16:38:36.504137       1 upstream.go:92] Dispatch message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6
+I0812 16:38:36.504159       1 upstream.go:99] Message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6, resource type is: membership/detail
+I0812 16:39:36.505618       1 upstream.go:92] Dispatch message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6
+I0812 16:39:36.505644       1 upstream.go:99] Message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6, resource type is: membership/detail
+I0812 16:40:36.507073       1 upstream.go:92] Dispatch message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6
+I0812 16:40:36.507094       1 upstream.go:99] Message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6, resource type is: membership/detail
+I0812 16:41:36.507432       1 upstream.go:92] Dispatch message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6
+I0812 16:41:36.507453       1 upstream.go:99] Message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6, resource type is: membership/detail
+I0812 16:42:36.507587       1 upstream.go:92] Dispatch message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6
+I0812 16:42:36.507613       1 upstream.go:99] Message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6, resource type is: membership/detail
+I0812 16:43:36.509027       1 upstream.go:92] Dispatch message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6
+I0812 16:43:36.509074       1 upstream.go:99] Message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6, resource type is: membership/detail
+I0812 16:44:36.509076       1 upstream.go:92] Dispatch message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6
+I0812 16:44:36.509101       1 upstream.go:99] Message: bc4b11ce-ec5b-4738-bcba-1f4d1f24b8f6, resource type is: membership/detail

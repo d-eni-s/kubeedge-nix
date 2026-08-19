@@ -1,0 +1,17 @@
+I0816 05:31:43.845921       1 synccontroller.go:175] ObjectSync kubeedgeworker.c660f19c-13e3-455d-9ebf-9a7fe7b6ba89 will be deleted since node kubeedgeworker has been deleted
+W0816 05:31:43.848660       1 node_session.go:285] node kubeedgeworker is deleted, message for node will be cleaned up
+I0816 05:31:43.849212       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+E0816 05:31:43.850186       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+E0816 05:31:43.852465       1 ws.go:108] failed to read message, error: read tcp 10.0.0.20:10000->10.0.0.32:52826: use of closed network connection
+E0816 05:31:43.852505       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+E0816 05:31:43.852514       1 message_handler.go:204] session not found for node kubeedgeworker
+W0816 05:31:43.853007       1 upstream.go:225] parse message: 4cbef177-f8de-4d07-bf00-3c97358967da resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0816 05:31:43.859697       1 synccontroller.go:175] ObjectSync kubeedgeworker.820d2535-81a0-4f98-ae52-0847b4388368 will be deleted since node kubeedgeworker has been deleted
+I0816 05:31:43.872187       1 synccontroller.go:175] ObjectSync kubeedgeworker.8f4bfa38-bf6c-42c3-af31-fad8ce763ded will be deleted since node kubeedgeworker has been deleted
+I0816 05:31:43.884132       1 synccontroller.go:175] ObjectSync kubeedgeworker.39ea9cd6-accb-4f35-9d8d-4fca5ea13c09 will be deleted since node kubeedgeworker has been deleted
+I0816 05:31:43.891517       1 synccontroller.go:175] ObjectSync kubeedgeworker.4d41a8d8-3c40-4bff-9c6e-1bcb1dc4a659 will be deleted since node kubeedgeworker has been deleted
+I0816 05:31:43.898209       1 synccontroller.go:175] ObjectSync kubeedgeworker.172f46d8-010b-4a83-b453-5dd22a9d86a3 will be deleted since node kubeedgeworker has been deleted
+I0816 05:31:43.904938       1 synccontroller.go:175] ObjectSync kubeedgeworker.d293bde2-92d3-4398-ac09-b5eb492bf4cc will be deleted since node kubeedgeworker has been deleted
+I0816 05:31:43.914720       1 synccontroller.go:175] ObjectSync kubeedgeworker.682775cd-cd6d-4fcd-a208-738abe817eca will be deleted since node kubeedgeworker has been deleted
+I0816 05:31:43.924086       1 synccontroller.go:175] ObjectSync kubeedgeworker.8abacf22-0bc3-4ca1-9867-0636c75403e0 will be deleted since node kubeedgeworker has been deleted
+E0816 05:34:15.260976       1 session.go:68] get Tunnel session [kubeedgeworker] reader error read tcp 10.0.0.20:10004->10.0.0.32:58958: read: connection timed out

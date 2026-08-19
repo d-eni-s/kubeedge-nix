@@ -1,0 +1,7 @@
+I0815 10:37:01.964303       1 upstream.go:92] Dispatch message: deca5adc-7a3f-4510-af7d-03710fd91c9c
+I0815 10:37:01.964322       1 upstream.go:99] Message: deca5adc-7a3f-4510-af7d-03710fd91c9c, resource type is: membership/detail
+I0815 10:38:01.965673       1 upstream.go:92] Dispatch message: deca5adc-7a3f-4510-af7d-03710fd91c9c
+I0815 10:38:01.965732       1 upstream.go:99] Message: deca5adc-7a3f-4510-af7d-03710fd91c9c, resource type is: membership/detail
+I0815 10:39:01.966816       1 upstream.go:92] Dispatch message: deca5adc-7a3f-4510-af7d-03710fd91c9c
+I0815 10:39:01.966842       1 upstream.go:99] Message: deca5adc-7a3f-4510-af7d-03710fd91c9c, resource type is: membership/detail
+E0815 10:39:42.710100       1 node_session.go:195] syncAckMessage err: message 35da972a-30c3-4d38-b875-26b476b85e57 not found

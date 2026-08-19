@@ -1,0 +1,6 @@
+Aug 15 06:06:37 kubeedgeworker containerd[1107]: time="2026-08-15T06:06:37.611505378+02:00" level=info msg="RemoveContainer for \"035b61e8bb29a061298eaded4f6e4d1c2af5e80279a34ea1923bb65dd223a309\""
+Aug 15 06:06:37 kubeedgeworker containerd[1107]: time="2026-08-15T06:06:37.617183030+02:00" level=info msg="RemoveContainer for \"035b61e8bb29a061298eaded4f6e4d1c2af5e80279a34ea1923bb65dd223a309\" returns successfully"
+Aug 15 06:06:37 kubeedgeworker containerd[1107]: time="2026-08-15T06:06:37.618210823+02:00" level=info msg="RemoveContainer for \"8b08621f9cd31a494e21eca887a9e6fbce7cf6b5fd4a6a2a8e294484e59e8c6a\""
+Aug 15 06:06:37 kubeedgeworker containerd[1107]: time="2026-08-15T06:06:37.623171878+02:00" level=info msg="RemoveContainer for \"8b08621f9cd31a494e21eca887a9e6fbce7cf6b5fd4a6a2a8e294484e59e8c6a\" returns successfully"
+Aug 15 06:06:37 kubeedgeworker containerd[1107]: time="2026-08-15T06:06:37.624078926+02:00" level=info msg="RemoveContainer for \"6a8a2f95e10792ecc93495fea32aed1407ac675dc55dda5e3825aa22ad1b3584\""
+Aug 15 06:06:37 kubeedgeworker containerd[1107]: time="2026-08-15T06:06:37.629114062+02:00" level=info msg="RemoveContainer for \"6a8a2f95e10792ecc93495fea32aed1407ac675dc55dda5e3825aa22ad1b3584\" returns successfully"

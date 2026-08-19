@@ -1,0 +1,19 @@
+I0813 15:32:13.770489       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+I0813 15:32:13.770570       1 node_session.go:137] Start session for edge node kubeedgeworker
+W0813 15:32:13.770481       1 upstream.go:225] parse message: 694735a0-72b3-45b4-b56f-74e4f4579bdc resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0813 15:32:13.785239       1 upstream.go:92] Dispatch message: cac1679b-3077-445b-a5ee-cebbacb04f37
+I0813 15:32:13.785372       1 upstream.go:99] Message: cac1679b-3077-445b-a5ee-cebbacb04f37, resource type is: membership/detail
+I0813 15:32:15.773102       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker, internalIP 10.0.0.32
+E0813 15:32:23.926296       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+I0813 15:34:13.536539       1 upstream.go:92] Dispatch message: cac1679b-3077-445b-a5ee-cebbacb04f37
+I0813 15:34:13.536588       1 upstream.go:99] Message: cac1679b-3077-445b-a5ee-cebbacb04f37, resource type is: membership/detail
+I0813 15:35:13.537114       1 upstream.go:92] Dispatch message: cac1679b-3077-445b-a5ee-cebbacb04f37
+I0813 15:35:13.537141       1 upstream.go:99] Message: cac1679b-3077-445b-a5ee-cebbacb04f37, resource type is: membership/detail
+I0813 15:36:13.538452       1 upstream.go:92] Dispatch message: cac1679b-3077-445b-a5ee-cebbacb04f37
+I0813 15:36:13.538475       1 upstream.go:99] Message: cac1679b-3077-445b-a5ee-cebbacb04f37, resource type is: membership/detail
+I0813 15:37:13.538994       1 upstream.go:92] Dispatch message: cac1679b-3077-445b-a5ee-cebbacb04f37
+I0813 15:37:13.539016       1 upstream.go:99] Message: cac1679b-3077-445b-a5ee-cebbacb04f37, resource type is: membership/detail
+I0813 15:38:13.539953       1 upstream.go:92] Dispatch message: cac1679b-3077-445b-a5ee-cebbacb04f37
+I0813 15:38:13.539976       1 upstream.go:99] Message: cac1679b-3077-445b-a5ee-cebbacb04f37, resource type is: membership/detail
+I0813 15:39:13.540576       1 upstream.go:92] Dispatch message: cac1679b-3077-445b-a5ee-cebbacb04f37
+I0813 15:39:13.540598       1 upstream.go:99] Message: cac1679b-3077-445b-a5ee-cebbacb04f37, resource type is: membership/detail

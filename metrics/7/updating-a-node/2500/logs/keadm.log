@@ -1,0 +1,4 @@
+Aug 15 19:18:02 kubeedgeworker systemd[1]: Starting keadm.service...
+Aug 15 19:18:02 kubeedgeworker keadm-start[3627]: /etc/kubeedge/config/edgecore.yaml already exists
+Aug 15 19:18:02 kubeedgeworker systemd[1]: keadm.service: Deactivated successfully.
+Aug 15 19:18:02 kubeedgeworker systemd[1]: Finished keadm.service.

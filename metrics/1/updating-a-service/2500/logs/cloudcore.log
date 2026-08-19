@@ -1,0 +1,9 @@
+I0812 13:50:23.859688       1 upstream.go:92] Dispatch message: 78186010-3978-416b-9374-1461e0bce79f
+I0812 13:50:23.859712       1 upstream.go:99] Message: 78186010-3978-416b-9374-1461e0bce79f, resource type is: membership/detail
+E0812 13:50:45.994030       1 node_session.go:195] syncAckMessage err: message 7bf80f08-6606-40ae-bd60-37db70cb1243 not found
+I0812 13:51:23.860480       1 upstream.go:92] Dispatch message: 78186010-3978-416b-9374-1461e0bce79f
+I0812 13:51:23.860526       1 upstream.go:99] Message: 78186010-3978-416b-9374-1461e0bce79f, resource type is: membership/detail
+I0812 13:52:23.861300       1 upstream.go:92] Dispatch message: 78186010-3978-416b-9374-1461e0bce79f
+I0812 13:52:23.861320       1 upstream.go:99] Message: 78186010-3978-416b-9374-1461e0bce79f, resource type is: membership/detail
+I0812 13:53:23.862558       1 upstream.go:92] Dispatch message: 78186010-3978-416b-9374-1461e0bce79f
+I0812 13:53:23.862579       1 upstream.go:99] Message: 78186010-3978-416b-9374-1461e0bce79f, resource type is: membership/detail

@@ -1,0 +1,6 @@
+I0815 21:11:28.194912       1 upstream.go:92] Dispatch message: 6609e57c-2d48-486a-8dae-e87b15c6a525
+I0815 21:11:28.194936       1 upstream.go:99] Message: 6609e57c-2d48-486a-8dae-e87b15c6a525, resource type is: membership/detail
+I0815 21:12:28.195900       1 upstream.go:92] Dispatch message: 6609e57c-2d48-486a-8dae-e87b15c6a525
+I0815 21:12:28.195923       1 upstream.go:99] Message: 6609e57c-2d48-486a-8dae-e87b15c6a525, resource type is: membership/detail
+I0815 21:13:28.196965       1 upstream.go:92] Dispatch message: 6609e57c-2d48-486a-8dae-e87b15c6a525
+I0815 21:13:28.196993       1 upstream.go:99] Message: 6609e57c-2d48-486a-8dae-e87b15c6a525, resource type is: membership/detail

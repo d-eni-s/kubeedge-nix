@@ -1,0 +1,8 @@
+I0814 23:49:54.330816       1 upstream.go:92] Dispatch message: fbbccd3c-d34f-4ff0-982f-475afe9ef8d6
+I0814 23:49:54.330847       1 upstream.go:99] Message: fbbccd3c-d34f-4ff0-982f-475afe9ef8d6, resource type is: membership/detail
+I0814 23:50:54.332041       1 upstream.go:92] Dispatch message: fbbccd3c-d34f-4ff0-982f-475afe9ef8d6
+I0814 23:50:54.332061       1 upstream.go:99] Message: fbbccd3c-d34f-4ff0-982f-475afe9ef8d6, resource type is: membership/detail
+I0814 23:51:54.333581       1 upstream.go:92] Dispatch message: fbbccd3c-d34f-4ff0-982f-475afe9ef8d6
+I0814 23:51:54.333605       1 upstream.go:99] Message: fbbccd3c-d34f-4ff0-982f-475afe9ef8d6, resource type is: membership/detail
+I0814 23:52:54.402592       1 upstream.go:92] Dispatch message: fbbccd3c-d34f-4ff0-982f-475afe9ef8d6
+I0814 23:52:54.402614       1 upstream.go:99] Message: fbbccd3c-d34f-4ff0-982f-475afe9ef8d6, resource type is: membership/detail

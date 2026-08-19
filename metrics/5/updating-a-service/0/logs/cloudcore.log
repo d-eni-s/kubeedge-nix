@@ -1,0 +1,6 @@
+I0814 10:51:07.787536       1 upstream.go:92] Dispatch message: f98b6b21-c977-4368-a7fe-1d5971583f9c
+I0814 10:51:07.787583       1 upstream.go:99] Message: f98b6b21-c977-4368-a7fe-1d5971583f9c, resource type is: membership/detail
+I0814 10:52:07.786978       1 upstream.go:92] Dispatch message: f98b6b21-c977-4368-a7fe-1d5971583f9c
+I0814 10:52:07.787004       1 upstream.go:99] Message: f98b6b21-c977-4368-a7fe-1d5971583f9c, resource type is: membership/detail
+I0814 10:53:07.788052       1 upstream.go:92] Dispatch message: f98b6b21-c977-4368-a7fe-1d5971583f9c
+I0814 10:53:07.788083       1 upstream.go:99] Message: f98b6b21-c977-4368-a7fe-1d5971583f9c, resource type is: membership/detail

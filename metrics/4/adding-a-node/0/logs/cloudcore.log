@@ -1,0 +1,23 @@
+W0814 02:40:01.758354       1 upstream.go:225] parse message: 9751040c-38bf-4345-bb3a-480d5e113199 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0814 02:40:01.758364       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+I0814 02:40:01.758523       1 node_session.go:137] Start session for edge node kubeedgeworker
+I0814 02:40:01.761763       1 upstream.go:92] Dispatch message: 5f6a5c1c-7650-4e33-b20b-a3060041abae
+I0814 02:40:01.761860       1 upstream.go:99] Message: 5f6a5c1c-7650-4e33-b20b-a3060041abae, resource type is: membership/detail
+W0814 02:40:01.764729       1 upstream.go:813] message: 7f94ec80-f7b2-4886-bcbb-8fe9eb35ef29 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0814 02:40:01.801951       1 upstream.go:813] message: 1510578e-5b09-4a90-9ffe-144b8164c312 process failure, resource not found, namespace: default, name: kubeedgeworker
+I0814 02:40:03.722431       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker, internalIP 10.0.0.32
+E0814 02:40:11.875078       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+I0814 02:42:01.619499       1 upstream.go:92] Dispatch message: 5f6a5c1c-7650-4e33-b20b-a3060041abae
+I0814 02:42:01.619523       1 upstream.go:99] Message: 5f6a5c1c-7650-4e33-b20b-a3060041abae, resource type is: membership/detail
+I0814 02:43:01.619924       1 upstream.go:92] Dispatch message: 5f6a5c1c-7650-4e33-b20b-a3060041abae
+I0814 02:43:01.619946       1 upstream.go:99] Message: 5f6a5c1c-7650-4e33-b20b-a3060041abae, resource type is: membership/detail
+I0814 02:44:01.620525       1 upstream.go:92] Dispatch message: 5f6a5c1c-7650-4e33-b20b-a3060041abae
+I0814 02:44:01.620547       1 upstream.go:99] Message: 5f6a5c1c-7650-4e33-b20b-a3060041abae, resource type is: membership/detail
+I0814 02:45:01.621430       1 upstream.go:92] Dispatch message: 5f6a5c1c-7650-4e33-b20b-a3060041abae
+I0814 02:45:01.621528       1 upstream.go:99] Message: 5f6a5c1c-7650-4e33-b20b-a3060041abae, resource type is: membership/detail
+I0814 02:46:01.622358       1 upstream.go:92] Dispatch message: 5f6a5c1c-7650-4e33-b20b-a3060041abae
+I0814 02:46:01.622375       1 upstream.go:99] Message: 5f6a5c1c-7650-4e33-b20b-a3060041abae, resource type is: membership/detail
+I0814 02:47:01.623174       1 upstream.go:92] Dispatch message: 5f6a5c1c-7650-4e33-b20b-a3060041abae
+I0814 02:47:01.623196       1 upstream.go:99] Message: 5f6a5c1c-7650-4e33-b20b-a3060041abae, resource type is: membership/detail
+I0814 02:48:02.545838       1 upstream.go:92] Dispatch message: 5f6a5c1c-7650-4e33-b20b-a3060041abae
+I0814 02:48:02.545863       1 upstream.go:99] Message: 5f6a5c1c-7650-4e33-b20b-a3060041abae, resource type is: membership/detail

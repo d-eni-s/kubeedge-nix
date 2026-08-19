@@ -1,0 +1,9 @@
+E0813 14:24:04.518484       1 node_session.go:195] syncAckMessage err: message 997c2993-1021-404a-b0a9-66121afe847e not found
+I0813 14:24:12.795521       1 upstream.go:92] Dispatch message: ea7d5e29-a499-497e-ba99-51529f73a77e
+I0813 14:24:12.795543       1 upstream.go:99] Message: ea7d5e29-a499-497e-ba99-51529f73a77e, resource type is: membership/detail
+I0813 14:25:12.795731       1 upstream.go:92] Dispatch message: ea7d5e29-a499-497e-ba99-51529f73a77e
+I0813 14:25:12.795755       1 upstream.go:99] Message: ea7d5e29-a499-497e-ba99-51529f73a77e, resource type is: membership/detail
+I0813 14:26:12.795953       1 upstream.go:92] Dispatch message: ea7d5e29-a499-497e-ba99-51529f73a77e
+I0813 14:26:12.795979       1 upstream.go:99] Message: ea7d5e29-a499-497e-ba99-51529f73a77e, resource type is: membership/detail
+I0813 14:27:12.876281       1 upstream.go:92] Dispatch message: ea7d5e29-a499-497e-ba99-51529f73a77e
+I0813 14:27:12.876303       1 upstream.go:99] Message: ea7d5e29-a499-497e-ba99-51529f73a77e, resource type is: membership/detail

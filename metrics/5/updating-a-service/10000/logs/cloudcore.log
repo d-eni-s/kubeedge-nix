@@ -1,0 +1,9 @@
+I0814 12:02:17.271898       1 upstream.go:92] Dispatch message: 33e1e162-155e-4ad2-8116-949fde498505
+I0814 12:02:17.271925       1 upstream.go:99] Message: 33e1e162-155e-4ad2-8116-949fde498505, resource type is: membership/detail
+E0814 12:02:58.566058       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: c29aa449-89d7-44b1-a8e6-c5d42135bbce ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/kube-system/pod/kube-flannel-dfkkd Operation: update
+I0814 12:03:17.272690       1 upstream.go:92] Dispatch message: 33e1e162-155e-4ad2-8116-949fde498505
+I0814 12:03:17.272947       1 upstream.go:99] Message: 33e1e162-155e-4ad2-8116-949fde498505, resource type is: membership/detail
+E0814 12:03:23.570089       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: 9bb1e85a-8f54-44e4-a9f3-84de9ffb7961 ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/kubeedge/pod/edge-eclipse-mosquitto-xpsln Operation: update
+E0814 12:03:48.574560       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: 8225c5c3-2620-4e79-9b39-b5c14c628df4 ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/default/pod/nginx-daemonset-ml85t Operation: update
+I0814 12:04:17.273117       1 upstream.go:92] Dispatch message: 33e1e162-155e-4ad2-8116-949fde498505
+I0814 12:04:17.273142       1 upstream.go:99] Message: 33e1e162-155e-4ad2-8116-949fde498505, resource type is: membership/detail

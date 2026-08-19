@@ -1,0 +1,20 @@
+I0812 16:52:55.037080       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+I0812 16:52:55.037171       1 node_session.go:137] Start session for edge node kubeedgeworker
+W0812 16:52:55.037076       1 upstream.go:225] parse message: b04e65ee-cb3b-4839-a74a-1ea1c12a8435 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0812 16:52:55.166409       1 upstream.go:92] Dispatch message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826
+I0812 16:52:55.166430       1 upstream.go:99] Message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826, resource type is: membership/detail
+W0812 16:52:55.230857       1 upstream.go:813] message: 32ba49ee-60a4-49dd-b6b9-9d8454f14860 process failure, resource not found, namespace: default, name: kubeedgeworker
+I0812 16:52:57.049112       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker, internalIP 10.0.0.32
+E0812 16:53:04.163680       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+I0812 16:54:53.973426       1 upstream.go:92] Dispatch message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826
+I0812 16:54:53.973466       1 upstream.go:99] Message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826, resource type is: membership/detail
+I0812 16:56:53.974487       1 upstream.go:92] Dispatch message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826
+I0812 16:56:53.974649       1 upstream.go:99] Message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826, resource type is: membership/detail
+I0812 16:57:53.975928       1 upstream.go:92] Dispatch message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826
+I0812 16:57:53.975947       1 upstream.go:99] Message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826, resource type is: membership/detail
+I0812 16:58:53.976069       1 upstream.go:92] Dispatch message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826
+I0812 16:58:53.976225       1 upstream.go:99] Message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826, resource type is: membership/detail
+I0812 16:59:53.977529       1 upstream.go:92] Dispatch message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826
+I0812 16:59:53.977684       1 upstream.go:99] Message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826, resource type is: membership/detail
+I0812 17:00:53.978375       1 upstream.go:92] Dispatch message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826
+I0812 17:00:53.978787       1 upstream.go:99] Message: 1389fe5e-8f21-4f92-a7fb-d2c3e2c55826, resource type is: membership/detail

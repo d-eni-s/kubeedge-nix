@@ -1,0 +1,4 @@
+I0814 20:45:01.730690       1 upstream.go:92] Dispatch message: 45c5a95d-be02-4cd5-8eb2-2480f7452de5
+I0814 20:45:01.730720       1 upstream.go:99] Message: 45c5a95d-be02-4cd5-8eb2-2480f7452de5, resource type is: membership/detail
+I0814 20:46:01.732049       1 upstream.go:92] Dispatch message: 45c5a95d-be02-4cd5-8eb2-2480f7452de5
+I0814 20:46:01.732069       1 upstream.go:99] Message: 45c5a95d-be02-4cd5-8eb2-2480f7452de5, resource type is: membership/detail

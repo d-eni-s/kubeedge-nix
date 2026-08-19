@@ -1,0 +1,9 @@
+I0812 14:04:23.335617       1 upstream.go:92] Dispatch message: 001d4d16-8aa6-40e4-a010-ee110e498605
+I0812 14:04:23.335642       1 upstream.go:99] Message: 001d4d16-8aa6-40e4-a010-ee110e498605, resource type is: membership/detail
+I0812 14:05:23.336296       1 upstream.go:92] Dispatch message: 001d4d16-8aa6-40e4-a010-ee110e498605
+I0812 14:05:23.336326       1 upstream.go:99] Message: 001d4d16-8aa6-40e4-a010-ee110e498605, resource type is: membership/detail
+I0812 14:06:23.336685       1 upstream.go:92] Dispatch message: 001d4d16-8aa6-40e4-a010-ee110e498605
+I0812 14:06:23.336705       1 upstream.go:99] Message: 001d4d16-8aa6-40e4-a010-ee110e498605, resource type is: membership/detail
+E0812 14:07:14.177819       1 node_session.go:195] syncAckMessage err: message e664153e-d879-45c6-8670-2712291406cc not found
+I0812 14:07:23.641418       1 upstream.go:92] Dispatch message: 001d4d16-8aa6-40e4-a010-ee110e498605
+I0812 14:07:23.641478       1 upstream.go:99] Message: 001d4d16-8aa6-40e4-a010-ee110e498605, resource type is: membership/detail

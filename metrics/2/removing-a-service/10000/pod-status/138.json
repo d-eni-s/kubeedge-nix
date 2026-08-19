@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-fpsbg",
+  "phase": "running",
+  "node": "kubeedgeworker"
+}

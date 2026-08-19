@@ -1,0 +1,8 @@
+I0813 14:10:42.828768       1 upstream.go:92] Dispatch message: 32f333e4-4d3d-408e-8fcc-f630ce0f18c8
+I0813 14:10:42.828792       1 upstream.go:99] Message: 32f333e4-4d3d-408e-8fcc-f630ce0f18c8, resource type is: membership/detail
+I0813 14:11:42.829205       1 upstream.go:92] Dispatch message: 32f333e4-4d3d-408e-8fcc-f630ce0f18c8
+I0813 14:11:42.829223       1 upstream.go:99] Message: 32f333e4-4d3d-408e-8fcc-f630ce0f18c8, resource type is: membership/detail
+I0813 14:12:42.829970       1 upstream.go:92] Dispatch message: 32f333e4-4d3d-408e-8fcc-f630ce0f18c8
+I0813 14:12:42.829991       1 upstream.go:99] Message: 32f333e4-4d3d-408e-8fcc-f630ce0f18c8, resource type is: membership/detail
+I0813 14:13:42.830340       1 upstream.go:92] Dispatch message: 32f333e4-4d3d-408e-8fcc-f630ce0f18c8
+I0813 14:13:42.830366       1 upstream.go:99] Message: 32f333e4-4d3d-408e-8fcc-f630ce0f18c8, resource type is: membership/detail

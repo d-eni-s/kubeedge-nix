@@ -1,0 +1,10 @@
+{
+  "name": "nginx-daemonset-2br5x",
+  "phase": "ContainerCreating",
+  "node": "edge02tal"
+}
+{
+  "name": "nginx-daemonset-n4zzt",
+  "phase": "ContainerCreating",
+  "node": "cloud01tal"
+}

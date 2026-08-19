@@ -1,0 +1,9 @@
+E0813 00:08:00.725443       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: 75fbcf5b-1c1a-497f-939a-5326913b2525 ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/default/pod/nginx-daemonset-777p7 Operation: update
+I0813 00:08:02.189230       1 upstream.go:92] Dispatch message: ebe76136-5e33-46ce-bf70-c0b3b6146a55
+I0813 00:08:02.189252       1 upstream.go:99] Message: ebe76136-5e33-46ce-bf70-c0b3b6146a55, resource type is: membership/detail
+I0813 00:08:57.045473       1 upstream.go:92] Dispatch message: ebe76136-5e33-46ce-bf70-c0b3b6146a55
+I0813 00:08:57.045492       1 upstream.go:99] Message: ebe76136-5e33-46ce-bf70-c0b3b6146a55, resource type is: membership/detail
+I0813 00:09:57.046146       1 upstream.go:92] Dispatch message: ebe76136-5e33-46ce-bf70-c0b3b6146a55
+I0813 00:09:57.046177       1 upstream.go:99] Message: ebe76136-5e33-46ce-bf70-c0b3b6146a55, resource type is: membership/detail
+I0813 00:10:57.046376       1 upstream.go:92] Dispatch message: ebe76136-5e33-46ce-bf70-c0b3b6146a55
+I0813 00:10:57.046417       1 upstream.go:99] Message: ebe76136-5e33-46ce-bf70-c0b3b6146a55, resource type is: membership/detail

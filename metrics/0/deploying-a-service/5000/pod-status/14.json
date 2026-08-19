@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-jbq57",
+  "phase": "ContainerCreating",
+  "node": "edge02tal"
+}

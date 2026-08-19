@@ -1,0 +1,6 @@
+I0816 11:05:06.345498       1 upstream.go:92] Dispatch message: e5be0e73-4f65-499e-930c-4fa020550656
+I0816 11:05:06.345522       1 upstream.go:99] Message: e5be0e73-4f65-499e-930c-4fa020550656, resource type is: membership/detail
+I0816 11:06:06.349212       1 upstream.go:92] Dispatch message: e5be0e73-4f65-499e-930c-4fa020550656
+I0816 11:06:06.349231       1 upstream.go:99] Message: e5be0e73-4f65-499e-930c-4fa020550656, resource type is: membership/detail
+I0816 11:07:06.349578       1 upstream.go:92] Dispatch message: e5be0e73-4f65-499e-930c-4fa020550656
+I0816 11:07:06.349606       1 upstream.go:99] Message: e5be0e73-4f65-499e-930c-4fa020550656, resource type is: membership/detail

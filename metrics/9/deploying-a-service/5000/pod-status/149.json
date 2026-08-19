@@ -1,0 +1,15 @@
+{
+  "name": "nginx-daemonset-c6gtc",
+  "phase": "ErrImagePull",
+  "node": "kubeedgeworker"
+}
+{
+  "name": "nginx-daemonset-f66nm",
+  "phase": "running",
+  "node": "edge02tal"
+}
+{
+  "name": "nginx-daemonset-qgffn",
+  "phase": "running",
+  "node": "cloud01tal"
+}

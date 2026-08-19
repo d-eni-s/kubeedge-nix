@@ -1,0 +1,9 @@
+E0813 03:20:43.059369       1 node_session.go:174] timeout to receive keepalive for node kubeedgeworker
+I0813 03:20:43.059465       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0813 03:20:43.059533       1 upstream.go:225] parse message: 3f4c1476-a439-4405-bb61-32583874e323 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+E0813 03:20:43.059557       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown
+E0813 03:20:43.059617       1 ws.go:108] failed to read message, error: read tcp 10.0.0.20:10000->10.0.0.32:37386: use of closed network connection
+E0813 03:20:43.059635       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+E0813 03:20:43.059640       1 message_handler.go:204] session not found for node kubeedgeworker
+E0813 03:20:43.874496       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: 297bae62-64a8-4aa4-9bb9-5f9b1de611aa ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/default/pod/nginx-daemonset-fpsbg Operation: update
+W0813 03:20:44.495099       1 message_dispatcher.go:508] message pool for edge node kubeedgeworker not found and created now

@@ -1,0 +1,7 @@
+I0814 21:28:38.486467       1 upstream.go:92] Dispatch message: 6478c6b9-b0b4-4dce-ae4e-dae6405eb828
+I0814 21:28:38.486494       1 upstream.go:99] Message: 6478c6b9-b0b4-4dce-ae4e-dae6405eb828, resource type is: membership/detail
+I0814 21:30:38.486855       1 upstream.go:92] Dispatch message: 6478c6b9-b0b4-4dce-ae4e-dae6405eb828
+I0814 21:30:38.486878       1 upstream.go:99] Message: 6478c6b9-b0b4-4dce-ae4e-dae6405eb828, resource type is: membership/detail
+E0814 21:31:35.036189       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: b50475b6-8bb3-479d-81a8-17a850bb5918 ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/kube-system/pod/kube-proxy-7hkb9 Operation: update
+I0814 21:31:38.487257       1 upstream.go:92] Dispatch message: 6478c6b9-b0b4-4dce-ae4e-dae6405eb828
+I0814 21:31:38.487292       1 upstream.go:99] Message: 6478c6b9-b0b4-4dce-ae4e-dae6405eb828, resource type is: membership/detail

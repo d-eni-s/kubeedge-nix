@@ -1,0 +1,15 @@
+{
+  "name": "nginx-daemonset-7nrdw",
+  "phase": "running",
+  "node": "cloud01tal"
+}
+{
+  "name": "nginx-daemonset-lpdzd",
+  "phase": "running",
+  "node": "edge02tal"
+}
+{
+  "name": "nginx-daemonset-nt9zv",
+  "phase": "ContainerCreating",
+  "node": "kubeedgeworker"
+}

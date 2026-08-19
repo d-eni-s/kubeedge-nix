@@ -1,0 +1,26 @@
+W0814 03:29:13.880371       1 upstream.go:225] parse message: c54006ae-6b01-4a0a-a745-ba755e2ea0e4 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0814 03:29:13.880383       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+I0814 03:29:13.880476       1 node_session.go:137] Start session for edge node kubeedgeworker
+I0814 03:29:14.882349       1 upstream.go:92] Dispatch message: dbe2337e-e236-4da5-8cf0-77b26057f350
+I0814 03:29:14.882367       1 upstream.go:99] Message: dbe2337e-e236-4da5-8cf0-77b26057f350, resource type is: membership/detail
+E0814 03:29:15.892278       1 message_handler.go:165] All attempts fail:
+#1: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#2: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#3: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+I0814 03:29:15.897207       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker, internalIP 10.0.0.32
+E0814 03:29:15.899983       1 tunnelserver.go:224] Failed while getting a Node to retry updating node KubeletEndpoint Port, node: kubeedgeworker, error: nodes "kubeedgeworker" not found
+W0814 03:29:16.027982       1 upstream.go:813] message: be50f9c4-5110-46b4-941d-3b326cbba841 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0814 03:29:16.178186       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0814 03:29:17.192411       1 upstream.go:813] message: 85ec4bef-920c-4250-a3ae-d7f2a464f6d5 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0814 03:29:18.213776       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+E0814 03:29:19.429265       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+I0814 03:31:05.845437       1 upstream.go:92] Dispatch message: dbe2337e-e236-4da5-8cf0-77b26057f350
+I0814 03:31:05.845458       1 upstream.go:99] Message: dbe2337e-e236-4da5-8cf0-77b26057f350, resource type is: membership/detail
+I0814 03:32:05.846847       1 upstream.go:92] Dispatch message: dbe2337e-e236-4da5-8cf0-77b26057f350
+I0814 03:32:05.846880       1 upstream.go:99] Message: dbe2337e-e236-4da5-8cf0-77b26057f350, resource type is: membership/detail
+I0814 03:33:05.847638       1 upstream.go:92] Dispatch message: dbe2337e-e236-4da5-8cf0-77b26057f350
+I0814 03:33:05.847668       1 upstream.go:99] Message: dbe2337e-e236-4da5-8cf0-77b26057f350, resource type is: membership/detail
+I0814 03:34:05.848724       1 upstream.go:92] Dispatch message: dbe2337e-e236-4da5-8cf0-77b26057f350
+I0814 03:34:05.848759       1 upstream.go:99] Message: dbe2337e-e236-4da5-8cf0-77b26057f350, resource type is: membership/detail
+I0814 03:35:05.849218       1 upstream.go:92] Dispatch message: dbe2337e-e236-4da5-8cf0-77b26057f350
+I0814 03:35:05.849244       1 upstream.go:99] Message: dbe2337e-e236-4da5-8cf0-77b26057f350, resource type is: membership/detail

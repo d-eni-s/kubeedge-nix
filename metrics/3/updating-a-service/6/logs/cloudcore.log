@@ -1,0 +1,8 @@
+I0813 12:10:43.757726       1 upstream.go:92] Dispatch message: b30d5aa6-7705-4368-9c68-30c48c198bfa
+I0813 12:10:43.757749       1 upstream.go:99] Message: b30d5aa6-7705-4368-9c68-30c48c198bfa, resource type is: membership/detail
+I0813 12:11:43.759022       1 upstream.go:92] Dispatch message: b30d5aa6-7705-4368-9c68-30c48c198bfa
+I0813 12:11:43.759038       1 upstream.go:99] Message: b30d5aa6-7705-4368-9c68-30c48c198bfa, resource type is: membership/detail
+I0813 12:12:43.759841       1 upstream.go:92] Dispatch message: b30d5aa6-7705-4368-9c68-30c48c198bfa
+I0813 12:12:43.759858       1 upstream.go:99] Message: b30d5aa6-7705-4368-9c68-30c48c198bfa, resource type is: membership/detail
+I0813 12:13:43.761275       1 upstream.go:92] Dispatch message: b30d5aa6-7705-4368-9c68-30c48c198bfa
+I0813 12:13:43.761300       1 upstream.go:99] Message: b30d5aa6-7705-4368-9c68-30c48c198bfa, resource type is: membership/detail

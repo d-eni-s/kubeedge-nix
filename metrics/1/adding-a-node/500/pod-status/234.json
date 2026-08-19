@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-5tc9s",
+  "phase": "running",
+  "node": "cloud01tal"
+}

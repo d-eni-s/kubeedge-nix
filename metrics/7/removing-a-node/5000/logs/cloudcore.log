@@ -1,0 +1,80 @@
+I0815 19:04:35.987246       1 synccontroller.go:175] ObjectSync kubeedgeworker.ccd49750-2305-4a31-a34f-f1aa4c48b651 will be deleted since node kubeedgeworker has been deleted
+W0815 19:04:35.988006       1 node_session.go:285] node kubeedgeworker is deleted, message for node will be cleaned up
+E0815 19:04:35.988387       1 ws.go:108] failed to read message, error: read tcp 10.0.0.20:10000->10.0.0.32:59632: use of closed network connection
+E0815 19:04:35.988508       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+I0815 19:04:35.988550       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+E0815 19:04:35.989088       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+W0815 19:04:35.989109       1 upstream.go:225] parse message: c4f249ee-cfaf-4481-9a50-eab0d60677bd resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0815 19:04:36.004739       1 synccontroller.go:175] ObjectSync kubeedgeworker.c59532f7-31c9-49c5-a5f0-065f28664711 will be deleted since node kubeedgeworker has been deleted
+I0815 19:04:36.013648       1 synccontroller.go:175] ObjectSync kubeedgeworker.c61aabcc-c538-4fbf-91b1-3ce730a8e591 will be deleted since node kubeedgeworker has been deleted
+I0815 19:04:36.024491       1 synccontroller.go:175] ObjectSync kubeedgeworker.6264dde3-4b52-400f-96ce-e62807a943e7 will be deleted since node kubeedgeworker has been deleted
+I0815 19:04:36.034062       1 synccontroller.go:175] ObjectSync kubeedgeworker.d293bde2-92d3-4398-ac09-b5eb492bf4cc will be deleted since node kubeedgeworker has been deleted
+I0815 19:04:36.042508       1 synccontroller.go:175] ObjectSync kubeedgeworker.39ea9cd6-accb-4f35-9d8d-4fca5ea13c09 will be deleted since node kubeedgeworker has been deleted
+I0815 19:04:36.051655       1 synccontroller.go:175] ObjectSync kubeedgeworker.172f46d8-010b-4a83-b453-5dd22a9d86a3 will be deleted since node kubeedgeworker has been deleted
+I0815 19:04:36.059066       1 synccontroller.go:175] ObjectSync kubeedgeworker.8f4bfa38-bf6c-42c3-af31-fad8ce763ded will be deleted since node kubeedgeworker has been deleted
+I0815 19:04:36.067173       1 synccontroller.go:175] ObjectSync kubeedgeworker.4d41a8d8-3c40-4bff-9c6e-1bcb1dc4a659 will be deleted since node kubeedgeworker has been deleted
+W0815 19:05:37.431677       1 upstream.go:225] parse message: e1af43dd-0c37-4bc0-9ee4-65972091848f resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0815 19:05:37.431689       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+I0815 19:05:37.431782       1 node_session.go:137] Start session for edge node kubeedgeworker
+E0815 19:05:39.445162       1 message_handler.go:165] All attempts fail:
+#1: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#2: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#3: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+E0815 19:05:47.425980       1 ws.go:108] failed to read message, error: websocket: close 1006 (abnormal closure): unexpected EOF
+E0815 19:05:47.426103       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+I0815 19:05:47.426145       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0815 19:05:47.426195       1 upstream.go:225] parse message: a914da50-7e06-4360-88d7-6c99c8c5cd81 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+E0815 19:05:47.426219       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+E0815 19:05:47.426234       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown
+W0815 19:06:12.437194       1 upstream.go:225] parse message: 237888ab-800f-4437-84e9-bcf13db8378d resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0815 19:06:12.437247       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+I0815 19:06:12.437327       1 node_session.go:137] Start session for edge node kubeedgeworker
+E0815 19:06:14.448504       1 message_handler.go:165] All attempts fail:
+#1: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#2: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#3: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+E0815 19:06:22.427443       1 ws.go:108] failed to read message, error: websocket: close 1006 (abnormal closure): unexpected EOF
+E0815 19:06:22.427576       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+I0815 19:06:22.427616       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0815 19:06:22.427666       1 upstream.go:225] parse message: ab616f24-7053-4bd1-b8db-1ca312244012 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+E0815 19:06:22.427692       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+E0815 19:06:22.427722       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown
+W0815 19:06:47.434987       1 upstream.go:225] parse message: ed33f61d-5f9e-4992-bb5d-672db2fc2d6c resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0815 19:06:47.435000       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+I0815 19:06:47.435101       1 node_session.go:137] Start session for edge node kubeedgeworker
+E0815 19:06:49.445804       1 message_handler.go:165] All attempts fail:
+#1: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#2: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#3: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+E0815 19:06:57.429859       1 ws.go:108] failed to read message, error: websocket: close 1006 (abnormal closure): unexpected EOF
+E0815 19:06:57.429991       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+I0815 19:06:57.430042       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0815 19:06:57.430099       1 upstream.go:225] parse message: cd65a0d8-8684-4cb4-9bc7-507e11bec653 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+E0815 19:06:57.430125       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown
+E0815 19:06:57.430125       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+I0815 19:07:22.441113       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+W0815 19:07:22.441113       1 upstream.go:225] parse message: 6c445074-5491-4dd1-8a76-eb23fd5b4326 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0815 19:07:22.441374       1 node_session.go:137] Start session for edge node kubeedgeworker
+E0815 19:07:24.453480       1 message_handler.go:165] All attempts fail:
+#1: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#2: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#3: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+E0815 19:07:32.436372       1 ws.go:108] failed to read message, error: websocket: close 1006 (abnormal closure): unexpected EOF
+E0815 19:07:32.436514       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+I0815 19:07:32.436553       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0815 19:07:32.436606       1 upstream.go:225] parse message: a48881e8-0b5d-4212-9a26-e2488c74e700 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+E0815 19:07:32.436678       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown
+E0815 19:07:32.436927       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+I0815 19:07:57.563204       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+W0815 19:07:57.563212       1 upstream.go:225] parse message: ad5a030c-58e8-41f5-ace3-1bc87666d33b resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0815 19:07:57.563418       1 node_session.go:137] Start session for edge node kubeedgeworker
+E0815 19:07:59.575186       1 message_handler.go:165] All attempts fail:
+#1: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#2: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#3: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+E0815 19:08:07.440026       1 ws.go:108] failed to read message, error: websocket: close 1006 (abnormal closure): unexpected EOF
+E0815 19:08:07.440168       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+I0815 19:08:07.440212       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0815 19:08:07.440272       1 upstream.go:225] parse message: 726786bc-680f-4923-b378-48c264ad7103 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+E0815 19:08:07.440300       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+E0815 19:08:07.440315       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown

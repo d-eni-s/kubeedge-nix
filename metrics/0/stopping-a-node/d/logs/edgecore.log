@@ -1,0 +1,32 @@
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.055062    1600 core.go:63] Get os signal terminated
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.055105    1600 core.go:69] Cleanup module websocket
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: W0817 04:14:23.055160    1600 process.go:335] Stop DeviceTwin ModulesHealth load loop
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.055202    1600 dtcontext.go:66] TwinModule stop
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.055216    1600 dtcontext.go:66] DeviceModule stop
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.055224    1600 dtcontext.go:66] CommModule stop
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.055232    1600 dtcontext.go:66] DMIModule stop
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.055243    1600 dtcontext.go:66] MemModule stop
+Aug 17 04:14:23 kubeedgeworker systemd[1]: Stopping edgecore.service...
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.075922    1600 core.go:69] Cleanup module eventbus
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: W0817 04:14:23.076130    1600 process.go:79] EdgeHub RouteToCloud stop
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.096408    1600 core.go:69] Cleanup module metamanager
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: W0817 04:14:23.096707    1600 eventbus.go:179] Action not found
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: W0817 04:14:23.096746    1600 eventbus.go:117] EventBus PubCloudMsg To Edge stop
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.117144    1600 core.go:69] Cleanup module servicebus
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: E0817 04:14:23.117420    1600 process.go:454] metamanager not supported operation:
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: W0817 04:14:23.117439    1600 process.go:462] MetaManager main loop stop
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.137666    1600 core.go:69] Cleanup module edgestream
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: W0817 04:14:23.137744    1600 servicebus.go:115] servicebus stop
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.158278    1600 core.go:69] Cleanup module twin
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: W0817 04:14:23.172411    1600 context_channel.go:299] Failed to get channel for module:metamanager
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: E0817 04:14:23.172459    1600 metaclient.go:132] send sync message default/node/kubeedgeworker failed, error:bad request module name(metamanager), retries: 1
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.178761    1600 core.go:69] Cleanup module edged
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: I0817 04:14:23.179028    1600 process.go:305] DeviceTwin receive msg
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: W0817 04:14:23.179128    1600 process.go:308] distributeMsg failed: not found action
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: W0817 04:14:23.179144    1600 process.go:300] Stop DeviceTwin ModulesContext Receive loop
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: W0817 04:14:23.182219    1600 context_channel.go:299] Failed to get channel for module:metamanager
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: E0817 04:14:23.182427    1600 metaclient.go:132] send sync message default/node/kubeedgeworker failed, error:bad request module name(metamanager), retries: 2
+Aug 17 04:14:23 kubeedgeworker edgecore-start[1600]: W0817 04:14:23.192447    1600 context_channel.go:299] Failed to get channel for module:metamanager
+Aug 17 04:14:23 kubeedgeworker systemd[1]: edgecore.service: Deactivated successfully.
+Aug 17 04:14:23 kubeedgeworker systemd[1]: Stopped edgecore.service.
+Aug 17 04:14:23 kubeedgeworker systemd[1]: edgecore.service: Consumed 2.451s CPU time over 1min 38.829s wall clock time, 131.5M memory peak, 102.6M read from disk, 11.8M written to disk, 876.7K incoming IP traffic, 157.5K outgoing IP traffic.

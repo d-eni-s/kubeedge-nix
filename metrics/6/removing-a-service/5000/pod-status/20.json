@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-m2g4j",
+  "phase": "running",
+  "node": "kubeedgeworker"
+}

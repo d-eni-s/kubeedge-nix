@@ -1,0 +1,8 @@
+I0814 01:21:04.021590       1 upstream.go:92] Dispatch message: 80ebef78-d448-4976-b4c1-3260fc0c1ac0
+I0814 01:21:04.021626       1 upstream.go:99] Message: 80ebef78-d448-4976-b4c1-3260fc0c1ac0, resource type is: membership/detail
+I0814 01:22:04.022311       1 upstream.go:92] Dispatch message: 80ebef78-d448-4976-b4c1-3260fc0c1ac0
+I0814 01:22:04.022336       1 upstream.go:99] Message: 80ebef78-d448-4976-b4c1-3260fc0c1ac0, resource type is: membership/detail
+I0814 01:23:04.023690       1 upstream.go:92] Dispatch message: 80ebef78-d448-4976-b4c1-3260fc0c1ac0
+I0814 01:23:04.023720       1 upstream.go:99] Message: 80ebef78-d448-4976-b4c1-3260fc0c1ac0, resource type is: membership/detail
+I0814 01:24:04.203126       1 upstream.go:92] Dispatch message: 80ebef78-d448-4976-b4c1-3260fc0c1ac0
+I0814 01:24:04.203150       1 upstream.go:99] Message: 80ebef78-d448-4976-b4c1-3260fc0c1ac0, resource type is: membership/detail

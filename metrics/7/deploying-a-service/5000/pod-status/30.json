@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-bxs6s",
+  "phase": "ContainerCreating",
+  "node": "cloud01tal"
+}

@@ -1,0 +1,10 @@
+I0815 06:01:00.189207       1 upstream.go:92] Dispatch message: f1e5b635-b82f-4dae-bde2-da2f087211d7
+I0815 06:01:00.189229       1 upstream.go:99] Message: f1e5b635-b82f-4dae-bde2-da2f087211d7, resource type is: membership/detail
+E0815 06:01:10.191019       1 ws.go:108] failed to read message, error: websocket: close 1006 (abnormal closure): unexpected EOF
+E0815 06:01:10.191120       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+E0815 06:01:10.191181       1 node_session.go:219] syncNoAckMessage err: send message to edge node kubeedgeworker err: use of closed network connection
+I0815 06:01:10.191217       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0815 06:01:10.191242       1 upstream.go:225] parse message: 3ba30e54-0086-4964-93b7-665507a0fbac resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+W0815 06:01:10.191265       1 message_dispatcher.go:508] message pool for edge node kubeedgeworker not found and created now
+E0815 06:01:10.191473       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+E0815 06:01:12.282966       1 session.go:68] get Tunnel session [kubeedgeworker] reader error read tcp 10.0.0.20:10004->10.0.0.32:44280: read: connection reset by peer

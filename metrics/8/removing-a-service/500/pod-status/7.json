@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-qs4ns",
+  "phase": "Completed",
+  "node": "kubeedgeworker"
+}

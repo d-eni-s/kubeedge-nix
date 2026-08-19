@@ -1,0 +1,10 @@
+I0813 22:59:02.859089       1 upstream.go:92] Dispatch message: 53cdae78-d89b-49b2-b1a5-55c2b72cdfca
+I0813 22:59:02.859110       1 upstream.go:99] Message: 53cdae78-d89b-49b2-b1a5-55c2b72cdfca, resource type is: membership/detail
+E0813 22:59:16.857770       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: a23bc1ad-b084-41a4-a540-3a2cb3db1e38 ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/default/pod/nginx-daemonset-99bzp Operation: update
+E0813 22:59:56.958736       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: 0781e26f-7a72-4ec9-b8f3-e0c22134a2de ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/kube-system/pod/kube-flannel-fx46k Operation: update
+I0813 23:00:02.860348       1 upstream.go:92] Dispatch message: 53cdae78-d89b-49b2-b1a5-55c2b72cdfca
+I0813 23:00:02.860375       1 upstream.go:99] Message: 53cdae78-d89b-49b2-b1a5-55c2b72cdfca, resource type is: membership/detail
+I0813 23:01:02.861142       1 upstream.go:92] Dispatch message: 53cdae78-d89b-49b2-b1a5-55c2b72cdfca
+I0813 23:01:02.861164       1 upstream.go:99] Message: 53cdae78-d89b-49b2-b1a5-55c2b72cdfca, resource type is: membership/detail
+I0813 23:02:02.862463       1 upstream.go:92] Dispatch message: 53cdae78-d89b-49b2-b1a5-55c2b72cdfca
+I0813 23:02:02.862683       1 upstream.go:99] Message: 53cdae78-d89b-49b2-b1a5-55c2b72cdfca, resource type is: membership/detail

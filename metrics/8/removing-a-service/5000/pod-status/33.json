@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-whcvd",
+  "phase": "running",
+  "node": "kubeedgeworker"
+}

@@ -1,0 +1,8 @@
+I0816 23:17:00.100008       1 upstream.go:92] Dispatch message: 8e4c7a59-db99-4c73-8a59-c11bc8316d22
+I0816 23:17:00.100035       1 upstream.go:99] Message: 8e4c7a59-db99-4c73-8a59-c11bc8316d22, resource type is: membership/detail
+I0816 23:18:00.106124       1 upstream.go:92] Dispatch message: 8e4c7a59-db99-4c73-8a59-c11bc8316d22
+I0816 23:18:00.106164       1 upstream.go:99] Message: 8e4c7a59-db99-4c73-8a59-c11bc8316d22, resource type is: membership/detail
+I0816 23:19:00.101032       1 upstream.go:92] Dispatch message: 8e4c7a59-db99-4c73-8a59-c11bc8316d22
+I0816 23:19:00.101053       1 upstream.go:99] Message: 8e4c7a59-db99-4c73-8a59-c11bc8316d22, resource type is: membership/detail
+I0816 23:20:00.102053       1 upstream.go:92] Dispatch message: 8e4c7a59-db99-4c73-8a59-c11bc8316d22
+I0816 23:20:00.102144       1 upstream.go:99] Message: 8e4c7a59-db99-4c73-8a59-c11bc8316d22, resource type is: membership/detail

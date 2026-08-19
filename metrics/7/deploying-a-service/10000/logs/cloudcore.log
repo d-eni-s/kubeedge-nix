@@ -1,0 +1,8 @@
+E0815 09:13:32.468947       1 node_session.go:174] timeout to receive keepalive for node kubeedgeworker
+E0815 09:13:32.469056       1 ws.go:108] failed to read message, error: read tcp 10.0.0.20:10000->10.0.0.32:34534: use of closed network connection
+E0815 09:13:32.469095       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+I0815 09:13:32.469113       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0815 09:13:32.469162       1 upstream.go:225] parse message: 5728c411-78a6-4dfd-a72e-7206cff242d7 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+E0815 09:13:32.469191       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown
+W0815 09:13:32.623675       1 message_dispatcher.go:508] message pool for edge node kubeedgeworker not found and created now
+E0815 09:13:33.789928       1 node_session.go:195] syncAckMessage err: use of closed network connection

@@ -1,0 +1,7 @@
+I0814 11:50:16.954284       1 upstream.go:92] Dispatch message: 25470026-0c7e-4231-a97f-fcaea7137233
+I0814 11:50:16.954473       1 upstream.go:99] Message: 25470026-0c7e-4231-a97f-fcaea7137233, resource type is: membership/detail
+E0814 11:51:59.356409       1 node_session.go:195] syncAckMessage err: message 78e62dc3-1ad5-4613-ac7d-6c9d15d93bb6 not found
+I0814 11:52:16.956128       1 upstream.go:92] Dispatch message: 25470026-0c7e-4231-a97f-fcaea7137233
+I0814 11:52:16.956159       1 upstream.go:99] Message: 25470026-0c7e-4231-a97f-fcaea7137233, resource type is: membership/detail
+I0814 11:53:16.956384       1 upstream.go:92] Dispatch message: 25470026-0c7e-4231-a97f-fcaea7137233
+I0814 11:53:16.956479       1 upstream.go:99] Message: 25470026-0c7e-4231-a97f-fcaea7137233, resource type is: membership/detail

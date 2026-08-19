@@ -1,0 +1,5 @@
+I0813 12:58:07.251687       1 upstream.go:92] Dispatch message: 81c6c6f2-9d63-4c97-88fc-2f73db8f388d
+I0813 12:58:07.251709       1 upstream.go:99] Message: 81c6c6f2-9d63-4c97-88fc-2f73db8f388d, resource type is: membership/detail
+I0813 13:00:07.253268       1 upstream.go:92] Dispatch message: 81c6c6f2-9d63-4c97-88fc-2f73db8f388d
+I0813 13:00:07.253292       1 upstream.go:99] Message: 81c6c6f2-9d63-4c97-88fc-2f73db8f388d, resource type is: membership/detail
+E0813 13:00:51.030515       1 node_session.go:195] syncAckMessage err: message 6fbd48db-049a-4d23-8924-b6d42b4c0648 not found

@@ -1,0 +1,6 @@
+I0816 22:52:55.521113       1 upstream.go:92] Dispatch message: 4e317089-5a3c-4e04-bf4b-dc7a4ec0e9fe
+I0816 22:52:55.521143       1 upstream.go:99] Message: 4e317089-5a3c-4e04-bf4b-dc7a4ec0e9fe, resource type is: membership/detail
+I0816 22:53:55.522621       1 upstream.go:92] Dispatch message: 4e317089-5a3c-4e04-bf4b-dc7a4ec0e9fe
+I0816 22:53:55.522640       1 upstream.go:99] Message: 4e317089-5a3c-4e04-bf4b-dc7a4ec0e9fe, resource type is: membership/detail
+I0816 22:54:55.523497       1 upstream.go:92] Dispatch message: 4e317089-5a3c-4e04-bf4b-dc7a4ec0e9fe
+I0816 22:54:55.523520       1 upstream.go:99] Message: 4e317089-5a3c-4e04-bf4b-dc7a4ec0e9fe, resource type is: membership/detail

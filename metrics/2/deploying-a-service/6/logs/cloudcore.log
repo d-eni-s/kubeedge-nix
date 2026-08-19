@@ -1,0 +1,8 @@
+I0812 23:11:21.532452       1 upstream.go:92] Dispatch message: 38818c93-a8e5-4628-b965-34438fea17c5
+I0812 23:11:21.532473       1 upstream.go:99] Message: 38818c93-a8e5-4628-b965-34438fea17c5, resource type is: membership/detail
+I0812 23:12:21.533222       1 upstream.go:92] Dispatch message: 38818c93-a8e5-4628-b965-34438fea17c5
+I0812 23:12:21.533248       1 upstream.go:99] Message: 38818c93-a8e5-4628-b965-34438fea17c5, resource type is: membership/detail
+I0812 23:13:21.533841       1 upstream.go:92] Dispatch message: 38818c93-a8e5-4628-b965-34438fea17c5
+I0812 23:13:21.533868       1 upstream.go:99] Message: 38818c93-a8e5-4628-b965-34438fea17c5, resource type is: membership/detail
+I0812 23:14:21.969297       1 upstream.go:92] Dispatch message: 38818c93-a8e5-4628-b965-34438fea17c5
+I0812 23:14:21.969324       1 upstream.go:99] Message: 38818c93-a8e5-4628-b965-34438fea17c5, resource type is: membership/detail

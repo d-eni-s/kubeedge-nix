@@ -1,0 +1,8 @@
+I0816 19:40:50.775350       1 upstream.go:92] Dispatch message: cc2679a5-cb97-4dc2-a820-b1526b1d3e4c
+I0816 19:40:50.775379       1 upstream.go:99] Message: cc2679a5-cb97-4dc2-a820-b1526b1d3e4c, resource type is: membership/detail
+I0816 19:41:50.776091       1 upstream.go:92] Dispatch message: cc2679a5-cb97-4dc2-a820-b1526b1d3e4c
+I0816 19:41:50.776109       1 upstream.go:99] Message: cc2679a5-cb97-4dc2-a820-b1526b1d3e4c, resource type is: membership/detail
+I0816 19:42:50.777002       1 upstream.go:92] Dispatch message: cc2679a5-cb97-4dc2-a820-b1526b1d3e4c
+I0816 19:42:50.777024       1 upstream.go:99] Message: cc2679a5-cb97-4dc2-a820-b1526b1d3e4c, resource type is: membership/detail
+I0816 19:43:50.782315       1 upstream.go:92] Dispatch message: cc2679a5-cb97-4dc2-a820-b1526b1d3e4c
+I0816 19:43:50.782339       1 upstream.go:99] Message: cc2679a5-cb97-4dc2-a820-b1526b1d3e4c, resource type is: membership/detail

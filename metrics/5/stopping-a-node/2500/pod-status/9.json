@@ -1,0 +1,15 @@
+{
+  "name": "nginx-daemonset-4gzdn",
+  "phase": "running",
+  "node": "edge02tal"
+}
+{
+  "name": "nginx-daemonset-hbxs9",
+  "phase": "running",
+  "node": "cloud01tal"
+}
+{
+  "name": "nginx-daemonset-kss9g",
+  "phase": "running",
+  "node": "kubeedgeworker"
+}

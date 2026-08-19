@@ -1,0 +1,15 @@
+{
+  "name": "nginx-daemonset-b4pgn",
+  "phase": "ImagePullBackOff",
+  "node": "edge02tal"
+}
+{
+  "name": "nginx-daemonset-l8d62",
+  "phase": "ContainerCreating",
+  "node": "kubeedgeworker"
+}
+{
+  "name": "nginx-daemonset-mzzcc",
+  "phase": "running",
+  "node": "cloud01tal"
+}

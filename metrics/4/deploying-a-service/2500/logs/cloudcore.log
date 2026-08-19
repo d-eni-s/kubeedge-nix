@@ -1,0 +1,8 @@
+I0813 22:36:22.916584       1 upstream.go:92] Dispatch message: 92538fee-7adc-411b-a1bb-b43f83540c15
+I0813 22:36:22.916607       1 upstream.go:99] Message: 92538fee-7adc-411b-a1bb-b43f83540c15, resource type is: membership/detail
+I0813 22:37:22.916865       1 upstream.go:92] Dispatch message: 92538fee-7adc-411b-a1bb-b43f83540c15
+I0813 22:37:22.916894       1 upstream.go:99] Message: 92538fee-7adc-411b-a1bb-b43f83540c15, resource type is: membership/detail
+I0813 22:38:22.917578       1 upstream.go:92] Dispatch message: 92538fee-7adc-411b-a1bb-b43f83540c15
+I0813 22:38:22.917599       1 upstream.go:99] Message: 92538fee-7adc-411b-a1bb-b43f83540c15, resource type is: membership/detail
+I0813 22:39:22.918787       1 upstream.go:92] Dispatch message: 92538fee-7adc-411b-a1bb-b43f83540c15
+I0813 22:39:22.918807       1 upstream.go:99] Message: 92538fee-7adc-411b-a1bb-b43f83540c15, resource type is: membership/detail

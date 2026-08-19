@@ -1,0 +1,18 @@
+W0816 12:43:22.879035       1 upstream.go:225] parse message: 7c343f3e-a6f1-49da-ad44-a563d3740b28 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0816 12:43:22.879075       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+I0816 12:43:22.879143       1 node_session.go:137] Start session for edge node kubeedgeworker
+I0816 12:43:23.007104       1 upstream.go:92] Dispatch message: eb203670-0833-4e0b-8e01-ac668bc7aadb
+I0816 12:43:23.007126       1 upstream.go:99] Message: eb203670-0833-4e0b-8e01-ac668bc7aadb, resource type is: membership/detail
+W0816 12:43:23.069166       1 upstream.go:813] message: 12b0508e-cd1b-402f-824e-cece4ae38a5d process failure, resource not found, namespace: default, name: kubeedgeworker
+I0816 12:43:24.894139       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker, internalIP 10.0.0.32
+E0816 12:43:32.083217       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+I0816 12:45:21.816670       1 upstream.go:92] Dispatch message: eb203670-0833-4e0b-8e01-ac668bc7aadb
+I0816 12:45:21.816695       1 upstream.go:99] Message: eb203670-0833-4e0b-8e01-ac668bc7aadb, resource type is: membership/detail
+I0816 12:46:21.817459       1 upstream.go:92] Dispatch message: eb203670-0833-4e0b-8e01-ac668bc7aadb
+I0816 12:46:21.817482       1 upstream.go:99] Message: eb203670-0833-4e0b-8e01-ac668bc7aadb, resource type is: membership/detail
+I0816 12:47:21.818583       1 upstream.go:92] Dispatch message: eb203670-0833-4e0b-8e01-ac668bc7aadb
+I0816 12:47:21.818607       1 upstream.go:99] Message: eb203670-0833-4e0b-8e01-ac668bc7aadb, resource type is: membership/detail
+I0816 12:48:21.819272       1 upstream.go:92] Dispatch message: eb203670-0833-4e0b-8e01-ac668bc7aadb
+I0816 12:48:21.819290       1 upstream.go:99] Message: eb203670-0833-4e0b-8e01-ac668bc7aadb, resource type is: membership/detail
+I0816 12:49:21.820060       1 upstream.go:92] Dispatch message: eb203670-0833-4e0b-8e01-ac668bc7aadb
+I0816 12:49:21.820082       1 upstream.go:99] Message: eb203670-0833-4e0b-8e01-ac668bc7aadb, resource type is: membership/detail

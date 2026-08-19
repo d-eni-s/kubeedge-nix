@@ -1,0 +1,21 @@
+I0814 14:22:49.939274       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+W0814 14:22:49.939249       1 upstream.go:225] parse message: 166f865a-d6ab-4f7c-9fbc-c5aa98f21175 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0814 14:22:49.939667       1 node_session.go:137] Start session for edge node kubeedgeworker
+I0814 14:22:49.954111       1 upstream.go:92] Dispatch message: 4861d29d-1725-4210-84fd-a9f63c740fea
+I0814 14:22:49.954138       1 upstream.go:99] Message: 4861d29d-1725-4210-84fd-a9f63c740fea, resource type is: membership/detail
+I0814 14:22:51.950582       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker, internalIP 10.0.0.32
+E0814 14:22:59.974376       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+I0814 14:24:49.732406       1 upstream.go:92] Dispatch message: 4861d29d-1725-4210-84fd-a9f63c740fea
+I0814 14:24:49.732429       1 upstream.go:99] Message: 4861d29d-1725-4210-84fd-a9f63c740fea, resource type is: membership/detail
+I0814 14:25:49.733185       1 upstream.go:92] Dispatch message: 4861d29d-1725-4210-84fd-a9f63c740fea
+I0814 14:25:49.733207       1 upstream.go:99] Message: 4861d29d-1725-4210-84fd-a9f63c740fea, resource type is: membership/detail
+I0814 14:26:49.734621       1 upstream.go:92] Dispatch message: 4861d29d-1725-4210-84fd-a9f63c740fea
+I0814 14:26:49.734646       1 upstream.go:99] Message: 4861d29d-1725-4210-84fd-a9f63c740fea, resource type is: membership/detail
+I0814 14:27:49.735568       1 upstream.go:92] Dispatch message: 4861d29d-1725-4210-84fd-a9f63c740fea
+I0814 14:27:49.735621       1 upstream.go:99] Message: 4861d29d-1725-4210-84fd-a9f63c740fea, resource type is: membership/detail
+I0814 14:28:49.736490       1 upstream.go:92] Dispatch message: 4861d29d-1725-4210-84fd-a9f63c740fea
+I0814 14:28:49.736583       1 upstream.go:99] Message: 4861d29d-1725-4210-84fd-a9f63c740fea, resource type is: membership/detail
+I0814 14:29:49.737438       1 upstream.go:92] Dispatch message: 4861d29d-1725-4210-84fd-a9f63c740fea
+I0814 14:29:49.737455       1 upstream.go:99] Message: 4861d29d-1725-4210-84fd-a9f63c740fea, resource type is: membership/detail
+I0814 14:30:49.739101       1 upstream.go:92] Dispatch message: 4861d29d-1725-4210-84fd-a9f63c740fea
+I0814 14:30:49.739121       1 upstream.go:99] Message: 4861d29d-1725-4210-84fd-a9f63c740fea, resource type is: membership/detail

@@ -1,0 +1,6 @@
+I0813 23:23:18.938778       1 upstream.go:92] Dispatch message: 333fc5e1-3a35-4ae0-b9c5-aba402dafe6f
+I0813 23:23:18.940010       1 upstream.go:99] Message: 333fc5e1-3a35-4ae0-b9c5-aba402dafe6f, resource type is: membership/detail
+I0813 23:24:18.939674       1 upstream.go:92] Dispatch message: 333fc5e1-3a35-4ae0-b9c5-aba402dafe6f
+I0813 23:24:18.939751       1 upstream.go:99] Message: 333fc5e1-3a35-4ae0-b9c5-aba402dafe6f, resource type is: membership/detail
+I0813 23:25:18.939795       1 upstream.go:92] Dispatch message: 333fc5e1-3a35-4ae0-b9c5-aba402dafe6f
+I0813 23:25:18.939842       1 upstream.go:99] Message: 333fc5e1-3a35-4ae0-b9c5-aba402dafe6f, resource type is: membership/detail

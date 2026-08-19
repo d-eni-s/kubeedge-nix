@@ -1,0 +1,8 @@
+I0813 13:09:57.848968       1 upstream.go:92] Dispatch message: b44d8c52-b7e3-43f3-8745-8f420ecce92b
+I0813 13:09:57.848988       1 upstream.go:99] Message: b44d8c52-b7e3-43f3-8745-8f420ecce92b, resource type is: membership/detail
+E0813 13:10:38.571707       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: 62ae5266-e34d-4b9b-be5a-a14056c67d0d ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/kube-system/pod/kube-flannel-vm6lx Operation: update
+I0813 13:10:57.850106       1 upstream.go:92] Dispatch message: b44d8c52-b7e3-43f3-8745-8f420ecce92b
+I0813 13:10:57.850130       1 upstream.go:99] Message: b44d8c52-b7e3-43f3-8745-8f420ecce92b, resource type is: membership/detail
+E0813 13:11:03.575340       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: 0fef663d-03c4-418b-906f-1c9d2fd9698b ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/kubeedge/pod/edge-eclipse-mosquitto-gcvgt Operation: update
+I0813 13:11:57.851003       1 upstream.go:92] Dispatch message: b44d8c52-b7e3-43f3-8745-8f420ecce92b
+I0813 13:11:57.851025       1 upstream.go:99] Message: b44d8c52-b7e3-43f3-8745-8f420ecce92b, resource type is: membership/detail

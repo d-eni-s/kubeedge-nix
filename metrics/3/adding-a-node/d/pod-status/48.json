@@ -1,0 +1,10 @@
+{
+  "name": "nginx-daemonset-wdtqg",
+  "phase": "running",
+  "node": "cloud01tal"
+}
+{
+  "name": "nginx-daemonset-zrbn7",
+  "phase": "running",
+  "node": "edge02tal"
+}

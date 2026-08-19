@@ -1,0 +1,9 @@
+E0816 23:29:11.337587       1 node_session.go:195] syncAckMessage err: message 3a62c69e-074e-4e7f-8dd0-6abef2421afd not found
+I0816 23:29:16.657192       1 upstream.go:92] Dispatch message: bc41798e-ec02-4e0d-bb82-9b0f35eee1d4
+I0816 23:29:16.657212       1 upstream.go:99] Message: bc41798e-ec02-4e0d-bb82-9b0f35eee1d4, resource type is: membership/detail
+I0816 23:30:16.658257       1 upstream.go:92] Dispatch message: bc41798e-ec02-4e0d-bb82-9b0f35eee1d4
+I0816 23:30:16.658280       1 upstream.go:99] Message: bc41798e-ec02-4e0d-bb82-9b0f35eee1d4, resource type is: membership/detail
+I0816 23:31:16.659914       1 upstream.go:92] Dispatch message: bc41798e-ec02-4e0d-bb82-9b0f35eee1d4
+I0816 23:31:16.659937       1 upstream.go:99] Message: bc41798e-ec02-4e0d-bb82-9b0f35eee1d4, resource type is: membership/detail
+I0816 23:32:16.809057       1 upstream.go:92] Dispatch message: bc41798e-ec02-4e0d-bb82-9b0f35eee1d4
+I0816 23:32:16.809105       1 upstream.go:99] Message: bc41798e-ec02-4e0d-bb82-9b0f35eee1d4, resource type is: membership/detail

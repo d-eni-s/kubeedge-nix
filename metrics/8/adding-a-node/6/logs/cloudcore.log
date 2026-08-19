@@ -1,0 +1,21 @@
+W0816 00:41:09.330259       1 upstream.go:225] parse message: a95b1661-3e38-4e1f-8d18-1565daf1c8c1 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0816 00:41:09.330292       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+I0816 00:41:09.330351       1 node_session.go:137] Start session for edge node kubeedgeworker
+I0816 00:41:09.344321       1 upstream.go:92] Dispatch message: e10e7937-b4bf-401d-9ca5-19eb33b97043
+I0816 00:41:09.344344       1 upstream.go:99] Message: e10e7937-b4bf-401d-9ca5-19eb33b97043, resource type is: membership/detail
+I0816 00:41:11.332198       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker, internalIP 10.0.0.32
+E0816 00:41:19.346639       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+I0816 00:43:09.141284       1 upstream.go:92] Dispatch message: e10e7937-b4bf-401d-9ca5-19eb33b97043
+I0816 00:43:09.141306       1 upstream.go:99] Message: e10e7937-b4bf-401d-9ca5-19eb33b97043, resource type is: membership/detail
+I0816 00:44:09.141786       1 upstream.go:92] Dispatch message: e10e7937-b4bf-401d-9ca5-19eb33b97043
+I0816 00:44:09.141816       1 upstream.go:99] Message: e10e7937-b4bf-401d-9ca5-19eb33b97043, resource type is: membership/detail
+I0816 00:45:09.143704       1 upstream.go:92] Dispatch message: e10e7937-b4bf-401d-9ca5-19eb33b97043
+I0816 00:45:09.143726       1 upstream.go:99] Message: e10e7937-b4bf-401d-9ca5-19eb33b97043, resource type is: membership/detail
+I0816 00:46:09.144351       1 upstream.go:92] Dispatch message: e10e7937-b4bf-401d-9ca5-19eb33b97043
+I0816 00:46:09.144372       1 upstream.go:99] Message: e10e7937-b4bf-401d-9ca5-19eb33b97043, resource type is: membership/detail
+I0816 00:47:09.145171       1 upstream.go:92] Dispatch message: e10e7937-b4bf-401d-9ca5-19eb33b97043
+I0816 00:47:09.145194       1 upstream.go:99] Message: e10e7937-b4bf-401d-9ca5-19eb33b97043, resource type is: membership/detail
+I0816 00:48:09.146127       1 upstream.go:92] Dispatch message: e10e7937-b4bf-401d-9ca5-19eb33b97043
+I0816 00:48:09.146155       1 upstream.go:99] Message: e10e7937-b4bf-401d-9ca5-19eb33b97043, resource type is: membership/detail
+I0816 00:49:09.577024       1 upstream.go:92] Dispatch message: e10e7937-b4bf-401d-9ca5-19eb33b97043
+I0816 00:49:09.577044       1 upstream.go:99] Message: e10e7937-b4bf-401d-9ca5-19eb33b97043, resource type is: membership/detail

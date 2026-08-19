@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-5hkkr",
+  "phase": "Completed",
+  "node": "kubeedgeworker"
+}

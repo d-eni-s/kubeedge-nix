@@ -1,0 +1,20 @@
+I0815 01:59:35.630008       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+W0815 01:59:35.630024       1 upstream.go:225] parse message: c3be8016-a447-4bc3-8371-b82fe1244e36 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0815 01:59:35.630104       1 node_session.go:137] Start session for edge node kubeedgeworker
+I0815 01:59:35.759120       1 upstream.go:92] Dispatch message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2
+I0815 01:59:35.759142       1 upstream.go:99] Message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2, resource type is: membership/detail
+W0815 01:59:35.849157       1 upstream.go:813] message: 0cab3882-890a-4579-8cd3-138b88b0a20a process failure, resource not found, namespace: default, name: kubeedgeworker
+I0815 01:59:37.637524       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker, internalIP 10.0.0.32
+E0815 01:59:44.869816       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+I0815 02:01:34.584796       1 upstream.go:92] Dispatch message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2
+I0815 02:01:34.584912       1 upstream.go:99] Message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2, resource type is: membership/detail
+I0815 02:02:34.584898       1 upstream.go:92] Dispatch message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2
+I0815 02:02:34.584918       1 upstream.go:99] Message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2, resource type is: membership/detail
+I0815 02:03:34.586265       1 upstream.go:92] Dispatch message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2
+I0815 02:03:34.586331       1 upstream.go:99] Message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2, resource type is: membership/detail
+I0815 02:04:34.586745       1 upstream.go:92] Dispatch message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2
+I0815 02:04:34.586864       1 upstream.go:99] Message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2, resource type is: membership/detail
+I0815 02:05:34.586488       1 upstream.go:92] Dispatch message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2
+I0815 02:05:34.586574       1 upstream.go:99] Message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2, resource type is: membership/detail
+I0815 02:06:34.588148       1 upstream.go:92] Dispatch message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2
+I0815 02:06:34.588197       1 upstream.go:99] Message: c70fe72b-cfdb-48fb-a5f0-111f450dbfa2, resource type is: membership/detail

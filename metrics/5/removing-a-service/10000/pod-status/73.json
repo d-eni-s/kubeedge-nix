@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-rs8hh",
+  "phase": "running",
+  "node": "kubeedgeworker"
+}

@@ -1,0 +1,8 @@
+I0815 11:36:03.794651       1 upstream.go:92] Dispatch message: 658f94fd-0ba1-4275-8f40-29c49eb5bc67
+I0815 11:36:03.794674       1 upstream.go:99] Message: 658f94fd-0ba1-4275-8f40-29c49eb5bc67, resource type is: membership/detail
+I0815 11:37:03.795460       1 upstream.go:92] Dispatch message: 658f94fd-0ba1-4275-8f40-29c49eb5bc67
+I0815 11:37:03.795485       1 upstream.go:99] Message: 658f94fd-0ba1-4275-8f40-29c49eb5bc67, resource type is: membership/detail
+I0815 11:38:03.796650       1 upstream.go:92] Dispatch message: 658f94fd-0ba1-4275-8f40-29c49eb5bc67
+I0815 11:38:03.796678       1 upstream.go:99] Message: 658f94fd-0ba1-4275-8f40-29c49eb5bc67, resource type is: membership/detail
+I0815 11:39:04.092585       1 upstream.go:92] Dispatch message: 658f94fd-0ba1-4275-8f40-29c49eb5bc67
+I0815 11:39:04.092607       1 upstream.go:99] Message: 658f94fd-0ba1-4275-8f40-29c49eb5bc67, resource type is: membership/detail

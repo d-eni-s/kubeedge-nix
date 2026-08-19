@@ -1,0 +1,14 @@
+I0816 16:58:33.434107       1 upstream.go:92] Dispatch message: 8d32c53a-a087-47fe-91e9-34df51ae83fe
+I0816 16:58:33.434130       1 upstream.go:99] Message: 8d32c53a-a087-47fe-91e9-34df51ae83fe, resource type is: membership/detail
+E0816 16:58:42.291835       1 session.go:68] get Tunnel session [kubeedgeworker] reader error websocket: close 1006 (abnormal closure): unexpected EOF
+E0816 16:58:53.436421       1 ws.go:108] failed to read message, error: websocket: close 1006 (abnormal closure): unexpected EOF
+E0816 16:58:53.436519       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+I0816 16:58:53.436583       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0816 16:58:53.436659       1 upstream.go:225] parse message: e5aafec6-2072-4db6-9945-769847e40b83 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+E0816 16:58:53.436806       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+E0816 16:58:53.436823       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown
+W0816 16:58:53.437051       1 upstream.go:225] parse message:  resource type with error, message resource: node/kubeedgeworker/, err: resource type not found
+W0816 16:58:53.437326       1 message_dispatcher.go:508] message pool for edge node kubeedgeworker not found and created now
+I0816 16:59:30.881133       1 log.go:245] http: TLS handshake error from 10.0.0.32:38758: EOF
+I0816 16:59:45.423108       1 log.go:245] http: TLS handshake error from 10.0.0.32:40086: EOF
+I0816 17:02:01.244369       1 log.go:245] http: TLS handshake error from 10.0.0.32:47900: EOF

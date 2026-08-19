@@ -1,0 +1,9 @@
+I0816 23:41:06.472184       1 upstream.go:92] Dispatch message: d1625569-a8a4-4a52-bb08-287219a56906
+I0816 23:41:06.472211       1 upstream.go:99] Message: d1625569-a8a4-4a52-bb08-287219a56906, resource type is: membership/detail
+E0816 23:42:00.969733       1 node_session.go:195] syncAckMessage err: message 11950ccb-6a94-4291-9afe-dd3cb860ad26 not found
+I0816 23:42:06.472577       1 upstream.go:92] Dispatch message: d1625569-a8a4-4a52-bb08-287219a56906
+I0816 23:42:06.472600       1 upstream.go:99] Message: d1625569-a8a4-4a52-bb08-287219a56906, resource type is: membership/detail
+I0816 23:43:06.473306       1 upstream.go:92] Dispatch message: d1625569-a8a4-4a52-bb08-287219a56906
+I0816 23:43:06.473331       1 upstream.go:99] Message: d1625569-a8a4-4a52-bb08-287219a56906, resource type is: membership/detail
+I0816 23:44:06.771879       1 upstream.go:92] Dispatch message: d1625569-a8a4-4a52-bb08-287219a56906
+I0816 23:44:06.771901       1 upstream.go:99] Message: d1625569-a8a4-4a52-bb08-287219a56906, resource type is: membership/detail

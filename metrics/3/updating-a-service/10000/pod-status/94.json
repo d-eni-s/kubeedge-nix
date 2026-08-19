@@ -1,0 +1,15 @@
+{
+  "name": "nginx-daemonset-bdn4l",
+  "phase": "ImagePullBackOff",
+  "node": "cloud01tal"
+}
+{
+  "name": "nginx-daemonset-kn25x",
+  "phase": "running",
+  "node": "edge02tal"
+}
+{
+  "name": "nginx-daemonset-w6hkc",
+  "phase": "running",
+  "node": "kubeedgeworker"
+}

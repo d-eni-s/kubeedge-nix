@@ -1,0 +1,9 @@
+I0812 17:58:22.329370       1 log.go:245] http: TLS handshake error from 10.0.0.32:39174: EOF
+I0812 17:58:59.183505       1 log.go:245] http: TLS handshake error from 10.0.0.32:39052: EOF
+I0812 18:01:05.100018       1 log.go:245] http: TLS handshake error from 10.0.0.32:53186: EOF
+I0812 18:01:41.151349       1 log.go:245] http: TLS handshake error from 10.0.0.32:53036: EOF
+I0812 18:02:18.314451       1 log.go:245] http: TLS handshake error from 10.0.0.32:45140: EOF
+I0812 18:02:56.159271       1 log.go:245] http: TLS handshake error from 10.0.0.32:45488: EOF
+I0812 18:03:33.371434       1 log.go:245] http: TLS handshake error from 10.0.0.32:34392: EOF
+I0812 18:04:10.522814       1 log.go:245] http: TLS handshake error from 10.0.0.32:40208: EOF
+I0812 18:04:49.082897       1 log.go:245] http: TLS handshake error from 10.0.0.32:35318: EOF

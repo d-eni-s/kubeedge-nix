@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-5cqcs",
+  "phase": "ContainerCreating",
+  "node": "cloud01tal"
+}

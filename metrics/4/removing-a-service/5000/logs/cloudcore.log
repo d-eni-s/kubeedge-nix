@@ -1,0 +1,7 @@
+I0814 01:56:36.122709       1 upstream.go:92] Dispatch message: a42208f6-b002-464e-9f8a-4d656ae71b8b
+I0814 01:56:36.122729       1 upstream.go:99] Message: a42208f6-b002-464e-9f8a-4d656ae71b8b, resource type is: membership/detail
+E0814 01:56:49.621449       1 node_session.go:195] syncAckMessage err: message b7839c29-b5c7-45d2-b1ca-5bc49c0ec304 not found
+I0814 01:57:36.124034       1 upstream.go:92] Dispatch message: a42208f6-b002-464e-9f8a-4d656ae71b8b
+I0814 01:57:36.124052       1 upstream.go:99] Message: a42208f6-b002-464e-9f8a-4d656ae71b8b, resource type is: membership/detail
+I0814 01:58:36.126023       1 upstream.go:92] Dispatch message: a42208f6-b002-464e-9f8a-4d656ae71b8b
+I0814 01:58:36.126044       1 upstream.go:99] Message: a42208f6-b002-464e-9f8a-4d656ae71b8b, resource type is: membership/detail

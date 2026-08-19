@@ -1,0 +1,439 @@
+W0816 17:32:03.816173       1 node_session.go:285] node kubeedgeworker is deleted, message for node will be cleaned up
+I0816 17:32:03.816419       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0816 17:32:03.816479       1 upstream.go:225] parse message: 702ff7ac-9036-4c85-8e0d-14489204e883 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+E0816 17:32:03.816498       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+E0816 17:32:03.816577       1 ws.go:108] failed to read message, error: read tcp 10.0.0.20:10000->10.0.0.32:40482: use of closed network connection
+E0816 17:32:03.816599       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+E0816 17:32:03.816605       1 message_handler.go:204] session not found for node kubeedgeworker
+I0816 17:32:03.816649       1 synccontroller.go:175] ObjectSync kubeedgeworker.4f6cf7db-f96d-4f9e-b806-f8a9fa033a35 will be deleted since node kubeedgeworker has been deleted
+I0816 17:32:03.830924       1 synccontroller.go:175] ObjectSync kubeedgeworker.331f5919-2974-4f2b-b76e-4c00dbcd08e1 will be deleted since node kubeedgeworker has been deleted
+I0816 17:32:03.840213       1 synccontroller.go:175] ObjectSync kubeedgeworker.4d41a8d8-3c40-4bff-9c6e-1bcb1dc4a659 will be deleted since node kubeedgeworker has been deleted
+I0816 17:32:03.847249       1 synccontroller.go:175] ObjectSync kubeedgeworker.8f4bfa38-bf6c-42c3-af31-fad8ce763ded will be deleted since node kubeedgeworker has been deleted
+I0816 17:32:03.856164       1 synccontroller.go:175] ObjectSync kubeedgeworker.172f46d8-010b-4a83-b453-5dd22a9d86a3 will be deleted since node kubeedgeworker has been deleted
+I0816 17:32:03.866406       1 synccontroller.go:175] ObjectSync kubeedgeworker.7f808ff1-5025-4426-9945-69b519be22d7 will be deleted since node kubeedgeworker has been deleted
+I0816 17:32:03.877168       1 synccontroller.go:175] ObjectSync kubeedgeworker.11681123-0793-444b-a7fa-6f56cb4846b4 will be deleted since node kubeedgeworker has been deleted
+I0816 17:32:03.887524       1 synccontroller.go:175] ObjectSync kubeedgeworker.39ea9cd6-accb-4f35-9d8d-4fca5ea13c09 will be deleted since node kubeedgeworker has been deleted
+I0816 17:32:03.898590       1 synccontroller.go:175] ObjectSync kubeedgeworker.d293bde2-92d3-4398-ac09-b5eb492bf4cc will be deleted since node kubeedgeworker has been deleted
+W0816 17:32:36.566418       1 upstream.go:225] parse message: c4db561a-870c-4ef3-8eb5-f9ce05b7f06a resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0816 17:32:36.566450       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+I0816 17:32:36.566532       1 node_session.go:137] Start session for edge node kubeedgeworker
+I0816 17:32:36.580584       1 upstream.go:92] Dispatch message: cd4a03dc-ea59-47a4-8b61-9fcc5ff3adef
+I0816 17:32:36.580616       1 upstream.go:99] Message: cd4a03dc-ea59-47a4-8b61-9fcc5ff3adef, resource type is: membership/detail
+W0816 17:32:37.796320       1 upstream.go:813] message: 13fd6263-4b60-4186-99f3-9de1a85a2fc4 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:32:37.866451       1 upstream.go:813] message: 9b6bebf4-24c8-4570-ae64-1f5de9224a7f process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:38.579385       1 message_handler.go:165] All attempts fail:
+#1: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#2: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+#3: failed to get node:kubeedgeworker,err:nodes "kubeedgeworker" not found
+W0816 17:32:39.616095       1 upstream.go:813] message: bf3244b3-3087-423e-9dff-9a9f4c316db2 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:39.658986       1 upstream.go:1016] message: 0abcf537-e34b-4d80-b4b7-f1e921bc8581 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:32:39.686165       1 upstream.go:813] message: 8a64a330-6931-4003-8278-b9caa6868bd4 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:39.730444       1 upstream.go:1016] message: c042af86-478f-4514-9128-ad9231527262 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:32:39.756133       1 upstream.go:813] message: 338affa6-a622-465a-9ee3-bd6af8ea6ec9 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:39.792948       1 upstream.go:1016] message: bca86bcc-082c-4157-8d95-6b3dcd9df64a process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:32:39.817665       1 upstream.go:813] message: c00be008-a823-46ed-96e9-06cbad275211 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:39.853001       1 upstream.go:1016] message: f2b4b428-4082-4dfe-be50-0fd894372fd7 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:32:39.878209       1 upstream.go:813] message: d5049f42-2193-4e83-bfd3-5b159f2fdc56 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:39.913846       1 upstream.go:1016] message: eb66626f-f3a0-4979-9e5e-255bdb99c94f process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+E0816 17:32:42.132335       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:32:42.157685       1 upstream.go:813] message: fec18ff8-3b7c-4e0e-8093-0cf79e3453aa process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:42.195439       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:32:47.794016       1 upstream.go:813] message: 19ecc087-3eec-40fb-890f-4ffd14b541b1 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:32:47.861291       1 upstream.go:813] message: cfefe1f2-5d3b-463a-82e5-b73dd31cdee1 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:49.224557       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:32:49.252297       1 upstream.go:813] message: e47073b3-e316-4968-952b-92cec23f2741 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:49.284582       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:32:49.796778       1 upstream.go:813] message: 6beb8b3a-cbc6-45c6-83a9-c7a73da30461 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:32:49.860092       1 upstream.go:813] message: e5e637c9-8e6f-4bb3-9b9f-1aa371c37f29 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:32:49.972623       1 upstream.go:813] message: 5a640f91-feda-47b7-bcbc-1cc600866f84 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:50.020276       1 upstream.go:1016] message: e35993a5-1647-47b3-9ff2-9a0d18324de1 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:32:50.049855       1 upstream.go:813] message: b3dca6fa-b4be-46c6-8207-b954f9c92350 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:50.094731       1 upstream.go:1016] message: e0ff433a-efb5-4842-99e4-c22dc28edbe4 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:32:50.121581       1 upstream.go:813] message: 67ef89e3-b858-427a-820c-79b0d2290cff process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:50.165951       1 upstream.go:1016] message: 0a263b1b-039b-46da-a20f-09d992bf6212 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:32:50.190955       1 upstream.go:813] message: b83782a1-11b4-498c-b0b7-2d26a03c9aad process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:50.239773       1 upstream.go:1016] message: ba34f2ab-4631-4a35-bfdd-4a539e72a70c process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:32:50.266370       1 upstream.go:813] message: 3a9273e0-ba3f-4129-bfb1-ebba3b069f74 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:50.313425       1 upstream.go:1016] message: 2b337cd6-115b-4e0f-8fd4-d1f47289c15c process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+E0816 17:32:56.313141       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:32:56.339036       1 upstream.go:813] message: 04ee1032-8306-4783-a56f-bbf731b0e800 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:32:56.374098       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:33:00.589298       1 upstream.go:813] message: 5934b014-1b67-4fcc-ae56-c33303ea4a66 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:00.651125       1 upstream.go:1016] message: c47c292d-fff4-41ce-8cbc-38215db99d2b process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:00.676219       1 upstream.go:813] message: 03e4110b-2fd3-49d1-8892-26eeb1ae2a1a process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:00.718275       1 upstream.go:1016] message: 767c22ff-c77d-4ce1-8804-d4ce39089ffa process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:00.742960       1 upstream.go:813] message: cd9f3bcc-0393-4c90-abcd-2531d35d435e process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:00.783346       1 upstream.go:1016] message: 2c0263a6-90af-4b37-89d6-f43ab50bf761 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:00.790935       1 upstream.go:813] message: 6c7ba257-85fb-495c-a5f4-514699c5f711 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:00.790960       1 upstream.go:813] message: 4eb05ee3-eeac-43e0-a9b3-27a4105f666c process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:00.808955       1 upstream.go:813] message: 7abfb11c-2e01-4568-b1f6-c78cba71659e process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:00.848926       1 upstream.go:1016] message: 7880f3da-4075-4508-b306-a181265e0d7a process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:00.874108       1 upstream.go:813] message: 82bbd121-5e2c-4880-ad07-d0bb2e3b33c8 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:00.915359       1 upstream.go:1016] message: b1930229-db46-4493-afc6-4295e1a644be process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:00.933083       1 upstream.go:813] message: 3b805ffe-dcbe-4540-83f2-dcd271eae094 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:00.933228       1 upstream.go:813] message: 3837dde0-c705-45f4-997a-74da3c0174aa process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:03.406039       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:33:03.431631       1 upstream.go:813] message: 69f2e946-99e8-427c-ab63-fac168aea35b process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:03.464579       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:33:06.536525       1 upstream.go:813] message: dba0bc4c-9563-4852-8534-9c37b4fb175a process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:10.491444       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:33:10.516792       1 upstream.go:813] message: 687c0cdc-2387-4be5-a3ad-4808507b53f2 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:10.553065       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:33:10.972436       1 upstream.go:813] message: 37ad2f1e-3610-4d03-a2e3-727078cba3a8 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:11.014347       1 upstream.go:1016] message: 4c4a1780-293f-4f80-a236-69e25e101ae8 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:11.041170       1 upstream.go:813] message: 69f85f45-6475-40f6-978f-d23046349431 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:11.090502       1 upstream.go:1016] message: 041789f3-60a7-45a6-be88-9760b4d39679 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:11.117519       1 upstream.go:813] message: dde5b380-f0df-41eb-8fcb-f827843faaff process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:11.165995       1 upstream.go:1016] message: e4c10664-f3df-4ba3-a35f-840a82668b57 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:11.191226       1 upstream.go:813] message: 5312e932-c128-466f-a2f4-9bdd55b209b8 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:11.238295       1 upstream.go:1016] message: 3935a01e-92f8-42a1-b759-21cdf60ff36c process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:11.267811       1 upstream.go:813] message: 1bfd79f8-cfdd-4f12-8d76-c7e09ed20408 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:11.308966       1 upstream.go:1016] message: 3aa80bfc-8957-4054-b127-779bfd8ed9ef process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:13.798918       1 upstream.go:813] message: f90cf82b-68bf-4074-b0f8-f0a3631d9623 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:13.936759       1 upstream.go:813] message: 938b0a78-ec57-40b0-8235-c5c20f576e1e process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:15.813256       1 upstream.go:813] message: 799559db-c959-4d62-b290-a5a7611b45f4 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:15.952098       1 upstream.go:813] message: dd637236-9d51-4e8a-9676-f0ac90e364b0 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:16.314593       1 upstream.go:813] message: 4f76b4be-1e6a-4399-a162-feb535dc909c process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:16.379887       1 upstream.go:1159] message: 0432a545-c190-4333-ba0f-00a8010784f6 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+W0816 17:33:16.458350       1 upstream.go:813] message: 7726127e-be0e-4a2e-8886-5bfaeac0bfef process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:16.580199       1 upstream.go:813] message: 1eca791b-f3dc-4fbd-b1a0-842148de8a4d process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:17.580776       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:33:17.606318       1 upstream.go:813] message: 020c0bb2-5857-4d10-9b37-6facef20c31c process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:17.639092       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:33:21.479477       1 upstream.go:813] message: 8a3b628f-dca0-4d5e-afe6-ad9b39973ddc process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:21.521945       1 upstream.go:1016] message: e380ee20-4541-4533-bda4-614eaccde399 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:21.549297       1 upstream.go:813] message: 48c81ada-83ba-47dd-82d3-402d2e89282b process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:21.592524       1 upstream.go:1016] message: d097713c-266d-4675-a461-2ab1d39584ce process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:21.618560       1 upstream.go:813] message: 65d104d3-4378-4f7a-9d2c-5dcd81978a73 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:21.659797       1 upstream.go:1016] message: c11f1c9d-2b0d-40cb-9def-8dc4700ebf9a process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:21.686539       1 upstream.go:813] message: c104b24b-277f-45ac-ba4a-e0a47757d8c2 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:21.722725       1 upstream.go:1016] message: b9e29085-607a-43c4-8f75-786930690e2e process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:21.748123       1 upstream.go:813] message: d9066e60-4b5b-445e-b9cd-67dcfabfa24d process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:21.793415       1 upstream.go:1016] message: 1e0efd60-a1f9-4fd9-a3af-4ea4e2a7fd7c process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+E0816 17:33:24.665351       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:33:24.690551       1 upstream.go:813] message: 4dba182e-d570-4139-b4fd-a7b0fe644e3d process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:24.722522       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+E0816 17:33:25.826084       1 upstream.go:1159] message: 67f03910-a595-4586-869b-009e3ee99ae8 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+W0816 17:33:26.629900       1 upstream.go:813] message: b9deb079-96d6-4f22-a865-462fce5c87a9 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:27.793635       1 upstream.go:813] message: 45524839-075c-40dc-b9c7-8321a1df1afe process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:27.945242       1 upstream.go:813] message: 590f12dc-21d7-4a1e-926d-33584ce9e093 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:28.367569       1 upstream.go:813] message: 0096388e-026b-416b-b3a0-e6f876a7b611 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:28.433934       1 upstream.go:1159] message: effd588f-81a6-4051-a890-f658d82e0d69 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:33:28.485236       1 upstream.go:1159] message: 8af6457f-06e5-4ef1-a639-6fe1c213fe17 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+W0816 17:33:28.550130       1 upstream.go:813] message: 6b9b2ea3-55e0-46ee-bbc9-60730f7c13e0 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:29.402172       1 upstream.go:813] message: f036a869-2c86-4bd8-9080-9b09d21a650a process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:29.457707       1 upstream.go:1159] message: d38dbbd9-126d-42b0-98e2-b12f719b9aac process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:33:29.506366       1 upstream.go:1159] message: 0e9ca6fb-1452-4c78-9450-1f023c496fb3 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+W0816 17:33:29.556426       1 upstream.go:813] message: 3686be79-2252-4d52-a3f1-4af89ae5a611 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:29.796902       1 upstream.go:813] message: 58bf2ba4-50b7-4039-a7d6-b157f937effa process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:29.861011       1 upstream.go:1159] message: 5ae39439-0e4f-40e2-b665-402303f9bd83 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+W0816 17:33:29.864792       1 upstream.go:813] message: 4794a036-1b48-4137-be84-588ee694dc90 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:29.914028       1 upstream.go:1159] message: aeb3845c-8ee8-4994-8f13-ced6188f3bd0 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:33:31.751846       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:33:31.777011       1 upstream.go:813] message: 2a9db172-a320-4fb0-87a1-33b2b4853529 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:31.820682       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:33:32.018054       1 upstream.go:813] message: 0b4495d3-2c0b-4f79-bde9-e16548fb1b93 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:32.063993       1 upstream.go:1016] message: c1c27c5e-b70c-4a62-80d3-4d058ff47b7e process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:32.090495       1 upstream.go:813] message: d7d32944-4b61-429e-9554-c43ebc5c0afa process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:32.137114       1 upstream.go:1016] message: 8845e126-506f-4396-bf7f-d9c58301475d process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:32.166632       1 upstream.go:813] message: 82a6a754-9436-4b96-b9ed-8896c01826d9 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:32.215581       1 upstream.go:1016] message: f8c00d0f-6510-4476-b756-6636e1c08b6e process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:32.242363       1 upstream.go:813] message: 8b19648b-d89b-432d-8f60-f5fcdd0ff22b process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:32.283296       1 upstream.go:1016] message: 74b6866f-d66c-46c3-96da-51558c30b029 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:32.310886       1 upstream.go:813] message: 9ba95b8c-111b-4da1-a7d8-adba2b6d2413 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:32.355666       1 upstream.go:1016] message: 2918798c-97ad-4844-b04d-e93de775119b process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+E0816 17:33:35.814155       1 upstream.go:1159] message: 67289c3e-8ed2-41eb-b0ca-7d7f48af8413 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:33:35.861166       1 upstream.go:1159] message: 478bfa3e-146e-4475-94b3-142c3d4969b7 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+W0816 17:33:36.674971       1 upstream.go:813] message: 316efc5c-c031-4a5c-b453-4638cee6b4da process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:38.791669       1 upstream.go:813] message: 3ae2e190-eb54-46c9-8796-17153bcbdfa1 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:38.839416       1 upstream.go:813] message: 8fb14eb0-5174-4feb-a426-e98379b5899e process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:38.842641       1 upstream.go:1159] message: 288f9ad6-1110-4aef-9ec6-211d9426dee0 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:33:38.849996       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:33:38.874982       1 upstream.go:813] message: 088a5165-66c3-451a-8935-02ec6c9f6845 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:38.896013       1 upstream.go:1159] message: 8f980aeb-c7b8-41ba-866d-26dfa51bc5bd process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:33:38.912631       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+E0816 17:33:38.943364       1 upstream.go:1159] message: 97892599-17fa-46f0-8dc3-11786b00ebec process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+W0816 17:33:41.811841       1 upstream.go:813] message: c63b457d-e51b-469f-85fb-8a070e4788ad process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:41.864025       1 upstream.go:813] message: 630f287d-5baf-4e72-8b9e-5a3ef2a95cbd process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:41.885045       1 upstream.go:1159] message: a715380f-b31e-49f7-94ce-ec64110f050a process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:33:41.930939       1 upstream.go:1159] message: df4e83ed-03ba-4c25-b0ff-c5d9f565d7ee process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:33:41.984273       1 upstream.go:1159] message: 37967696-296e-416e-8dee-196f4c3839f7 process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+W0816 17:33:42.531601       1 upstream.go:813] message: 4a081ddb-bbfb-46b9-b8b1-937a7b67deec process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:42.578981       1 upstream.go:1016] message: ecbecb5a-6ade-4988-86db-082e2bc32f2e process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:42.604288       1 upstream.go:813] message: a59eb0f7-294c-4f9d-9e6e-7ecf99cd70de process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:42.644392       1 upstream.go:1016] message: a82853ef-04f4-4cf9-947e-e04c2466fe4b process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:42.669539       1 upstream.go:813] message: 4080b978-bdcc-488f-86f4-d834db709459 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:42.711125       1 upstream.go:1016] message: 941d7f93-fa48-48cc-97c6-cd85a92b43bb process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:42.737909       1 upstream.go:813] message: bbc0495a-2af8-4943-9917-2e95c033e721 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:42.786987       1 upstream.go:1016] message: c41a989e-3f8a-4558-8354-c339bab31c45 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:42.813631       1 upstream.go:813] message: c8085c69-c93d-4da4-987a-0f3845d3d024 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:42.858495       1 upstream.go:1016] message: 6068b638-a544-483b-ab5c-a221522cf9fc process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:43.797104       1 upstream.go:813] message: 35c2530b-25c9-4279-86f1-f19c73d4c37c process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:43.981497       1 upstream.go:813] message: d03fa0be-964b-46b4-b74c-5c39fc250ea4 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:45.815757       1 upstream.go:1159] message: ad502fd1-6805-4de2-b75a-6bf5d295041b process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:33:45.858648       1 upstream.go:1159] message: f0439b41-1f29-4486-ab7a-9bee23705392 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:33:45.915874       1 upstream.go:1159] message: 6a30ef5c-84e0-4511-9634-eca8e78e6da0 process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+E0816 17:33:45.938544       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:33:45.964268       1 upstream.go:813] message: 7f338f34-719f-4656-bc91-d2238b4491f9 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:46.003256       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:33:46.723052       1 upstream.go:813] message: 3b9e9925-e70a-4d2d-9bc8-409cecb18eed process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:52.790486       1 upstream.go:813] message: c36e53e3-0ef5-4a7d-955d-b772065256a8 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:52.945754       1 upstream.go:813] message: 1aa0f206-a868-4271-bd95-8bcffc6ee58e process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:53.029628       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:33:53.054709       1 upstream.go:813] message: 747ad211-6e48-42ea-a8a5-315d8df7602e process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:53.075982       1 upstream.go:813] message: 9cefcb2c-4ba3-4162-af9e-21e43a4c660c process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:53.089423       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+E0816 17:33:53.117106       1 upstream.go:1016] message: 018a59f4-fa66-42c5-9653-f8782bc6aa1a process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:53.142556       1 upstream.go:813] message: 04d93b75-95c3-4c40-ab11-53394005fa99 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:53.187665       1 upstream.go:1016] message: 8778fc1f-ed47-47c7-876a-0893e626feb2 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:53.214901       1 upstream.go:813] message: 715fd57d-97ca-4da5-9698-1ebeaef5bc98 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:53.260137       1 upstream.go:1016] message: d193740c-d5c3-482b-8d8c-25ae4cb1c491 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:53.287302       1 upstream.go:813] message: d7da1326-5d2d-4121-ada9-2ba12f1f7489 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:53.333113       1 upstream.go:1016] message: 1885454f-3f4d-4f18-a861-880e83d8a682 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:53.363212       1 upstream.go:813] message: f93509fc-ab01-450c-aebf-1a4257c9979a process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:53.409736       1 upstream.go:1016] message: 1133e324-b8cb-440e-9beb-954f0597d1a9 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:33:53.799643       1 upstream.go:813] message: e14a4703-19b8-4230-a08d-592f58fa357b process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:53.853180       1 upstream.go:813] message: 18b7aee0-5e88-4c93-ad8a-1d15c69ae44c process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:54.790759       1 upstream.go:813] message: fd39ccc7-b6af-4ee6-a363-13d3501d6dd0 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:33:54.962248       1 upstream.go:813] message: d728eabd-b7fa-489f-b835-0e9656fe3852 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:33:55.814851       1 upstream.go:1159] message: 9986893d-4326-4f8d-8322-214c55180325 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:33:55.862828       1 upstream.go:1159] message: b10a8b51-ce5e-4c7f-aff2-cb206366ce20 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:33:55.925651       1 upstream.go:1159] message: c2067775-0002-4bf1-a431-9cf69ca7c3f7 process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+W0816 17:33:56.784222       1 upstream.go:813] message: 54f0a0c5-9466-4324-9dc9-341c6b41ccfb process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:00.115043       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:34:00.139829       1 upstream.go:813] message: 52f57636-af74-497d-867b-dcdb18bc6b84 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:00.172616       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:34:03.471150       1 upstream.go:813] message: aa9c57ad-9a39-482f-8f07-704ee16b971d process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:03.516601       1 upstream.go:1016] message: 4329244b-122f-4e8d-a292-86520dda8376 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:03.543874       1 upstream.go:813] message: 6c850825-2d7b-4f00-9b99-dbd5ad69a148 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:03.592168       1 upstream.go:1016] message: 38604035-7286-4118-bd1b-ea4793b66444 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:03.617694       1 upstream.go:813] message: a9c26ddd-622e-4a71-92ce-1d574268fa96 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:03.658061       1 upstream.go:1016] message: 26955660-b0b1-4856-ac4c-63dc98215db0 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:03.683788       1 upstream.go:813] message: 2d5b7f82-aeac-4c74-8ffc-99449cd7d21b process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:03.727759       1 upstream.go:1016] message: ed4fcbf1-fd8a-4939-b741-e8cb48356e17 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:03.752590       1 upstream.go:813] message: b3b62bd9-2c66-4c14-821c-cc63967341d6 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:03.796622       1 upstream.go:1016] message: 4e027dea-0d91-4a59-a747-e87327fa128a process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:04.793572       1 upstream.go:813] message: 07e1da82-077b-4344-9c5c-e5b696248bb9 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:04.928226       1 upstream.go:813] message: d8d15d76-d794-4804-8331-859bc3968372 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:05.799079       1 upstream.go:813] message: 1671c2d6-848d-480b-8d0c-6e4fb316bdfb process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:05.824975       1 upstream.go:1159] message: 89f000cc-6cad-4a74-a6f5-5936655b2034 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:34:05.875485       1 upstream.go:1159] message: 942559ca-1e56-4c0d-9430-9c635a1c7bf5 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+W0816 17:34:05.935517       1 upstream.go:813] message: e68023ca-549b-44fb-b955-1dc760153262 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:05.938587       1 upstream.go:1159] message: 66b0cc31-5c94-40de-add0-7581246c018d process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+W0816 17:34:06.827883       1 upstream.go:813] message: 433d552a-d1e9-4826-beed-fedf6b8c886e process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:07.201079       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:34:07.226822       1 upstream.go:813] message: dab90cc5-c711-455d-80d6-f7858bd66186 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:07.262060       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:34:14.204155       1 upstream.go:813] message: d2c4f9d6-9e01-450b-bf35-2c65e26ac906 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:14.252172       1 upstream.go:1016] message: 64ece6af-e7e6-4323-97c7-7af4a0a57766 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:14.280704       1 upstream.go:813] message: 7fd7b09d-c234-4b5a-a431-61c454956169 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:14.287730       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:34:14.313326       1 upstream.go:813] message: 31d51844-a66d-4610-9258-fbd5a1e4d639 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:14.339387       1 upstream.go:1016] message: 226bed44-39e3-4f0d-ada8-a04c52f029d7 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+E0816 17:34:14.356296       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:34:14.364059       1 upstream.go:813] message: 4e0b4deb-221d-42c0-b7ff-d50b71c3e15c process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:14.421993       1 upstream.go:1016] message: 0a0e6c6a-ea4b-4757-931e-4126328543b7 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:14.447328       1 upstream.go:813] message: eb138a44-f581-46df-bf30-03ca1f08bf49 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:14.501827       1 upstream.go:1016] message: 46009fff-da3c-476b-9291-4d6102a1c73d process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:14.526977       1 upstream.go:813] message: 5a4ff4dd-a950-444b-a6c1-21b3f1d0b313 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:14.571515       1 upstream.go:1016] message: 7415fe27-b8b1-4304-9e94-10b8d8c70f0b process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+I0816 17:34:15.697236       1 upstream.go:92] Dispatch message: bd342fcc-6058-4db2-864c-b77f7e0b864d
+I0816 17:34:15.697258       1 upstream.go:99] Message: bd342fcc-6058-4db2-864c-b77f7e0b864d, resource type is: membership/detail
+I0816 17:34:15.697266       1 upstream.go:92] Dispatch message: cd4a03dc-ea59-47a4-8b61-9fcc5ff3adef
+I0816 17:34:15.697271       1 upstream.go:99] Message: cd4a03dc-ea59-47a4-8b61-9fcc5ff3adef, resource type is: membership/detail
+E0816 17:34:15.816813       1 upstream.go:1159] message: be6c1d8b-515d-43b7-a282-f585890df760 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:34:15.877318       1 upstream.go:1159] message: 9729351e-fc77-4e54-ac94-f770df32b4ee process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:34:15.949478       1 upstream.go:1159] message: f68374ee-9e3c-44ce-906f-9bedc5cfd8a1 process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+W0816 17:34:16.898730       1 upstream.go:813] message: c52ebea4-f300-4a2c-8443-73e1718c1404 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:19.796707       1 upstream.go:813] message: a86ef282-c15e-4411-89d9-766ced03968b process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:19.797020       1 upstream.go:813] message: 49176a4b-a647-48e3-bb7b-0668aaf6fb76 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:19.944420       1 upstream.go:813] message: f98e7006-8bca-46cd-8815-ff4bad31c472 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:19.945611       1 upstream.go:813] message: 03fbe261-ecd4-4cab-b397-45c4c6fc3afe process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:21.381998       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:34:21.407587       1 upstream.go:813] message: 1dab77ad-dd62-413b-8de6-8214d5dc9732 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:21.449512       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:34:24.829218       1 upstream.go:813] message: 1304efaa-e9b2-43f5-b218-e205828b21fd process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:24.870367       1 upstream.go:1016] message: 9aa8c26a-b779-4c75-a766-3831d3ab0e19 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:24.896423       1 upstream.go:813] message: 4df115b6-7508-40f0-8394-c79479f61307 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:24.939968       1 upstream.go:1016] message: cb371e83-3613-44bf-ab17-c5c9057cf7af process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:24.968154       1 upstream.go:813] message: 4720df68-5a13-4fb0-b513-d91c66e383e5 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:25.018068       1 upstream.go:1016] message: 5765ca38-0ec1-4740-bec5-066de947b1bb process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:25.044371       1 upstream.go:813] message: 01d11ebe-ba5e-4482-8463-83ca0ac035e5 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:25.090445       1 upstream.go:1016] message: e95eb93e-f4dd-496d-be84-f73f529508ec process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:25.118396       1 upstream.go:813] message: 5aac73c4-f6f9-49d6-97d8-6ff7b391deb4 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:25.169281       1 upstream.go:1016] message: 2294af8d-d53a-4199-981f-8ec5fc99c29c process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+E0816 17:34:25.810883       1 upstream.go:1159] message: 285efa27-954f-44d1-a14e-62544ba9a7f0 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:34:25.853272       1 upstream.go:1159] message: af6a2357-c8d1-4b3b-911f-25b8dad8090a process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:34:25.911127       1 upstream.go:1159] message: 6c69edc5-2d61-4364-bd42-d583ac1d1a56 process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+W0816 17:34:26.972070       1 upstream.go:813] message: 3aac49e9-eb78-4576-9c04-e00a9b116ca4 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:28.477993       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:34:28.502713       1 upstream.go:813] message: 4d61e23a-57c1-42e6-9749-d85ccb5a3f28 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:28.534928       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:34:32.790930       1 upstream.go:813] message: 50c9fdc3-fc76-4a7f-bd63-089387b586cf process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:32.937199       1 upstream.go:813] message: 9a406118-0ec4-487e-9bd9-26725df6fd7f process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:34.791462       1 upstream.go:813] message: b0c08508-4b6d-4268-bf10-c6efbb108bc3 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:34.954794       1 upstream.go:813] message: 59d157f3-ae7a-4222-90ab-87355c5ed972 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:35.515967       1 upstream.go:813] message: 3ec4f6cc-2d60-4713-9e3e-75ca51eaad8b process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:35.570255       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+E0816 17:34:35.576268       1 upstream.go:1016] message: 600ae706-b0d1-4e99-9b84-be70094f3e1a process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:35.599446       1 upstream.go:813] message: d4856ec1-4d74-48e2-8bb2-47be29306059 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:35.602525       1 upstream.go:813] message: 30be7c6f-5514-49ed-b1f7-d98d6d738587 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:35.642101       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+E0816 17:34:35.683192       1 upstream.go:1016] message: 2a16cf9b-2d65-4a01-b8b1-a17983f9e1f8 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:35.708479       1 upstream.go:813] message: 7473b211-84ac-43b6-bf50-6faca00172f7 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:35.749162       1 upstream.go:1016] message: 17c39d90-157f-4ce9-a5a7-26d6a7b9600f process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:35.774126       1 upstream.go:813] message: d88391d7-6943-4a70-b226-395897ce917f process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:35.816040       1 upstream.go:1159] message: 62be5737-6d42-4c14-9259-09ca48775cde process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:34:35.821042       1 upstream.go:1016] message: f9b603d6-4caf-4d1f-87fa-b81e111d59e5 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:35.846007       1 upstream.go:813] message: 53b934fd-bca1-4a64-b48a-0462c603f3ca process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:35.863584       1 upstream.go:1159] message: df3ffa3b-3bdf-4d70-a76b-b9d27a3a7452 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:34:35.886095       1 upstream.go:1016] message: ec1e3905-6d03-48e7-86b8-93a87eb0db69 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+E0816 17:34:35.921210       1 upstream.go:1159] message: 7f30dcd1-5279-491e-8214-a8c5ac9d4b08 process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+W0816 17:34:37.044716       1 upstream.go:813] message: 82e1a66c-8550-40ff-ab10-714133c2e797 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:42.667863       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:34:42.693101       1 upstream.go:813] message: 2dd63901-2053-41b3-af5e-e9ac88da575c process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:42.727733       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:34:44.791038       1 upstream.go:813] message: a8fb1c66-8110-4c89-a3ad-36afc1ab2683 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:44.924424       1 upstream.go:813] message: fef746af-2be9-4c66-9b5f-e277edd8d134 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:45.793643       1 upstream.go:813] message: d6d6ebeb-c32d-4d84-9db8-c0d218e2a994 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:45.819320       1 upstream.go:1159] message: ad1d9ca7-bebd-4f10-8463-f8e10af740f5 process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+E0816 17:34:45.864694       1 upstream.go:1159] message: dd8bfe1a-f936-4734-98ad-823419e0171d process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:34:45.910935       1 upstream.go:1159] message: f6b16031-a21b-47f2-a9e6-edaa7ee60122 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+W0816 17:34:45.933135       1 upstream.go:813] message: f9988c72-1b5d-4d52-8677-8a8847b29d07 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:46.067523       1 upstream.go:813] message: 73b2b2f0-69c2-47ce-8fd6-2db64360e649 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:46.114964       1 upstream.go:1016] message: 46f8cddf-8844-4d11-9b40-c7fb7f4f325f process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:46.140165       1 upstream.go:813] message: e8d20e8e-d0fa-4b36-bb76-fce485177aa8 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:46.190860       1 upstream.go:1016] message: 0ecb01d8-04d3-403b-b3dc-a90aced03960 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:46.216353       1 upstream.go:813] message: e6eff478-96bc-4cbb-8d82-776bf41b413b process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:46.269099       1 upstream.go:1016] message: 40bdeac0-c0fb-4a75-9837-a68470b35e42 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:46.294922       1 upstream.go:813] message: 3468bf1d-3235-4121-88b5-ac807337335b process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:46.342762       1 upstream.go:1016] message: 8637135b-b63f-4280-a045-3c4cb4e9ec1e process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:46.368876       1 upstream.go:813] message: f9031141-4e8a-43e1-9904-e7a25ca7dec2 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:46.429996       1 upstream.go:1016] message: 190cc866-0d04-4ea9-977d-6ac34b0631fc process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:47.111853       1 upstream.go:813] message: ba9ecc81-12eb-4949-a0d4-2fc14717d2da process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:49.753736       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:34:49.778561       1 upstream.go:813] message: efcf35a3-5926-4f5d-8d9b-c55972279b5d process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:49.793723       1 upstream.go:813] message: eb510f9a-bca4-4951-84f5-56bb984df09c process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:49.812124       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:34:49.966250       1 upstream.go:813] message: 654690ae-7b7e-40db-a9cb-1bd4c8a641ed process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:55.831330       1 upstream.go:1159] message: 60ddb1c1-134c-4be7-9eed-9fcd114dc78e process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+E0816 17:34:55.876203       1 upstream.go:1159] message: 57814ebf-d9b0-43e0-8fa5-53058a90ea47 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:34:55.922908       1 upstream.go:1159] message: d882fa92-bc51-4767-a10c-3557e0d3a600 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+W0816 17:34:56.780951       1 upstream.go:813] message: 9824ead6-0351-4c00-9303-a72f2684d3dd process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:56.842069       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+E0816 17:34:56.845550       1 upstream.go:1016] message: 170f0dcb-5f2c-41fe-ba67-2cc63bdfe1eb process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:56.867004       1 upstream.go:813] message: bab6a969-f862-484e-892d-d3c2730edcb9 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:56.870066       1 upstream.go:813] message: 6a4fc886-61ac-4b66-ba8b-a4ce8b198e72 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:56.901884       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+E0816 17:34:56.913139       1 upstream.go:1016] message: 29af2cc7-6ea8-4123-bbe4-49c1feab7839 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:56.938250       1 upstream.go:813] message: 72e08508-4af7-4ff7-b3a5-c1d34ede11b0 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:56.983483       1 upstream.go:1016] message: 42d87192-ad60-41c8-868e-fb5e1d0ae26f process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:57.008904       1 upstream.go:813] message: 821e79fc-cb40-4ce7-b342-2a58817ccf20 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:57.054139       1 upstream.go:1016] message: a6ee370d-6194-40c4-a8b5-756de25e0028 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:57.080634       1 upstream.go:813] message: 4cf1a34b-e6cc-4789-a830-090278908f86 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:34:57.126869       1 upstream.go:1016] message: 1295ee94-097b-4834-a924-d0251b6f9ca1 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:34:57.155828       1 upstream.go:813] message: 59ed032f-b560-4945-9ab3-d26127f6f93e process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:58.791046       1 upstream.go:813] message: 4201a4f1-8374-41a7-a2f6-00cf46a4943d process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:34:58.932623       1 upstream.go:813] message: 977bf197-576f-4760-8032-66e9259d7492 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:00.792528       1 upstream.go:813] message: 13a0bc20-1f69-4da8-819a-69beac403703 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:00.948562       1 upstream.go:813] message: 4e46b0e9-a63f-4ad4-a1c6-c64c27837304 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:03.928701       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:35:03.955006       1 upstream.go:813] message: 90a1407e-a439-4363-bb16-da6e838e0255 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:03.992352       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+E0816 17:35:05.815716       1 upstream.go:1159] message: a2671e6c-d09d-4aa6-840e-1948a99ad8d6 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:35:05.864617       1 upstream.go:1159] message: 541055bf-93c4-4f3c-912e-5c00fa97fc81 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:35:05.921416       1 upstream.go:1159] message: 674ec45f-056f-4909-8add-e7dbde7ca851 process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+W0816 17:35:07.250034       1 upstream.go:813] message: 9b8566dd-72da-41c8-8269-e39b62b11f9e process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:07.448551       1 upstream.go:813] message: 57af41ef-8f22-45eb-951d-fdc9db49d72b process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:07.557275       1 upstream.go:1016] message: aee79d28-503b-435c-aea9-01d9f7b8a183 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:07.603930       1 upstream.go:813] message: ada87c45-d12a-4c25-bcc2-27c3b772e8be process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:07.747950       1 upstream.go:1016] message: e4caad45-60dd-424d-8539-9876cd148d3f process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:07.775370       1 upstream.go:813] message: 7a09339c-9e4b-4a43-8878-2889b60b3d60 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:07.884307       1 upstream.go:1016] message: c4c6aca8-8b67-477a-96a4-414546f50c86 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:07.909947       1 upstream.go:813] message: 4abb8c5e-d301-4cec-a799-8ebe2b6b3280 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:08.030260       1 upstream.go:1016] message: 58b48a33-ad71-4351-9238-7dc29cfd26cc process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:08.055408       1 upstream.go:813] message: 74ca32bf-be3a-4e50-9720-d771698385b8 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:08.175581       1 upstream.go:1016] message: 4dabf9b7-5003-4913-aaa4-2cf1ea649ca5 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:09.970046       1 upstream.go:813] message: d6b69ec6-7721-41e9-bf9f-96be333bf0e5 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:10.202037       1 upstream.go:813] message: 34c624c2-b63b-4c6a-b085-c9dd56b47511 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:11.166102       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:35:11.361075       1 upstream.go:813] message: ef591f8d-70b8-4d72-b072-8e2b9d5edffc process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:11.492976       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:35:11.820688       1 upstream.go:813] message: aeac3356-b214-48c1-a9fe-70d31e5022fc process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:12.056073       1 upstream.go:813] message: 7790acc8-66a5-49fc-a292-f5652d0ca824 process failure, resource not found, namespace: default, name: kubeedgeworker
+I0816 17:35:16.375281       1 upstream.go:92] Dispatch message: bd342fcc-6058-4db2-864c-b77f7e0b864d
+I0816 17:35:16.375306       1 upstream.go:99] Message: bd342fcc-6058-4db2-864c-b77f7e0b864d, resource type is: membership/detail
+I0816 17:35:16.375317       1 upstream.go:92] Dispatch message: cd4a03dc-ea59-47a4-8b61-9fcc5ff3adef
+I0816 17:35:16.375322       1 upstream.go:99] Message: cd4a03dc-ea59-47a4-8b61-9fcc5ff3adef, resource type is: membership/detail
+W0816 17:35:16.438652       1 upstream.go:813] message: 348ee045-ebc6-45ce-bc12-6d2c54d47f25 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:16.755508       1 upstream.go:813] message: 5e8bde06-4717-42db-81ea-e13338c5e805 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:16.778271       1 upstream.go:1159] message: 18359b2e-258c-4220-8ec3-ce3e978a88fc process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+E0816 17:35:16.907517       1 upstream.go:1159] message: adada6f5-31c0-4017-bdb1-a0a49db61405 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:35:16.992421       1 upstream.go:1159] message: 02c68d34-2113-4a28-a741-49447aca6dce process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+W0816 17:35:17.423398       1 upstream.go:813] message: b61081e8-8030-4110-aa56-99bc26a4bcb5 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:18.253812       1 upstream.go:813] message: 9bb4dad3-a4ee-4db6-b707-fe73356fb011 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:18.298787       1 upstream.go:1016] message: 79287823-ea91-402c-8d70-1d050bd8aab6 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:18.335674       1 upstream.go:813] message: 35c18e6d-51bf-45b4-b81e-af3e7ae08701 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:18.376268       1 upstream.go:1016] message: 4500bde3-4198-449b-9121-824c0a23a00b process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:18.401193       1 upstream.go:813] message: 4d421bdd-8716-4094-9478-93ca57331a05 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:18.449541       1 upstream.go:1016] message: 9e855bb0-1270-4604-b7d6-e361897f72e1 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:18.477531       1 upstream.go:813] message: 16526946-86f7-448b-b2b3-05667b56aa94 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:18.515448       1 upstream.go:1016] message: d86ac4ad-de52-40f8-a081-5a9ae4fd47e4 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+E0816 17:35:18.532543       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:35:18.541022       1 upstream.go:813] message: 96580bab-a805-4744-b9f9-7939b62eeecd process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:18.557630       1 upstream.go:813] message: 5d6fef82-7ae8-4c4b-ad19-59624e6c99da process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:18.579612       1 upstream.go:1016] message: 4408159f-5925-4899-a55b-6d4ec5248593 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+E0816 17:35:18.602294       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:35:22.886461       1 upstream.go:813] message: f5273a09-9b50-499c-b379-1af0b66ad9da process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:23.239406       1 upstream.go:813] message: 2e106859-3587-4abc-acbb-a0178426be81 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:25.750630       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:35:25.791706       1 upstream.go:813] message: 6f44a0c9-65e9-4e1d-b0e9-580eaa178d77 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:25.922752       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+E0816 17:35:25.995459       1 upstream.go:1159] message: ac72de86-e35e-4a46-8447-11453c73eef2 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:35:26.074059       1 upstream.go:1159] message: fba0f986-fd88-47af-911d-8a3d9883f4e5 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:35:26.259084       1 upstream.go:1159] message: 3bb05681-16ce-4cb8-bdce-11c7aa0805a7 process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+W0816 17:35:27.643651       1 upstream.go:813] message: 6a735ff4-dae5-4745-806e-015ddde33a65 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:28.936183       1 upstream.go:813] message: d422445a-7f54-42f4-82ad-f804e03f2a2e process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:29.365444       1 upstream.go:1016] message: e2aed97c-6687-434e-be29-009ee82fda1e process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:29.474916       1 upstream.go:813] message: 8d9448b1-1675-4a5b-9e7b-264c360f1581 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:29.604828       1 upstream.go:1016] message: 541a883e-4e19-4cf6-8a29-5014082caee9 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:29.630097       1 upstream.go:813] message: 89e63d5a-74c2-4bad-86ae-ff92554e9217 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:29.709231       1 upstream.go:1016] message: b65297b3-aab1-4673-9151-7d6d04bf22a4 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:29.735502       1 upstream.go:813] message: 0c34717c-4937-4242-8f52-1f0df7f09251 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:29.860374       1 upstream.go:813] message: f2ac9042-541b-4afc-8ff7-efe7f2e974dd process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:29.866132       1 upstream.go:1016] message: bdf8b5e0-ad03-4d6e-9f78-3f506bcf0fa7 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:29.935800       1 upstream.go:813] message: 6990bf4a-967d-44f5-9a4d-29de7fb499db process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:30.132352       1 upstream.go:1016] message: e8d18926-6bcd-4956-97d6-7803c07d8b35 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:30.290016       1 upstream.go:813] message: a978b0aa-5376-4cf1-beaa-90b13ee7eae9 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:32.949182       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:35:32.975073       1 upstream.go:813] message: e5397e04-61ca-4233-bffc-0f589b9cce0b process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:33.012141       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:35:34.791193       1 upstream.go:813] message: 2e7e2223-2b91-4dfc-86f5-f60eb7b536e6 process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:34.962320       1 upstream.go:813] message: 405faae9-bd4a-43da-b4cc-dd644cc57a8b process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:35.884302       1 upstream.go:1159] message: 7df8f647-dc80-4f02-971b-0ea537c0a4f4 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+E0816 17:35:35.995548       1 upstream.go:1159] message: f8e88aea-ddf7-457d-ad88-d3f62994043a process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:35:36.107851       1 upstream.go:1159] message: cb9d7299-5899-443e-8c3f-6c880329dc97 process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+W0816 17:35:38.410256       1 upstream.go:813] message: 39bfabe7-0389-4881-903e-8f70ba7eba3c process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:40.037861       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:35:40.122606       1 upstream.go:813] message: 157bbad1-e11b-4dd7-a7a6-045740ec6a2d process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:40.229269       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+W0816 17:35:40.365957       1 upstream.go:813] message: e71bbfd2-847a-4213-b5db-e947b576d2d2 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:40.737739       1 upstream.go:1016] message: c5067527-d01f-45c8-9b77-dc6c3b58fe53 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:40.775536       1 upstream.go:813] message: 806cbb9e-7529-4547-8cc1-6ec6d5871bad process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:40.843270       1 upstream.go:1016] message: e479238b-42b2-44d9-9168-e88413702f81 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:40.869452       1 upstream.go:813] message: 785af9a5-7a95-4e13-8942-b94e99bb73a1 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:40.978786       1 upstream.go:1016] message: 242f8d7f-78c6-407a-912a-d613582da8f0 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:41.004769       1 upstream.go:813] message: ebec6108-1b87-42d2-9e9b-41bb52aa8c9b process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:41.098581       1 upstream.go:1016] message: 6a9cb952-7c3a-41ec-aeec-cae6feae38cb process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:41.126423       1 upstream.go:813] message: 50e1ecd3-a30e-447f-84e4-474cf3a9dcf2 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:41.220475       1 upstream.go:1016] message: 8d206567-18ed-4c95-9cb5-7b7d158c8ad5 process failure, patch node failed with error: nodes "kubeedgeworker" not found, namespace: default, name: kubeedgeworker
+W0816 17:35:42.953426       1 upstream.go:813] message: a45bbb91-d31c-4d8b-9a9d-8ce6db08634b process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:43.341675       1 upstream.go:813] message: d80e006b-7625-4e38-9ec8-ead0fde16eb4 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:45.857440       1 upstream.go:1159] message: c7b2fdaf-1a49-4677-91c2-cdbbf90f0f50 process failure, patch pod failed with error: pods "kube-flannel-kbbj2" not found, namespace: kube-system, name: kube-flannel-kbbj2
+E0816 17:35:45.925289       1 upstream.go:1159] message: 8eadbed9-6360-4bdb-bbf6-f1d3787bbfd3 process failure, patch pod failed with error: pods "nginx-daemonset-xsdfq" not found, namespace: default, name: nginx-daemonset-xsdfq
+E0816 17:35:45.978995       1 upstream.go:1159] message: 2a9b96fe-9e12-4d58-b7e1-d1e046ac3300 process failure, patch pod failed with error: pods "kube-proxy-cgwmw" not found, namespace: kube-system, name: kube-proxy-cgwmw
+W0816 17:35:46.795418       1 upstream.go:813] message: a701708b-7a65-430e-9654-407c403c0cfb process failure, resource not found, namespace: default, name: kubeedgeworker
+W0816 17:35:46.941169       1 upstream.go:813] message: 362050bf-2455-4a14-b202-6eb184158975 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:47.323612       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+W0816 17:35:47.348684       1 upstream.go:813] message: 079b35e7-c4d1-4c97-855b-c2cd6d522ec5 process failure, resource not found, namespace: default, name: kubeedgeworker
+E0816 17:35:47.384487       1 upstream.go:1339] create lease kubeedgeworker failed, error: Lease.coordination.k8s.io "kubeedgeworker" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty

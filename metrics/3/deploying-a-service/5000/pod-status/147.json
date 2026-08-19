@@ -1,0 +1,15 @@
+{
+  "name": "nginx-daemonset-74dfn",
+  "phase": "running",
+  "node": "cloud01tal"
+}
+{
+  "name": "nginx-daemonset-9hmcs",
+  "phase": "running",
+  "node": "edge02tal"
+}
+{
+  "name": "nginx-daemonset-b7zvc",
+  "phase": "ErrImagePull",
+  "node": "kubeedgeworker"
+}

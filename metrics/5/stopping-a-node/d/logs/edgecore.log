@@ -1,0 +1,31 @@
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.293517    1616 core.go:63] Get os signal terminated
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.293555    1616 core.go:69] Cleanup module edged
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: W0814 17:57:47.293612    1616 process.go:335] Stop DeviceTwin ModulesHealth load loop
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.293638    1616 dtcontext.go:66] MemModule stop
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.293662    1616 dtcontext.go:66] TwinModule stop
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.293675    1616 dtcontext.go:66] DeviceModule stop
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.293684    1616 dtcontext.go:66] CommModule stop
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.293694    1616 dtcontext.go:66] DMIModule stop
+Aug 14 17:57:47 kubeedgeworker systemd[1]: Stopping edgecore.service...
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.313763    1616 core.go:69] Cleanup module websocket
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: E0814 17:57:47.314011    1616 edged.go:307] failed to parse the Resource: resource:  format incorrect, or Operation:  is not query/response
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: W0814 17:57:47.314037    1616 edged.go:294] Stop sync pod
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.315046    1616 edged.go:205] cleanupContainers: removed container f4b40539341a24885368d292a81bdc3e35b817ab23233c5d5be8b5a4f99afcb4
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.321400    1616 edged.go:205] cleanupContainers: removed container a14f718245af4f9ad6f324e3ab70623b6323a6fe0dc1d2f9956049a80fee9d41
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.327880    1616 edged.go:205] cleanupContainers: removed container ab65639103b3503f276b6d76bbdccc19bc2ab4afedec3a6727dce62062141862
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.334903    1616 core.go:69] Cleanup module eventbus
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: W0814 17:57:47.335090    1616 process.go:79] EdgeHub RouteToCloud stop
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.355486    1616 core.go:69] Cleanup module metamanager
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: W0814 17:57:47.355563    1616 eventbus.go:179] Action not found
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: W0814 17:57:47.355575    1616 eventbus.go:117] EventBus PubCloudMsg To Edge stop
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.375746    1616 core.go:69] Cleanup module servicebus
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: E0814 17:57:47.375782    1616 process.go:454] metamanager not supported operation:
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: W0814 17:57:47.376072    1616 process.go:462] MetaManager main loop stop
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.396643    1616 core.go:69] Cleanup module edgestream
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: W0814 17:57:47.396719    1616 servicebus.go:115] servicebus stop
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: I0814 17:57:47.416911    1616 core.go:69] Cleanup module twin
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: W0814 17:57:47.434586    1616 context_channel.go:299] Failed to get channel for module:metamanager
+Aug 14 17:57:47 kubeedgeworker edgecore-start[1616]: E0814 17:57:47.434659    1616 metaclient.go:132] send sync message default/node/kubeedgeworker failed, error:bad request module name(metamanager), retries: 1
+Aug 14 17:57:47 kubeedgeworker systemd[1]: edgecore.service: Deactivated successfully.
+Aug 14 17:57:47 kubeedgeworker systemd[1]: Stopped edgecore.service.
+Aug 14 17:57:47 kubeedgeworker systemd[1]: edgecore.service: Consumed 2.615s CPU time over 1min 37.757s wall clock time, 130.8M memory peak, 103.5M read from disk, 10.9M written to disk, 794.9K incoming IP traffic, 148.3K outgoing IP traffic.

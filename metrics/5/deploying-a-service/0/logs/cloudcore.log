@@ -1,0 +1,6 @@
+I0814 09:18:51.359550       1 upstream.go:92] Dispatch message: a71fcd92-d152-497a-ba32-d549b0320969
+I0814 09:18:51.359570       1 upstream.go:99] Message: a71fcd92-d152-497a-ba32-d549b0320969, resource type is: membership/detail
+I0814 09:20:51.360782       1 upstream.go:92] Dispatch message: a71fcd92-d152-497a-ba32-d549b0320969
+I0814 09:20:51.360806       1 upstream.go:99] Message: a71fcd92-d152-497a-ba32-d549b0320969, resource type is: membership/detail
+I0814 09:21:51.588016       1 upstream.go:92] Dispatch message: a71fcd92-d152-497a-ba32-d549b0320969
+I0814 09:21:51.588044       1 upstream.go:99] Message: a71fcd92-d152-497a-ba32-d549b0320969, resource type is: membership/detail

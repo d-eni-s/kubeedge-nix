@@ -1,0 +1,9 @@
+I0816 20:26:59.815039       1 upstream.go:92] Dispatch message: 8244b659-399f-468e-beaa-f719a2820685
+I0816 20:26:59.815082       1 upstream.go:99] Message: 8244b659-399f-468e-beaa-f719a2820685, resource type is: membership/detail
+E0816 20:27:13.200895       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: 72212e86-e930-4db6-92e7-e5e9fed590f9 ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/default/pod/nginx-daemonset-l8d62 Operation: update
+I0816 20:28:04.963742       1 upstream.go:92] Dispatch message: 8244b659-399f-468e-beaa-f719a2820685
+I0816 20:28:04.963770       1 upstream.go:99] Message: 8244b659-399f-468e-beaa-f719a2820685, resource type is: membership/detail
+I0816 20:28:59.817032       1 upstream.go:92] Dispatch message: 8244b659-399f-468e-beaa-f719a2820685
+I0816 20:28:59.817050       1 upstream.go:99] Message: 8244b659-399f-468e-beaa-f719a2820685, resource type is: membership/detail
+I0816 20:29:59.818067       1 upstream.go:92] Dispatch message: 8244b659-399f-468e-beaa-f719a2820685
+I0816 20:29:59.818087       1 upstream.go:99] Message: 8244b659-399f-468e-beaa-f719a2820685, resource type is: membership/detail

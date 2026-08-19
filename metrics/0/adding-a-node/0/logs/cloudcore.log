@@ -1,0 +1,21 @@
+W0817 00:21:14.355198       1 upstream.go:225] parse message: c33266bf-216c-40ac-a2fa-1bd90ac38618 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0817 00:21:14.355253       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+I0817 00:21:14.355323       1 node_session.go:137] Start session for edge node kubeedgeworker
+I0817 00:21:14.400631       1 upstream.go:92] Dispatch message: c117999e-5af7-43d4-8f25-746256dc5acb
+I0817 00:21:14.400658       1 upstream.go:99] Message: c117999e-5af7-43d4-8f25-746256dc5acb, resource type is: membership/detail
+W0817 00:21:14.409260       1 upstream.go:813] message: 927856e7-7515-4d43-b8d0-b53fd67f000f process failure, resource not found, namespace: default, name: kubeedgeworker
+W0817 00:21:14.443727       1 upstream.go:813] message: 24985871-5503-494e-8124-386dc4dcd8f0 process failure, resource not found, namespace: default, name: kubeedgeworker
+I0817 00:21:16.352877       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker, internalIP 10.0.0.32
+E0817 00:21:24.497947       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+I0817 00:23:14.255088       1 upstream.go:92] Dispatch message: c117999e-5af7-43d4-8f25-746256dc5acb
+I0817 00:23:14.255111       1 upstream.go:99] Message: c117999e-5af7-43d4-8f25-746256dc5acb, resource type is: membership/detail
+I0817 00:24:14.255873       1 upstream.go:92] Dispatch message: c117999e-5af7-43d4-8f25-746256dc5acb
+I0817 00:24:14.255910       1 upstream.go:99] Message: c117999e-5af7-43d4-8f25-746256dc5acb, resource type is: membership/detail
+I0817 00:25:14.255763       1 upstream.go:92] Dispatch message: c117999e-5af7-43d4-8f25-746256dc5acb
+I0817 00:25:14.255799       1 upstream.go:99] Message: c117999e-5af7-43d4-8f25-746256dc5acb, resource type is: membership/detail
+I0817 00:26:14.256191       1 upstream.go:92] Dispatch message: c117999e-5af7-43d4-8f25-746256dc5acb
+I0817 00:26:14.256215       1 upstream.go:99] Message: c117999e-5af7-43d4-8f25-746256dc5acb, resource type is: membership/detail
+I0817 00:27:14.258100       1 upstream.go:92] Dispatch message: c117999e-5af7-43d4-8f25-746256dc5acb
+I0817 00:27:14.258126       1 upstream.go:99] Message: c117999e-5af7-43d4-8f25-746256dc5acb, resource type is: membership/detail
+I0817 00:29:14.260173       1 upstream.go:92] Dispatch message: c117999e-5af7-43d4-8f25-746256dc5acb
+I0817 00:29:14.260196       1 upstream.go:99] Message: c117999e-5af7-43d4-8f25-746256dc5acb, resource type is: membership/detail

@@ -1,0 +1,20 @@
+{
+  "name": "nginx-daemonset-b4gp8",
+  "phase": "ContainerCreating",
+  "node": "kubeedgeworker"
+}
+{
+  "name": "nginx-daemonset-g4ndz",
+  "phase": "Completed",
+  "node": "kubeedgeworker"
+}
+{
+  "name": "nginx-daemonset-p7xst",
+  "phase": "running",
+  "node": "edge02tal"
+}
+{
+  "name": "nginx-daemonset-w7bzd",
+  "phase": "running",
+  "node": "cloud01tal"
+}

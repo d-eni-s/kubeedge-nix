@@ -1,0 +1,6 @@
+I0816 09:04:54.392001       1 upstream.go:92] Dispatch message: be035470-0514-40f8-b0d5-fcdf3eb0d65e
+I0816 09:04:54.392021       1 upstream.go:99] Message: be035470-0514-40f8-b0d5-fcdf3eb0d65e, resource type is: membership/detail
+I0816 09:05:54.393762       1 upstream.go:92] Dispatch message: be035470-0514-40f8-b0d5-fcdf3eb0d65e
+I0816 09:05:54.393792       1 upstream.go:99] Message: be035470-0514-40f8-b0d5-fcdf3eb0d65e, resource type is: membership/detail
+I0816 09:06:54.394729       1 upstream.go:92] Dispatch message: be035470-0514-40f8-b0d5-fcdf3eb0d65e
+I0816 09:06:54.394778       1 upstream.go:99] Message: be035470-0514-40f8-b0d5-fcdf3eb0d65e, resource type is: membership/detail

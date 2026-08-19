@@ -1,0 +1,31 @@
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.909445    1598 core.go:63] Get os signal terminated
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.909493    1598 core.go:69] Cleanup module edgestream
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: W0813 19:07:06.909537    1598 process.go:335] Stop DeviceTwin ModulesHealth load loop
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.909561    1598 dtcontext.go:66] MemModule stop
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.909583    1598 dtcontext.go:66] TwinModule stop
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.909590    1598 dtcontext.go:66] DeviceModule stop
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.909598    1598 dtcontext.go:66] CommModule stop
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.909607    1598 dtcontext.go:66] DMIModule stop
+Aug 13 19:07:06 kubeedgeworker systemd[1]: Stopping edgecore.service...
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.929786    1598 core.go:69] Cleanup module twin
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.950109    1598 core.go:69] Cleanup module edged
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.950359    1598 process.go:305] DeviceTwin receive msg
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: W0813 19:07:06.950378    1598 process.go:308] distributeMsg failed: not found action
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: W0813 19:07:06.950391    1598 process.go:300] Stop DeviceTwin ModulesContext Receive loop
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.970536    1598 core.go:69] Cleanup module websocket
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: E0813 19:07:06.970692    1598 edged.go:307] failed to parse the Resource: resource:  format incorrect, or Operation:  is not query/response
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: W0813 19:07:06.970933    1598 edged.go:294] Stop sync pod
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.971982    1598 edged.go:205] cleanupContainers: removed container ac682fccc36133ea1a4481e8b135634047413cac53c50c85bbe0e63d2227bca5
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.981920    1598 edged.go:205] cleanupContainers: removed container b3e04f6ec70267d6d64308e8569349c5b88bf1b48d28d7c52b294f4877a4d620
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.990663    1598 edged.go:205] cleanupContainers: removed container c51b2cef24da43c401855e83edd2d5b80982c1e17d1703b0de2661d6b7eb5d18
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: I0813 19:07:06.991416    1598 core.go:69] Cleanup module eventbus
+Aug 13 19:07:06 kubeedgeworker edgecore-start[1598]: W0813 19:07:06.992861    1598 process.go:79] EdgeHub RouteToCloud stop
+Aug 13 19:07:07 kubeedgeworker edgecore-start[1598]: I0813 19:07:07.013714    1598 core.go:69] Cleanup module metamanager
+Aug 13 19:07:07 kubeedgeworker edgecore-start[1598]: W0813 19:07:07.013969    1598 eventbus.go:179] Action not found
+Aug 13 19:07:07 kubeedgeworker edgecore-start[1598]: W0813 19:07:07.014070    1598 eventbus.go:117] EventBus PubCloudMsg To Edge stop
+Aug 13 19:07:07 kubeedgeworker edgecore-start[1598]: I0813 19:07:07.034293    1598 core.go:69] Cleanup module servicebus
+Aug 13 19:07:07 kubeedgeworker edgecore-start[1598]: E0813 19:07:07.034563    1598 process.go:454] metamanager not supported operation:
+Aug 13 19:07:07 kubeedgeworker edgecore-start[1598]: W0813 19:07:07.034717    1598 process.go:462] MetaManager main loop stop
+Aug 13 19:07:07 kubeedgeworker systemd[1]: edgecore.service: Deactivated successfully.
+Aug 13 19:07:07 kubeedgeworker systemd[1]: Stopped edgecore.service.
+Aug 13 19:07:07 kubeedgeworker systemd[1]: edgecore.service: Consumed 2.531s CPU time over 1min 40.112s wall clock time, 131.9M memory peak, 102.9M read from disk, 12.3M written to disk, 919K incoming IP traffic, 162.3K outgoing IP traffic.

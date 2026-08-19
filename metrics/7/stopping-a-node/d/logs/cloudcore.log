@@ -1,0 +1,8 @@
+E0815 14:46:08.690739       1 session.go:68] get Tunnel session [kubeedgeworker] reader error websocket: close 1006 (abnormal closure): unexpected EOF
+E0815 14:46:08.695883       1 ws.go:108] failed to read message, error: websocket: close 1006 (abnormal closure): unexpected EOF
+E0815 14:46:08.696123       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+I0815 14:46:08.696210       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+E0815 14:46:08.696328       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+E0815 14:46:08.696368       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown
+W0815 14:46:08.696405       1 upstream.go:225] parse message: 5620aa2a-1ca2-4211-b423-d6a90e6759e4 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+W0815 14:46:44.123483       1 message_dispatcher.go:508] message pool for edge node kubeedgeworker not found and created now

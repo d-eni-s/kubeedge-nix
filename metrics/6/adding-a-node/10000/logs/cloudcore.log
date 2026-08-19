@@ -1,0 +1,11 @@
+I0815 03:07:49.006086       1 log.go:245] http: TLS handshake error from 10.0.0.32:50644: EOF
+I0815 03:08:26.689513       1 log.go:245] http: TLS handshake error from 10.0.0.32:44918: EOF
+I0815 03:09:04.155183       1 log.go:245] http: TLS handshake error from 10.0.0.32:55100: EOF
+I0815 03:10:18.363338       1 log.go:245] http: TLS handshake error from 10.0.0.32:52122: EOF
+I0815 03:10:43.033863       1 log.go:245] http: TLS handshake error from 10.0.0.32:45054: EOF
+I0815 03:10:55.668151       1 log.go:245] http: TLS handshake error from 10.0.0.32:39922: EOF
+I0815 03:12:08.922643       1 log.go:245] http: TLS handshake error from 10.0.0.32:57000: EOF
+I0815 03:12:33.633193       1 log.go:245] http: TLS handshake error from 10.0.0.32:57792: EOF
+I0815 03:12:59.339598       1 log.go:245] http: TLS handshake error from 10.0.0.32:35906: read tcp 10.0.0.20:10002->10.0.0.32:35906: read: connection reset by peer
+I0815 03:13:24.614990       1 log.go:245] http: TLS handshake error from 10.0.0.32:41832: EOF
+I0815 03:14:01.755068       1 log.go:245] http: TLS handshake error from 10.0.0.32:46410: EOF

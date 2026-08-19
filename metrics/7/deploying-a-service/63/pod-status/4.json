@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-cm9vd",
+  "phase": "ContainerCreating",
+  "node": "edge02tal"
+}

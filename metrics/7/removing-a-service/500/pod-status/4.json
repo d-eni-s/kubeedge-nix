@@ -1,0 +1,10 @@
+{
+  "name": "nginx-daemonset-kc8sl",
+  "phase": "running",
+  "node": "kubeedgeworker"
+}
+{
+  "name": "nginx-daemonset-xgpcv",
+  "phase": "Completed",
+  "node": "edge02tal"
+}

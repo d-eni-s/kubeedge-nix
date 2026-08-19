@@ -1,0 +1,8 @@
+Aug 14 17:42:31 kubeedgeworker systemd[1]: Starting keadm.service...
+Aug 14 17:42:31 kubeedgeworker keadm-start[1761]: I0814 17:42:31.204413    1761 join.go:73] 1. Check KubeEdge edgecore process status
+Aug 14 17:42:31 kubeedgeworker keadm-start[1761]: I0814 17:42:31.221199    1761 join.go:82] 2. Check if the management directory is clean
+Aug 14 17:42:31 kubeedgeworker keadm-start[1761]: I0814 17:42:31.221506    1761 join.go:97] 3. Check if the node name is valid
+Aug 14 17:43:16 kubeedgeworker keadm-start[1761]: Error: error making request: Get "https://10.0.0.20:10002/node/kubeedgeworker": read tcp 10.0.0.32:56870->10.0.0.20:10002: read: connection reset by peer
+Aug 14 17:43:16 kubeedgeworker systemd[1]: keadm.service: Deactivated successfully.
+Aug 14 17:43:16 kubeedgeworker systemd[1]: Finished keadm.service.
+Aug 14 17:43:16 kubeedgeworker systemd[1]: keadm.service: Consumed 124ms CPU time over 45.162s wall clock time, 19.8M memory peak, 1.4M read from disk, 760B incoming IP traffic, 1.3K outgoing IP traffic.

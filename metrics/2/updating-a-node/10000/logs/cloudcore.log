@@ -1,0 +1,11 @@
+E0813 08:33:16.285715       1 node_session.go:174] timeout to receive keepalive for node kubeedgeworker
+I0813 08:33:16.285848       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+E0813 08:33:16.285940       1 ws.go:108] failed to read message, error: read tcp 10.0.0.20:10000->10.0.0.32:34432: use of closed network connection
+E0813 08:33:16.285964       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+E0813 08:33:16.285971       1 message_handler.go:204] session not found for node kubeedgeworker
+E0813 08:33:16.285992       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown
+W0813 08:33:16.285935       1 upstream.go:225] parse message: 244fdf3f-2b7e-41f7-a520-9c8a4b35a0a2 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+E0813 08:33:16.286027       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+E0813 08:33:28.242417       1 session.go:68] get Tunnel session [kubeedgeworker] reader error read tcp 10.0.0.20:10004->10.0.0.32:42216: read: connection reset by peer
+W0813 08:33:49.691722       1 message_dispatcher.go:508] message pool for edge node kubeedgeworker not found and created now
+I0813 08:35:26.431368       1 log.go:245] http: TLS handshake error from 10.0.0.32:45624: EOF

@@ -1,0 +1,8 @@
+I0815 11:24:09.990106       1 upstream.go:92] Dispatch message: 756ba9de-6fee-4e9c-8a79-899d9e6cd7ee
+I0815 11:24:09.990130       1 upstream.go:99] Message: 756ba9de-6fee-4e9c-8a79-899d9e6cd7ee, resource type is: membership/detail
+I0815 11:25:09.991740       1 upstream.go:92] Dispatch message: 756ba9de-6fee-4e9c-8a79-899d9e6cd7ee
+I0815 11:25:09.991769       1 upstream.go:99] Message: 756ba9de-6fee-4e9c-8a79-899d9e6cd7ee, resource type is: membership/detail
+I0815 11:26:09.991884       1 upstream.go:92] Dispatch message: 756ba9de-6fee-4e9c-8a79-899d9e6cd7ee
+I0815 11:26:09.991928       1 upstream.go:99] Message: 756ba9de-6fee-4e9c-8a79-899d9e6cd7ee, resource type is: membership/detail
+I0815 11:27:10.071624       1 upstream.go:92] Dispatch message: 756ba9de-6fee-4e9c-8a79-899d9e6cd7ee
+I0815 11:27:10.071647       1 upstream.go:99] Message: 756ba9de-6fee-4e9c-8a79-899d9e6cd7ee, resource type is: membership/detail

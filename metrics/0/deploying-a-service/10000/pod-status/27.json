@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-b4pgn",
+  "phase": "ErrImagePull",
+  "node": "edge02tal"
+}

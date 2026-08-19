@@ -1,0 +1,15 @@
+{
+  "name": "nginx-daemonset-jknsl",
+  "phase": "running",
+  "node": "cloud01tal"
+}
+{
+  "name": "nginx-daemonset-rvpdl",
+  "phase": "ContainerCreating",
+  "node": "edge02tal"
+}
+{
+  "name": "nginx-daemonset-sck5f",
+  "phase": "running",
+  "node": "kubeedgeworker"
+}

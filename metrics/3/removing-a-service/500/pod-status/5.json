@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-sfpmm",
+  "phase": "running",
+  "node": "kubeedgeworker"
+}

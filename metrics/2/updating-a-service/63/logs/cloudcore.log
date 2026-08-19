@@ -1,0 +1,6 @@
+I0813 00:56:03.874311       1 upstream.go:92] Dispatch message: 9cfd9078-e3ea-4023-8546-20693a7281e0
+I0813 00:56:03.874338       1 upstream.go:99] Message: 9cfd9078-e3ea-4023-8546-20693a7281e0, resource type is: membership/detail
+I0813 00:57:03.876463       1 upstream.go:92] Dispatch message: 9cfd9078-e3ea-4023-8546-20693a7281e0
+I0813 00:57:03.876486       1 upstream.go:99] Message: 9cfd9078-e3ea-4023-8546-20693a7281e0, resource type is: membership/detail
+I0813 00:59:03.897836       1 upstream.go:92] Dispatch message: 9cfd9078-e3ea-4023-8546-20693a7281e0
+I0813 00:59:03.897857       1 upstream.go:99] Message: 9cfd9078-e3ea-4023-8546-20693a7281e0, resource type is: membership/detail

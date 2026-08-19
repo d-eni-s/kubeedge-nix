@@ -1,0 +1,31 @@
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.095102    1603 core.go:63] Get os signal terminated
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.095158    1603 core.go:69] Cleanup module edgestream
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: W0816 16:50:58.095198    1603 process.go:335] Stop DeviceTwin ModulesHealth load loop
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.095240    1603 dtcontext.go:66] TwinModule stop
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.095254    1603 dtcontext.go:66] DeviceModule stop
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.095262    1603 dtcontext.go:66] CommModule stop
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.095270    1603 dtcontext.go:66] DMIModule stop
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.095281    1603 dtcontext.go:66] MemModule stop
+Aug 16 16:50:58 kubeedgeworker systemd[1]: Stopping edgecore.service...
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.115737    1603 core.go:69] Cleanup module twin
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.136480    1603 core.go:69] Cleanup module edged
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.136749    1603 process.go:305] DeviceTwin receive msg
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: W0816 16:50:58.136768    1603 process.go:308] distributeMsg failed: not found action
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: W0816 16:50:58.136795    1603 process.go:300] Stop DeviceTwin ModulesContext Receive loop
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.157073    1603 core.go:69] Cleanup module websocket
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: E0816 16:50:58.157137    1603 edged.go:307] failed to parse the Resource: resource:  format incorrect, or Operation:  is not query/response
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: W0816 16:50:58.157171    1603 edged.go:294] Stop sync pod
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.158092    1603 edged.go:205] cleanupContainers: removed container 98a66964900f05c1392417b91bd958f5c821c6039e050d5c438e39f05a6cd232
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.169639    1603 edged.go:205] cleanupContainers: removed container 9d40f552f744e424ff32ff9c0ed9042b27cd1525b47f3cfa1ad045dd00f07b8d
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.177216    1603 core.go:69] Cleanup module eventbus
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: W0816 16:50:58.177434    1603 process.go:79] EdgeHub RouteToCloud stop
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.186146    1603 edged.go:205] cleanupContainers: removed container 3cf223ff0a8552a0ee2777ff8f3331c28688e37b82dba3c75e3b814c11bb2296
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.198262    1603 core.go:69] Cleanup module metamanager
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: W0816 16:50:58.198497    1603 eventbus.go:179] Action not found
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: W0816 16:50:58.198516    1603 eventbus.go:117] EventBus PubCloudMsg To Edge stop
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: I0816 16:50:58.218991    1603 core.go:69] Cleanup module servicebus
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: E0816 16:50:58.219231    1603 process.go:454] metamanager not supported operation:
+Aug 16 16:50:58 kubeedgeworker edgecore-start[1603]: W0816 16:50:58.219280    1603 process.go:462] MetaManager main loop stop
+Aug 16 16:50:58 kubeedgeworker systemd[1]: edgecore.service: Deactivated successfully.
+Aug 16 16:50:58 kubeedgeworker systemd[1]: Stopped edgecore.service.
+Aug 16 16:50:58 kubeedgeworker systemd[1]: edgecore.service: Consumed 3.035s CPU time over 1min 58.325s wall clock time, 132.4M memory peak, 102.9M read from disk, 12.4M written to disk, 925.5K incoming IP traffic, 163.3K outgoing IP traffic.

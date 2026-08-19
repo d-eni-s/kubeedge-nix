@@ -1,0 +1,10 @@
+{
+  "name": "nginx-daemonset-nvdvc",
+  "phase": "running",
+  "node": "cloud01tal"
+}
+{
+  "name": "nginx-daemonset-splsj",
+  "phase": "running",
+  "node": "edge02tal"
+}

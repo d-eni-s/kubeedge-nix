@@ -1,0 +1,15 @@
+{
+  "name": "nginx-daemonset-db85b",
+  "phase": "ErrImagePull",
+  "node": "kubeedgeworker"
+}
+{
+  "name": "nginx-daemonset-jxxmd",
+  "phase": "running",
+  "node": "cloud01tal"
+}
+{
+  "name": "nginx-daemonset-lkmkq",
+  "phase": "running",
+  "node": "edge02tal"
+}

@@ -1,0 +1,32 @@
+Aug 17 05:34:14 kubeedgeworker systemd[1]: Stopping edgecore.service...
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.644031    1577 core.go:63] Get os signal terminated
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.644065    1577 core.go:69] Cleanup module twin
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: W0817 05:34:14.644103    1577 process.go:335] Stop DeviceTwin ModulesHealth load loop
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.644146    1577 dtcontext.go:66] DMIModule stop
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.644171    1577 dtcontext.go:66] MemModule stop
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.644183    1577 dtcontext.go:66] TwinModule stop
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.644195    1577 dtcontext.go:66] DeviceModule stop
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.644204    1577 dtcontext.go:66] CommModule stop
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.665026    1577 core.go:69] Cleanup module edged
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.665269    1577 process.go:305] DeviceTwin receive msg
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: W0817 05:34:14.665287    1577 process.go:308] distributeMsg failed: not found action
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: W0817 05:34:14.665300    1577 process.go:300] Stop DeviceTwin ModulesContext Receive loop
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.685838    1577 core.go:69] Cleanup module websocket
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: E0817 05:34:14.686130    1577 edged.go:307] failed to parse the Resource: resource:  format incorrect, or Operation:  is not query/response
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: W0817 05:34:14.686185    1577 edged.go:294] Stop sync pod
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.687145    1577 edged.go:205] cleanupContainers: removed container c77419a38bfae4c2d79aa9d6982149e922518805dbdbf938cc8485183b211a8c
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.696724    1577 edged.go:205] cleanupContainers: removed container 368fc39ac583d7ae0ca4bb40a0cc3ce3940c2709e536fbd673ce6e8b8612f60e
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.704422    1577 edged.go:205] cleanupContainers: removed container 5d9be59d4e523b65fc2f9265fed8495c95bb3a45db548f0cdcad803f767a6219
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.706338    1577 core.go:69] Cleanup module eventbus
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: W0817 05:34:14.706783    1577 process.go:79] EdgeHub RouteToCloud stop
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.726569    1577 core.go:69] Cleanup module metamanager
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: W0817 05:34:14.726831    1577 eventbus.go:179] Action not found
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: W0817 05:34:14.726922    1577 eventbus.go:117] EventBus PubCloudMsg To Edge stop
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.747226    1577 core.go:69] Cleanup module servicebus
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: E0817 05:34:14.747473    1577 process.go:454] metamanager not supported operation:
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: W0817 05:34:14.747620    1577 process.go:462] MetaManager main loop stop
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: I0817 05:34:14.768525    1577 core.go:69] Cleanup module edgestream
+Aug 17 05:34:14 kubeedgeworker edgecore-start[1577]: W0817 05:34:14.768825    1577 servicebus.go:115] servicebus stop
+Aug 17 05:34:14 kubeedgeworker systemd[1]: edgecore.service: Deactivated successfully.
+Aug 17 05:34:14 kubeedgeworker systemd[1]: Stopped edgecore.service.
+Aug 17 05:34:14 kubeedgeworker systemd[1]: edgecore.service: Consumed 2.845s CPU time over 1min 58.719s wall clock time, 130M memory peak, 103.2M read from disk, 14.2M written to disk, 1019.8K incoming IP traffic, 180.6K outgoing IP traffic.

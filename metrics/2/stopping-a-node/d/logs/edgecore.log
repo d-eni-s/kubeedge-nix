@@ -1,0 +1,33 @@
+Aug 13 07:40:44 kubeedgeworker edgecore-start[1601]: I0813 07:40:44.336353    1601 scope.go:117] "RemoveContainer" containerID="eefd1bd7714c106e2f7e38f08c4eadc151dd126249c4931d7e354de98c17bafe"
+Aug 13 07:40:44 kubeedgeworker edgecore-start[1601]: I0813 07:40:44.372143    1601 scope.go:117] "RemoveContainer" containerID="ede4d557d878494298f4433e0e3f72e1461a4f526154520b58d6fdfd331bd193"
+Aug 13 07:40:44 kubeedgeworker edgecore-start[1601]: E0813 07:40:44.372390    1601 pod_workers.go:1301] "Error syncing pod, skipping" err="failed to \"StartContainer\" for \"kube-proxy\" with CrashLoopBackOff: \"back-off 1m20s restarting failed container=kube-proxy pod=kube-proxy-s86xt_kube-system(e1ec168d-6c96-4e95-b8e4-79ddf22cb29f)\"" pod="kube-system/kube-proxy-s86xt" podUID="e1ec168d-6c96-4e95-b8e4-79ddf22cb29f"
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.668928    1601 core.go:63] Get os signal terminated
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.668971    1601 core.go:69] Cleanup module servicebus
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: W0813 07:40:45.669021    1601 process.go:335] Stop DeviceTwin ModulesHealth load loop
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.669077    1601 dtcontext.go:66] DeviceModule stop
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.669087    1601 dtcontext.go:66] CommModule stop
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.669096    1601 dtcontext.go:66] DMIModule stop
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.669108    1601 dtcontext.go:66] MemModule stop
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.669119    1601 dtcontext.go:66] TwinModule stop
+Aug 13 07:40:45 kubeedgeworker systemd[1]: Stopping edgecore.service...
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.689949    1601 core.go:69] Cleanup module edgestream
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: W0813 07:40:45.690265    1601 servicebus.go:115] servicebus stop
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.710439    1601 core.go:69] Cleanup module twin
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.730928    1601 core.go:69] Cleanup module edged
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.730989    1601 process.go:305] DeviceTwin receive msg
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: W0813 07:40:45.731001    1601 process.go:308] distributeMsg failed: not found action
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: W0813 07:40:45.731014    1601 process.go:300] Stop DeviceTwin ModulesContext Receive loop
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.751185    1601 core.go:69] Cleanup module websocket
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: E0813 07:40:45.751423    1601 edged.go:307] failed to parse the Resource: resource:  format incorrect, or Operation:  is not query/response
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: W0813 07:40:45.751484    1601 edged.go:294] Stop sync pod
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.752316    1601 edged.go:205] cleanupContainers: removed container 3b75bf4bb9708e819ed625d09610ecfdd648226a4b3bbe2437e4c7cc19081b4e
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.761202    1601 edged.go:205] cleanupContainers: removed container ede4d557d878494298f4433e0e3f72e1461a4f526154520b58d6fdfd331bd193
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.769605    1601 edged.go:205] cleanupContainers: removed container 0bf70bbdf96d1c60aba7e4026267a7bd34843b6f3d18565246b377966534a82c
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.771728    1601 core.go:69] Cleanup module eventbus
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: W0813 07:40:45.772030    1601 process.go:79] EdgeHub RouteToCloud stop
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: I0813 07:40:45.792488    1601 core.go:69] Cleanup module metamanager
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: W0813 07:40:45.792554    1601 eventbus.go:179] Action not found
+Aug 13 07:40:45 kubeedgeworker edgecore-start[1601]: W0813 07:40:45.792566    1601 eventbus.go:117] EventBus PubCloudMsg To Edge stop
+Aug 13 07:40:45 kubeedgeworker systemd[1]: edgecore.service: Deactivated successfully.
+Aug 13 07:40:45 kubeedgeworker systemd[1]: Stopped edgecore.service.
+Aug 13 07:40:45 kubeedgeworker systemd[1]: edgecore.service: Consumed 2.955s CPU time over 1min 48.442s wall clock time, 131M memory peak, 105.5M read from disk, 11.8M written to disk, 872.6K incoming IP traffic, 161.3K outgoing IP traffic.

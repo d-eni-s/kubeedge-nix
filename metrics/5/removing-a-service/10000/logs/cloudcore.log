@@ -1,0 +1,9 @@
+E0814 13:36:20.031417       1 node_session.go:174] timeout to receive keepalive for node kubeedgeworker
+I0814 13:36:20.031517       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+E0814 13:36:20.031525       1 ws.go:108] failed to read message, error: read tcp 10.0.0.20:10000->10.0.0.32:43772: use of closed network connection
+E0814 13:36:20.031545       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+E0814 13:36:20.031551       1 message_handler.go:204] session not found for node kubeedgeworker
+E0814 13:36:20.031564       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown
+W0814 13:36:20.031592       1 upstream.go:225] parse message: 4ee6b2d1-f743-40f6-88a0-94200a4db1df resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+W0814 13:36:22.418940       1 message_dispatcher.go:508] message pool for edge node kubeedgeworker not found and created now
+E0814 13:36:24.096738       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: 5df3d8e6-f711-4c5f-ab19-a17ab1e68716 ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/default/pod/nginx-daemonset-rs8hh Operation: update

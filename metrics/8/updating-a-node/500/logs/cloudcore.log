@@ -1,0 +1,30 @@
+W0816 04:45:59.793377       1 upstream.go:225] parse message:  resource type with error, message resource: node/kubeedgeworker/, err: resource type not found
+E0816 04:45:59.906991       1 session.go:68] get Tunnel session [kubeedgeworker] reader error websocket: close 1006 (abnormal closure): unexpected EOF
+E0816 04:45:59.920381       1 ws.go:108] failed to read message, error: websocket: close 1006 (abnormal closure): unexpected EOF
+E0816 04:45:59.920524       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+I0816 04:45:59.920582       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0816 04:45:59.920634       1 upstream.go:225] parse message: 642ddd26-f981-4353-a2e8-0f9095a26376 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+E0816 04:45:59.920650       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+E0816 04:45:59.920662       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown
+W0816 04:46:10.546838       1 upstream.go:225] parse message: d321b8ac-6e7e-482c-9ee7-8a7bab2f8ccc resource type with error, message resource: node/kubeedgeworker2, err: resource type not found
+I0816 04:46:10.546873       1 message_handler.go:143] edge node kubeedgeworker2 for project e632aba927ea4ac2b575ec1603d56f10 connected
+I0816 04:46:10.546957       1 node_session.go:137] Start session for edge node kubeedgeworker2
+I0816 04:46:11.549260       1 upstream.go:92] Dispatch message: 05abda36-8723-442c-8cb7-eee851e9ac68
+I0816 04:46:11.549287       1 upstream.go:99] Message: 05abda36-8723-442c-8cb7-eee851e9ac68, resource type is: membership/detail
+W0816 04:46:11.649268       1 upstream.go:813] message: cf5ced15-1f9c-4ae7-87e8-f061f8e8df13 process failure, resource not found, namespace: default, name: kubeedgeworker2
+I0816 04:46:12.559364       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker2, internalIP 10.0.0.32
+E0816 04:46:12.562457       1 message_handler.go:165] All attempts fail:
+#1: failed to get node:kubeedgeworker2,err:nodes "kubeedgeworker2" not found
+#2: failed to get node:kubeedgeworker2,err:nodes "kubeedgeworker2" not found
+#3: failed to get node:kubeedgeworker2,err:nodes "kubeedgeworker2" not found
+E0816 04:46:12.562490       1 tunnelserver.go:224] Failed while getting a Node to retry updating node KubeletEndpoint Port, node: kubeedgeworker2, error: nodes "kubeedgeworker2" not found
+E0816 04:46:12.669133       1 upstream.go:1396] Query lease kubeedgeworker2 failed, error: lease.coordination.k8s.io "kubeedgeworker2" not found
+W0816 04:46:12.777320       1 upstream.go:813] message: 81407cb0-60d9-4e5a-91c1-65888ddc2ba5 process failure, resource not found, namespace: default, name: kubeedgeworker2
+W0816 04:46:13.684284       1 upstream.go:813] message: 4af736cc-a06f-4f15-8502-e8a3073e68c0 process failure, resource not found, namespace: default, name: kubeedgeworker2
+E0816 04:46:14.705914       1 upstream.go:1339] create lease kubeedgeworker2 failed, error: Lease.coordination.k8s.io "kubeedgeworker2" is invalid: metadata.ownerReferences.uid: Invalid value: "": uid must not be empty
+E0816 04:46:15.919628       1 upstream.go:1396] Query lease kubeedgeworker2 failed, error: lease.coordination.k8s.io "kubeedgeworker2" not found
+W0816 04:46:40.138524       1 message_dispatcher.go:508] message pool for edge node kubeedgeworker not found and created now
+I0816 04:48:02.516651       1 upstream.go:92] Dispatch message: 05abda36-8723-442c-8cb7-eee851e9ac68
+I0816 04:48:02.516698       1 upstream.go:99] Message: 05abda36-8723-442c-8cb7-eee851e9ac68, resource type is: membership/detail
+I0816 04:49:02.684887       1 upstream.go:92] Dispatch message: 05abda36-8723-442c-8cb7-eee851e9ac68
+I0816 04:49:02.684917       1 upstream.go:99] Message: 05abda36-8723-442c-8cb7-eee851e9ac68, resource type is: membership/detail

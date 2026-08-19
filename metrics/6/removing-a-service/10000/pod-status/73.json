@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-hvpfp",
+  "phase": "running",
+  "node": "kubeedgeworker"
+}

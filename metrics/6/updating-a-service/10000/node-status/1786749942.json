@@ -1,0 +1,17 @@
+[
+  {
+    "node": "cloud01tal",
+    "readyLastTransitionTime": "2026-07-03T13:49:11Z",
+    "ready": "True"
+  },
+  {
+    "node": "edge02tal",
+    "readyLastTransitionTime": "2026-08-07T14:52:23Z",
+    "ready": "True"
+  },
+  {
+    "node": "kubeedgeworker",
+    "readyLastTransitionTime": "2026-08-14T23:26:23Z",
+    "ready": "Unknown"
+  }
+]

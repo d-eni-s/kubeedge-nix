@@ -1,0 +1,7 @@
+I0815 12:11:45.554161       1 upstream.go:92] Dispatch message: 4a1b9138-98cf-4738-ae75-3bb1531062cb
+I0815 12:11:45.554187       1 upstream.go:99] Message: 4a1b9138-98cf-4738-ae75-3bb1531062cb, resource type is: membership/detail
+E0815 12:12:56.104063       1 node_session.go:195] syncAckMessage err: message 12a50389-decd-4b2e-9c18-98308e97078f not found
+I0815 12:13:45.554622       1 upstream.go:92] Dispatch message: 4a1b9138-98cf-4738-ae75-3bb1531062cb
+I0815 12:13:45.554646       1 upstream.go:99] Message: 4a1b9138-98cf-4738-ae75-3bb1531062cb, resource type is: membership/detail
+I0815 12:14:45.972320       1 upstream.go:92] Dispatch message: 4a1b9138-98cf-4738-ae75-3bb1531062cb
+I0815 12:14:45.972339       1 upstream.go:99] Message: 4a1b9138-98cf-4738-ae75-3bb1531062cb, resource type is: membership/detail

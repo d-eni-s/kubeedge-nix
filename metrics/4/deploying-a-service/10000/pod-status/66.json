@@ -1,0 +1,5 @@
+{
+  "name": "nginx-daemonset-55j6m",
+  "phase": "ImagePullBackOff",
+  "node": "edge02tal"
+}

@@ -1,0 +1,8 @@
+I0815 11:47:55.825909       1 upstream.go:92] Dispatch message: 1074da03-2e02-4102-9318-ca37d5431527
+I0815 11:47:55.825931       1 upstream.go:99] Message: 1074da03-2e02-4102-9318-ca37d5431527, resource type is: membership/detail
+I0815 11:48:55.827309       1 upstream.go:92] Dispatch message: 1074da03-2e02-4102-9318-ca37d5431527
+I0815 11:48:55.827329       1 upstream.go:99] Message: 1074da03-2e02-4102-9318-ca37d5431527, resource type is: membership/detail
+I0815 11:49:55.828352       1 upstream.go:92] Dispatch message: 1074da03-2e02-4102-9318-ca37d5431527
+I0815 11:49:55.828373       1 upstream.go:99] Message: 1074da03-2e02-4102-9318-ca37d5431527, resource type is: membership/detail
+I0815 11:50:55.842179       1 upstream.go:92] Dispatch message: 1074da03-2e02-4102-9318-ca37d5431527
+I0815 11:50:55.842205       1 upstream.go:99] Message: 1074da03-2e02-4102-9318-ca37d5431527, resource type is: membership/detail

@@ -1,0 +1,8 @@
+I0813 23:34:51.023247       1 upstream.go:92] Dispatch message: c09bdad0-b63f-42ef-b5f7-188befde6283
+I0813 23:34:51.023269       1 upstream.go:99] Message: c09bdad0-b63f-42ef-b5f7-188befde6283, resource type is: membership/detail
+I0813 23:35:51.024342       1 upstream.go:92] Dispatch message: c09bdad0-b63f-42ef-b5f7-188befde6283
+I0813 23:35:51.024365       1 upstream.go:99] Message: c09bdad0-b63f-42ef-b5f7-188befde6283, resource type is: membership/detail
+I0813 23:36:51.024576       1 upstream.go:92] Dispatch message: c09bdad0-b63f-42ef-b5f7-188befde6283
+I0813 23:36:51.024601       1 upstream.go:99] Message: c09bdad0-b63f-42ef-b5f7-188befde6283, resource type is: membership/detail
+I0813 23:37:51.026771       1 upstream.go:92] Dispatch message: c09bdad0-b63f-42ef-b5f7-188befde6283
+I0813 23:37:51.026799       1 upstream.go:99] Message: c09bdad0-b63f-42ef-b5f7-188befde6283, resource type is: membership/detail

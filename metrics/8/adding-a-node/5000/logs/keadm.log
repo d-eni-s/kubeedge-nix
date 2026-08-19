@@ -1,0 +1,11 @@
+Aug 16 03:45:04 kubeedgeworker systemd[1]: Starting keadm.service...
+Aug 16 03:45:04 kubeedgeworker keadm-start[1766]: I0816 03:45:04.274150    1766 join.go:73] 1. Check KubeEdge edgecore process status
+Aug 16 03:45:04 kubeedgeworker keadm-start[1766]: I0816 03:45:04.300563    1766 join.go:82] 2. Check if the management directory is clean
+Aug 16 03:45:04 kubeedgeworker keadm-start[1766]: I0816 03:45:04.300814    1766 join.go:97] 3. Check if the node name is valid
+Aug 16 03:45:55 kubeedgeworker keadm-start[1766]: I0816 03:45:55.804293    1766 join_others.go:191] 4. Create the necessary directories
+Aug 16 03:45:55 kubeedgeworker keadm-start[1766]: I0816 03:45:55.898245    1766 join_others.go:258] 5. Pull Images
+Aug 16 03:46:03 kubeedgeworker keadm-start[1766]: E0816 03:46:03.503513    1766 log.go:32] "PullImage from image service failed" err="rpc error: code = NotFound desc = get image config descriptor: unexpected media type text/html for sha256:352f0c130005067e980a9c2dde6d514fc74bc431631b06be03c62a9862f27fbc: not found" image="docker.io/kubeedge/installation-package:v1.22.1"
+Aug 16 03:46:03 kubeedgeworker keadm-start[1766]: Error: edge node join failed: pull Images failed: failed to pull image kubeedge/installation-package:v1.22.1, err: rpc error: code = NotFound desc = get image config descriptor: unexpected media type text/html for sha256:352f0c130005067e980a9c2dde6d514fc74bc431631b06be03c62a9862f27fbc: not found
+Aug 16 03:46:03 kubeedgeworker systemd[1]: keadm.service: Deactivated successfully.
+Aug 16 03:46:03 kubeedgeworker systemd[1]: Finished keadm.service.
+Aug 16 03:46:03 kubeedgeworker systemd[1]: keadm.service: Consumed 198ms CPU time over 59.359s wall clock time, 19.7M memory peak, 1.4M read from disk, 1.7K incoming IP traffic, 2K outgoing IP traffic.

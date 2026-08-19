@@ -1,0 +1,38 @@
+Aug 14 06:53:46 kubeedgeworker edgecore-start[1601]: I0814 06:53:46.492029    1601 scope.go:117] "RemoveContainer" containerID="62e6e5a6bdf505ed881c1a89fa1d67b090ab19ee6b43adbb913dd8c76352cf6f"
+Aug 14 06:53:47 kubeedgeworker systemd[1]: Stopping edgecore.service...
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.667261    1601 core.go:63] Get os signal terminated
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.667292    1601 core.go:69] Cleanup module websocket
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: W0814 06:53:47.667335    1601 process.go:335] Stop DeviceTwin ModulesHealth load loop
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.667361    1601 dtcontext.go:66] DMIModule stop
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.667385    1601 dtcontext.go:66] MemModule stop
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.667396    1601 dtcontext.go:66] TwinModule stop
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.667408    1601 dtcontext.go:66] DeviceModule stop
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.667417    1601 dtcontext.go:66] CommModule stop
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.687592    1601 core.go:69] Cleanup module eventbus
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: W0814 06:53:47.687950    1601 process.go:79] EdgeHub RouteToCloud stop
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.708246    1601 core.go:69] Cleanup module metamanager
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: W0814 06:53:47.708300    1601 eventbus.go:179] Action not found
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: W0814 06:53:47.708311    1601 eventbus.go:117] EventBus PubCloudMsg To Edge stop
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.729176    1601 core.go:69] Cleanup module servicebus
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: E0814 06:53:47.729405    1601 process.go:454] metamanager not supported operation:
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: W0814 06:53:47.729494    1601 process.go:462] MetaManager main loop stop
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.750032    1601 core.go:69] Cleanup module edgestream
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: W0814 06:53:47.750281    1601 servicebus.go:115] servicebus stop
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: W0814 06:53:47.769503    1601 context_channel.go:299] Failed to get channel for module:metamanager
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: E0814 06:53:47.769785    1601 metaclient.go:132] send sync message kube-node-lease/lease/kubeedgeworker failed, error:bad request module name(metamanager), retries: 1
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.770964    1601 core.go:69] Cleanup module twin
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: W0814 06:53:47.780283    1601 context_channel.go:299] Failed to get channel for module:metamanager
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: E0814 06:53:47.780600    1601 metaclient.go:132] send sync message kube-node-lease/lease/kubeedgeworker failed, error:bad request module name(metamanager), retries: 2
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: W0814 06:53:47.789759    1601 context_channel.go:299] Failed to get channel for module:metamanager
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: E0814 06:53:47.790044    1601 controller.go:195] "Failed to update lease" err="update lease failed, err: bad request module name(metamanager)"
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.792160    1601 core.go:69] Cleanup module edged
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: I0814 06:53:47.792412    1601 process.go:305] DeviceTwin receive msg
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: W0814 06:53:47.792431    1601 process.go:308] distributeMsg failed: not found action
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: W0814 06:53:47.792443    1601 process.go:300] Stop DeviceTwin ModulesContext Receive loop
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: W0814 06:53:47.800287    1601 context_channel.go:299] Failed to get channel for module:metamanager
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: E0814 06:53:47.800332    1601 metaclient.go:132] send sync message kube-node-lease/lease/kubeedgeworker failed, error:bad request module name(metamanager), retries: 1
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: W0814 06:53:47.810529    1601 context_channel.go:299] Failed to get channel for module:metamanager
+Aug 14 06:53:47 kubeedgeworker edgecore-start[1601]: E0814 06:53:47.810792    1601 metaclient.go:132] send sync message kube-node-lease/lease/kubeedgeworker failed, error:bad request module name(metamanager), retries: 2
+Aug 14 06:53:47 kubeedgeworker systemd[1]: edgecore.service: Deactivated successfully.
+Aug 14 06:53:47 kubeedgeworker systemd[1]: Stopped edgecore.service.
+Aug 14 06:53:47 kubeedgeworker systemd[1]: edgecore.service: Consumed 2.244s CPU time over 1min 43.044s wall clock time, 131.6M memory peak, 102.8M read from disk, 18.5M written to disk, 957.6K incoming IP traffic, 172.3K outgoing IP traffic.

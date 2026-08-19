@@ -1,0 +1,16 @@
+I0815 07:42:37.269902       1 synccontroller.go:175] ObjectSync kubeedgeworker.5899a56f-ba04-4335-9d2b-7162ccbd79a4 will be deleted since node kubeedgeworker has been deleted
+W0815 07:42:37.275803       1 node_session.go:285] node kubeedgeworker is deleted, message for node will be cleaned up
+I0815 07:42:37.276226       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0815 07:42:37.276592       1 upstream.go:225] parse message: 503a2f74-b100-4be1-9fb6-15897c081d10 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+E0815 07:42:37.276708       1 node_session.go:195] syncAckMessage err: AckMessageQueue for node kubeedgeworker has shutdown
+E0815 07:42:37.277633       1 ws.go:108] failed to read message, error: read tcp 10.0.0.20:10000->10.0.0.32:52456: use of closed network connection
+E0815 07:42:37.277814       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+E0815 07:42:37.278059       1 message_handler.go:204] session not found for node kubeedgeworker
+I0815 07:42:37.284306       1 synccontroller.go:175] ObjectSync kubeedgeworker.39ea9cd6-accb-4f35-9d8d-4fca5ea13c09 will be deleted since node kubeedgeworker has been deleted
+I0815 07:42:37.295451       1 synccontroller.go:175] ObjectSync kubeedgeworker.20dd8f26-3a58-4efe-bf35-4e482f75563f will be deleted since node kubeedgeworker has been deleted
+I0815 07:42:37.305418       1 synccontroller.go:175] ObjectSync kubeedgeworker.4d41a8d8-3c40-4bff-9c6e-1bcb1dc4a659 will be deleted since node kubeedgeworker has been deleted
+I0815 07:42:37.311934       1 synccontroller.go:175] ObjectSync kubeedgeworker.cee2653c-ce03-4d48-907e-be7c9706e18b will be deleted since node kubeedgeworker has been deleted
+I0815 07:42:37.319614       1 synccontroller.go:175] ObjectSync kubeedgeworker.dadcca37-a30a-4198-bbc4-3fcf371cd0f2 will be deleted since node kubeedgeworker has been deleted
+I0815 07:42:37.325881       1 synccontroller.go:175] ObjectSync kubeedgeworker.172f46d8-010b-4a83-b453-5dd22a9d86a3 will be deleted since node kubeedgeworker has been deleted
+I0815 07:42:37.333697       1 synccontroller.go:175] ObjectSync kubeedgeworker.d293bde2-92d3-4398-ac09-b5eb492bf4cc will be deleted since node kubeedgeworker has been deleted
+I0815 07:42:37.340758       1 synccontroller.go:175] ObjectSync kubeedgeworker.8f4bfa38-bf6c-42c3-af31-fad8ce763ded will be deleted since node kubeedgeworker has been deleted

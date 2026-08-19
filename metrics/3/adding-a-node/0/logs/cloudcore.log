@@ -1,0 +1,21 @@
+I0813 15:16:09.593922       1 message_handler.go:143] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 connected
+W0813 15:16:09.593851       1 upstream.go:225] parse message: 19c9826a-28f5-4117-a948-6900abc7c134 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+I0813 15:16:09.594292       1 node_session.go:137] Start session for edge node kubeedgeworker
+I0813 15:16:09.604600       1 upstream.go:92] Dispatch message: a8283e13-1c5c-4134-bf04-f17543626207
+I0813 15:16:09.604762       1 upstream.go:99] Message: a8283e13-1c5c-4134-bf04-f17543626207, resource type is: membership/detail
+W0813 15:16:09.624271       1 upstream.go:813] message: 053755ca-960a-401a-8c34-5aaa79f23c2a process failure, resource not found, namespace: default, name: kubeedgeworker
+W0813 15:16:09.644184       1 upstream.go:813] message: 61955aa7-ee7e-4e61-968e-929098b1df5f process failure, resource not found, namespace: default, name: kubeedgeworker
+I0813 15:16:11.589485       1 tunnelserver.go:139] get a new tunnel agent hostname kubeedgeworker, internalIP 10.0.0.32
+E0813 15:16:19.788669       1 upstream.go:1396] Query lease kubeedgeworker failed, error: lease.coordination.k8s.io "kubeedgeworker" not found
+I0813 15:18:09.447833       1 upstream.go:92] Dispatch message: a8283e13-1c5c-4134-bf04-f17543626207
+I0813 15:18:09.447863       1 upstream.go:99] Message: a8283e13-1c5c-4134-bf04-f17543626207, resource type is: membership/detail
+I0813 15:19:09.448656       1 upstream.go:92] Dispatch message: a8283e13-1c5c-4134-bf04-f17543626207
+I0813 15:19:09.448685       1 upstream.go:99] Message: a8283e13-1c5c-4134-bf04-f17543626207, resource type is: membership/detail
+I0813 15:20:09.452406       1 upstream.go:92] Dispatch message: a8283e13-1c5c-4134-bf04-f17543626207
+I0813 15:20:09.452424       1 upstream.go:99] Message: a8283e13-1c5c-4134-bf04-f17543626207, resource type is: membership/detail
+I0813 15:21:09.453239       1 upstream.go:92] Dispatch message: a8283e13-1c5c-4134-bf04-f17543626207
+I0813 15:21:09.453265       1 upstream.go:99] Message: a8283e13-1c5c-4134-bf04-f17543626207, resource type is: membership/detail
+I0813 15:23:09.454563       1 upstream.go:92] Dispatch message: a8283e13-1c5c-4134-bf04-f17543626207
+I0813 15:23:09.454596       1 upstream.go:99] Message: a8283e13-1c5c-4134-bf04-f17543626207, resource type is: membership/detail
+I0813 15:24:09.455760       1 upstream.go:92] Dispatch message: a8283e13-1c5c-4134-bf04-f17543626207
+I0813 15:24:09.455851       1 upstream.go:99] Message: a8283e13-1c5c-4134-bf04-f17543626207, resource type is: membership/detail

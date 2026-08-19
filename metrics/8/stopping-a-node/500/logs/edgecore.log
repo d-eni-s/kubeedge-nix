@@ -1,0 +1,30 @@
+Aug 16 05:09:12 kubeedgeworker edgecore-start[1605]: I0816 05:09:12.441512    1605 scope.go:117] "RemoveContainer" containerID="3ce6e562f25f089b29e6b1abce692504ce20f5f34757a0e3a8660ab70cc38719"
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.484325    1605 scope.go:117] "RemoveContainer" containerID="ebb989699ee0f0493b8aaceef057fded83ad6fadfcc7797735d6094343f00d66"
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: E0816 05:09:13.484605    1605 pod_workers.go:1301] "Error syncing pod, skipping" err="failed to \"StartContainer\" for \"kube-proxy\" with CrashLoopBackOff: \"back-off 1m20s restarting failed container=kube-proxy pod=kube-proxy-nvcf9_kube-system(a562f438-69a6-4fb6-80ff-d7943b9ccb11)\"" pod="kube-system/kube-proxy-nvcf9" podUID="a562f438-69a6-4fb6-80ff-d7943b9ccb11"
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.702645    1605 core.go:63] Get os signal terminated
+Aug 16 05:09:13 kubeedgeworker systemd[1]: Stopping edgecore.service...
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.703854    1605 core.go:69] Cleanup module websocket
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: W0816 05:09:13.704010    1605 process.go:335] Stop DeviceTwin ModulesHealth load loop
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.704047    1605 dtcontext.go:66] DMIModule stop
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.704074    1605 dtcontext.go:66] MemModule stop
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.704086    1605 dtcontext.go:66] TwinModule stop
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.704098    1605 dtcontext.go:66] DeviceModule stop
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.704107    1605 dtcontext.go:66] CommModule stop
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.724255    1605 core.go:69] Cleanup module eventbus
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: W0816 05:09:13.724650    1605 process.go:79] EdgeHub RouteToCloud stop
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.745230    1605 core.go:69] Cleanup module metamanager
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: W0816 05:09:13.745281    1605 eventbus.go:179] Action not found
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: W0816 05:09:13.745292    1605 eventbus.go:117] EventBus PubCloudMsg To Edge stop
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.765743    1605 core.go:69] Cleanup module servicebus
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: E0816 05:09:13.765797    1605 process.go:454] metamanager not supported operation:
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: W0816 05:09:13.765810    1605 process.go:462] MetaManager main loop stop
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.786405    1605 core.go:69] Cleanup module edgestream
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: W0816 05:09:13.786465    1605 servicebus.go:115] servicebus stop
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.807232    1605 core.go:69] Cleanup module twin
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.828179    1605 core.go:69] Cleanup module edged
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: I0816 05:09:13.828298    1605 process.go:305] DeviceTwin receive msg
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: W0816 05:09:13.828327    1605 process.go:308] distributeMsg failed: not found action
+Aug 16 05:09:13 kubeedgeworker edgecore-start[1605]: W0816 05:09:13.828356    1605 process.go:300] Stop DeviceTwin ModulesContext Receive loop
+Aug 16 05:09:13 kubeedgeworker systemd[1]: edgecore.service: Deactivated successfully.
+Aug 16 05:09:13 kubeedgeworker systemd[1]: Stopped edgecore.service.
+Aug 16 05:09:13 kubeedgeworker systemd[1]: edgecore.service: Consumed 2.744s CPU time over 1min 48.494s wall clock time, 130.6M memory peak, 103.1M read from disk, 13.6M written to disk, 986.2K incoming IP traffic, 180.9K outgoing IP traffic.

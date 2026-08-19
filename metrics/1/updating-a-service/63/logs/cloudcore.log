@@ -1,0 +1,8 @@
+I0812 13:26:29.210967       1 upstream.go:92] Dispatch message: ab8318cb-4091-4667-842c-83c3166e8c3b
+I0812 13:26:29.210998       1 upstream.go:99] Message: ab8318cb-4091-4667-842c-83c3166e8c3b, resource type is: membership/detail
+I0812 13:27:29.212373       1 upstream.go:92] Dispatch message: ab8318cb-4091-4667-842c-83c3166e8c3b
+I0812 13:27:29.212400       1 upstream.go:99] Message: ab8318cb-4091-4667-842c-83c3166e8c3b, resource type is: membership/detail
+I0812 13:28:29.213737       1 upstream.go:92] Dispatch message: ab8318cb-4091-4667-842c-83c3166e8c3b
+I0812 13:28:29.213760       1 upstream.go:99] Message: ab8318cb-4091-4667-842c-83c3166e8c3b, resource type is: membership/detail
+I0812 13:29:29.215790       1 upstream.go:92] Dispatch message: ab8318cb-4091-4667-842c-83c3166e8c3b
+I0812 13:29:29.215864       1 upstream.go:99] Message: ab8318cb-4091-4667-842c-83c3166e8c3b, resource type is: membership/detail

@@ -1,0 +1,8 @@
+Aug 14 17:11:06 kubeedgeworker systemd[1]: Starting keadm.service...
+Aug 14 17:11:06 kubeedgeworker keadm-start[1765]: I0814 17:11:06.422146    1765 join.go:73] 1. Check KubeEdge edgecore process status
+Aug 14 17:11:06 kubeedgeworker keadm-start[1765]: I0814 17:11:06.439905    1765 join.go:82] 2. Check if the management directory is clean
+Aug 14 17:11:06 kubeedgeworker keadm-start[1765]: I0814 17:11:06.440202    1765 join.go:97] 3. Check if the node name is valid
+Aug 14 17:11:09 kubeedgeworker keadm-start[1765]: Error: error making request: Get "https://10.0.0.20:10002/node/kubeedgeworker": dial tcp 10.0.0.20:10002: connect: no route to host
+Aug 14 17:11:09 kubeedgeworker systemd[1]: keadm.service: Deactivated successfully.
+Aug 14 17:11:09 kubeedgeworker systemd[1]: Finished keadm.service.
+Aug 14 17:11:09 kubeedgeworker systemd[1]: keadm.service: Consumed 125ms CPU time over 3.201s wall clock time, 19.8M memory peak, 1.4M read from disk, 60B outgoing IP traffic.

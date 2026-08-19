@@ -1,0 +1,6 @@
+Aug 13 19:07:06 kubeedgeworker containerd[1107]: time="2026-08-13T19:07:06.972255094+02:00" level=info msg="RemoveContainer for \"ac682fccc36133ea1a4481e8b135634047413cac53c50c85bbe0e63d2227bca5\""
+Aug 13 19:07:06 kubeedgeworker containerd[1107]: time="2026-08-13T19:07:06.981373692+02:00" level=info msg="RemoveContainer for \"ac682fccc36133ea1a4481e8b135634047413cac53c50c85bbe0e63d2227bca5\" returns successfully"
+Aug 13 19:07:06 kubeedgeworker containerd[1107]: time="2026-08-13T19:07:06.982421609+02:00" level=info msg="RemoveContainer for \"b3e04f6ec70267d6d64308e8569349c5b88bf1b48d28d7c52b294f4877a4d620\""
+Aug 13 19:07:06 kubeedgeworker containerd[1107]: time="2026-08-13T19:07:06.990101472+02:00" level=info msg="RemoveContainer for \"b3e04f6ec70267d6d64308e8569349c5b88bf1b48d28d7c52b294f4877a4d620\" returns successfully"
+Aug 13 19:07:06 kubeedgeworker containerd[1107]: time="2026-08-13T19:07:06.991219387+02:00" level=info msg="RemoveContainer for \"c51b2cef24da43c401855e83edd2d5b80982c1e17d1703b0de2661d6b7eb5d18\""
+Aug 13 19:07:06 kubeedgeworker containerd[1107]: time="2026-08-13T19:07:06.996794375+02:00" level=info msg="RemoveContainer for \"c51b2cef24da43c401855e83edd2d5b80982c1e17d1703b0de2661d6b7eb5d18\" returns successfully"

@@ -1,0 +1,9 @@
+E0815 23:58:22.155853       1 node_session.go:195] syncAckMessage err: send message to node kubeedgeworker err: timed out waiting for the condition, message: MessageID: e7289a0f-e8ba-4546-99ab-eef5bfbd7afb ParentID:  Group: resource Source: edgecontroller Destination:  Resource: node/kubeedgeworker/default/pod/nginx-daemonset-br26r Operation: update
+E0815 23:58:22.273304       1 node_session.go:174] timeout to receive keepalive for node kubeedgeworker
+E0815 23:58:22.273542       1 ws.go:108] failed to read message, error: read tcp 10.0.0.20:10000->10.0.0.32:44160: use of closed network connection
+E0815 23:58:22.273602       1 message_handler.go:200] projectID e632aba927ea4ac2b575ec1603d56f10 node kubeedgeworker read message err
+E0815 23:58:22.273772       1 node_session.go:219] syncNoAckMessage err: NoAckMessageQueue for node kubeedgeworker has shutdown
+I0815 23:58:22.273847       1 message_handler.go:173] edge node kubeedgeworker for project e632aba927ea4ac2b575ec1603d56f10 disConnected
+W0815 23:58:22.274004       1 upstream.go:225] parse message: fea8548c-4a00-46a0-ba67-c3c14ba55747 resource type with error, message resource: node/kubeedgeworker, err: resource type not found
+W0815 23:58:25.451723       1 message_dispatcher.go:508] message pool for edge node kubeedgeworker not found and created now
+E0815 23:58:27.156703       1 node_session.go:195] syncAckMessage err: use of closed network connection

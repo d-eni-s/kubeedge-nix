@@ -1,0 +1,6 @@
+I0814 21:40:00.585777       1 upstream.go:92] Dispatch message: fb6f35b7-e7fb-41d8-8633-7ee673075923
+I0814 21:40:00.585924       1 upstream.go:99] Message: fb6f35b7-e7fb-41d8-8633-7ee673075923, resource type is: membership/detail
+I0814 21:41:00.586622       1 upstream.go:92] Dispatch message: fb6f35b7-e7fb-41d8-8633-7ee673075923
+I0814 21:41:00.586765       1 upstream.go:99] Message: fb6f35b7-e7fb-41d8-8633-7ee673075923, resource type is: membership/detail
+I0814 21:42:00.586978       1 upstream.go:92] Dispatch message: fb6f35b7-e7fb-41d8-8633-7ee673075923
+I0814 21:42:00.587140       1 upstream.go:99] Message: fb6f35b7-e7fb-41d8-8633-7ee673075923, resource type is: membership/detail

@@ -1,0 +1,8 @@
+I0813 21:51:30.720116       1 upstream.go:92] Dispatch message: ec6a120c-4303-45d7-aba5-31df2c747280
+I0813 21:51:30.720138       1 upstream.go:99] Message: ec6a120c-4303-45d7-aba5-31df2c747280, resource type is: membership/detail
+I0813 21:52:30.721395       1 upstream.go:92] Dispatch message: ec6a120c-4303-45d7-aba5-31df2c747280
+I0813 21:52:30.721420       1 upstream.go:99] Message: ec6a120c-4303-45d7-aba5-31df2c747280, resource type is: membership/detail
+I0813 21:53:30.722880       1 upstream.go:92] Dispatch message: ec6a120c-4303-45d7-aba5-31df2c747280
+I0813 21:53:30.722903       1 upstream.go:99] Message: ec6a120c-4303-45d7-aba5-31df2c747280, resource type is: membership/detail
+I0813 21:54:30.723054       1 upstream.go:92] Dispatch message: ec6a120c-4303-45d7-aba5-31df2c747280
+I0813 21:54:30.723075       1 upstream.go:99] Message: ec6a120c-4303-45d7-aba5-31df2c747280, resource type is: membership/detail

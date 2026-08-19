@@ -1,0 +1,9 @@
+I0816 21:58:05.339279       1 upstream.go:92] Dispatch message: dd616322-611b-4046-91f8-cad49283f02b
+I0816 21:58:05.339299       1 upstream.go:99] Message: dd616322-611b-4046-91f8-cad49283f02b, resource type is: membership/detail
+I0816 21:59:05.340191       1 upstream.go:92] Dispatch message: dd616322-611b-4046-91f8-cad49283f02b
+I0816 21:59:05.340213       1 upstream.go:99] Message: dd616322-611b-4046-91f8-cad49283f02b, resource type is: membership/detail
+E0816 21:59:40.341408       1 node_session.go:195] syncAckMessage err: message d563766f-8501-4d5e-8c55-36df4cdcc955 not found
+I0816 22:00:05.342084       1 upstream.go:92] Dispatch message: dd616322-611b-4046-91f8-cad49283f02b
+I0816 22:00:05.342105       1 upstream.go:99] Message: dd616322-611b-4046-91f8-cad49283f02b, resource type is: membership/detail
+I0816 22:01:05.342933       1 upstream.go:92] Dispatch message: dd616322-611b-4046-91f8-cad49283f02b
+I0816 22:01:05.342955       1 upstream.go:99] Message: dd616322-611b-4046-91f8-cad49283f02b, resource type is: membership/detail

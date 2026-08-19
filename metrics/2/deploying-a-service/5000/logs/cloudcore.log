@@ -1,0 +1,6 @@
+I0812 23:56:32.010933       1 upstream.go:92] Dispatch message: d07594c5-6f60-4947-834c-d6cdd5e8e298
+I0812 23:56:32.010963       1 upstream.go:99] Message: d07594c5-6f60-4947-834c-d6cdd5e8e298, resource type is: membership/detail
+I0812 23:57:29.314249       1 upstream.go:92] Dispatch message: d07594c5-6f60-4947-834c-d6cdd5e8e298
+I0812 23:57:29.314277       1 upstream.go:99] Message: d07594c5-6f60-4947-834c-d6cdd5e8e298, resource type is: membership/detail
+I0812 23:58:29.315720       1 upstream.go:92] Dispatch message: d07594c5-6f60-4947-834c-d6cdd5e8e298
+I0812 23:58:29.315763       1 upstream.go:99] Message: d07594c5-6f60-4947-834c-d6cdd5e8e298, resource type is: membership/detail

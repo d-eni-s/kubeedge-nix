@@ -1,0 +1,8 @@
+I0813 11:01:14.943765       1 upstream.go:92] Dispatch message: c84c7d31-81c1-442b-8081-8452801be393
+I0813 11:01:14.943820       1 upstream.go:99] Message: c84c7d31-81c1-442b-8081-8452801be393, resource type is: membership/detail
+I0813 11:02:14.944654       1 upstream.go:92] Dispatch message: c84c7d31-81c1-442b-8081-8452801be393
+I0813 11:02:14.944754       1 upstream.go:99] Message: c84c7d31-81c1-442b-8081-8452801be393, resource type is: membership/detail
+I0813 11:03:14.945208       1 upstream.go:92] Dispatch message: c84c7d31-81c1-442b-8081-8452801be393
+I0813 11:03:14.945589       1 upstream.go:99] Message: c84c7d31-81c1-442b-8081-8452801be393, resource type is: membership/detail
+I0813 11:04:14.946339       1 upstream.go:92] Dispatch message: c84c7d31-81c1-442b-8081-8452801be393
+I0813 11:04:14.946363       1 upstream.go:99] Message: c84c7d31-81c1-442b-8081-8452801be393, resource type is: membership/detail

@@ -1,0 +1,8 @@
+I0815 09:49:14.794867       1 upstream.go:92] Dispatch message: 6d0de45f-2656-431e-93f6-73e050d1b3bd
+I0815 09:49:14.794892       1 upstream.go:99] Message: 6d0de45f-2656-431e-93f6-73e050d1b3bd, resource type is: membership/detail
+I0815 09:50:14.795879       1 upstream.go:92] Dispatch message: 6d0de45f-2656-431e-93f6-73e050d1b3bd
+I0815 09:50:14.795899       1 upstream.go:99] Message: 6d0de45f-2656-431e-93f6-73e050d1b3bd, resource type is: membership/detail
+I0815 09:51:14.796925       1 upstream.go:92] Dispatch message: 6d0de45f-2656-431e-93f6-73e050d1b3bd
+I0815 09:51:14.796955       1 upstream.go:99] Message: 6d0de45f-2656-431e-93f6-73e050d1b3bd, resource type is: membership/detail
+I0815 09:52:14.797527       1 upstream.go:92] Dispatch message: 6d0de45f-2656-431e-93f6-73e050d1b3bd
+I0815 09:52:14.797548       1 upstream.go:99] Message: 6d0de45f-2656-431e-93f6-73e050d1b3bd, resource type is: membership/detail

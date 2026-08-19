@@ -1,0 +1,6 @@
+I0816 21:16:44.541372       1 upstream.go:92] Dispatch message: d911d50d-e100-411b-b832-8ec4a81afe96
+I0816 21:16:44.541394       1 upstream.go:99] Message: d911d50d-e100-411b-b832-8ec4a81afe96, resource type is: membership/detail
+I0816 21:17:44.542049       1 upstream.go:92] Dispatch message: d911d50d-e100-411b-b832-8ec4a81afe96
+I0816 21:17:44.542072       1 upstream.go:99] Message: d911d50d-e100-411b-b832-8ec4a81afe96, resource type is: membership/detail
+I0816 21:18:44.543058       1 upstream.go:92] Dispatch message: d911d50d-e100-411b-b832-8ec4a81afe96
+I0816 21:18:44.543080       1 upstream.go:99] Message: d911d50d-e100-411b-b832-8ec4a81afe96, resource type is: membership/detail
